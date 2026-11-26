@@ -2820,6 +2820,209 @@ window.PLUME_REGLES = [
   "bref": "Avec **je**, on hésite entre **-ai** et **-ais**. Passez à **il** :\n- il jou**ait**, il jouer**ait** → je jou**ais**, je jouer**ais** (imparfait, conditionnel) ;\n- il jou**a**, il jouer**a** → je jou**ai**, je jouer**ai** (passé simple, futur).\n\nEt le verbe avoir s'écrit toujours **j'ai** (jamais « j'ais »)."
  },
  {
+  "id": "ail-aille",
+  "titre": "-ail ou -aille, -eil ou -eille, -euil ou -euille",
+  "resume": "Le soleil, le travail, le fauteuil (masculin) ; l'abeille, la paille, la feuille (féminin).",
+  "niveau": "college",
+  "fiche": "**Le genre du nom décide de la terminaison** :\n- les noms **masculins** s'écrivent **-ail, -eil, -euil** : le trav**ail**, l'évent**ail**, le sol**eil**, le rév**eil**, le faut**euil**, le de**uil** ;\n- les noms **féminins** s'écrivent **-aille, -eille, -euille** : la p**aille**, la méd**aille**, l'ab**eille**, l'or**eille**, la f**euille**.\n\n**Le test** : dites « **un** » ou « **une** » devant le nom.\n\n**Les pièges** :\n- deux noms **masculins** en -euille : le **portefeuille**, le **chèvrefeuille** ;\n- après **c** et **g**, on écrit **-ueil** : l'acc**ueil**, le cerc**ueil**, l'org**ueil** ;\n- les **verbes** s'écrivent -aille, -eille : je trav**aille**, il se rév**eille**.\n\n**Pour aller plus loin**\n- Comparez le nom et le verbe : le **travail** / je **travaille** ; le **réveil** / je me **réveille**.\n- **œil** : un nom masculin à part, au pluriel **yeux**.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le {soleille>soleil} brille.",
+    "e": "« Le soleil » est masculin : « -eil ».",
+    "id": "ail-aille.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "L'{abeil>abeille} butine les fleurs.",
+    "e": "« Une abeille » est féminin : « -eille ».",
+    "id": "ail-aille.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il s'assoit dans le {fauteuille>fauteuil}.",
+    "e": "« Le fauteuil » est masculin : « -euil ».",
+    "id": "ail-aille.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Une {feuil>feuille} tombe de l'arbre.",
+    "e": "« Une feuille » est féminin : « -euille ».",
+    "id": "ail-aille.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le {travaille>travail} est terminé.",
+    "e": "« Le travail » (nom masculin) : « -ail ».",
+    "id": "ail-aille.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "La {paill>paille} sèche au soleil.",
+    "e": "« La paille » est féminin : « -aille ».",
+    "id": "ail-aille.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il boit une {bouteil>bouteille} d'eau.",
+    "e": "« Une bouteille » est féminin : « -eille ».",
+    "id": "ail-aille.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle s'évente avec un {éventaille>éventail}.",
+    "e": "« Un éventail » est masculin : « -ail ».",
+    "id": "ail-aille.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Sous le soleil, l'abeille se pose sur une feuille.",
+    "e": "Correct : « soleil » (masculin), « abeille » et « feuille » (féminins).",
+    "id": "ail-aille.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Mon ___ est vide.",
+    "o": [
+     "portefeuille",
+     "portefeuil"
+    ],
+    "a": 0,
+    "e": "Exception : « portefeuille » est masculin mais s'écrit « -euille ».",
+    "id": "ail-aille.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "masculin (-ail, -eil) ou féminin (-aille, -eille) ?",
+    "c": [
+     "-ail, -eil (masculin)",
+     "-aille, -eille (féminin)"
+    ],
+    "items": [
+     [
+      "le sol…",
+      0
+     ],
+     [
+      "l'ab…",
+      1
+     ],
+     [
+      "le trav…",
+      0
+     ],
+     [
+      "la méd…",
+      1
+     ],
+     [
+      "le rév…",
+      0
+     ],
+     [
+      "l'or… (de l'oreille)",
+      1
+     ]
+    ],
+    "e": "Masculin : -ail, -eil. Féminin : -aille, -eille.",
+    "id": "ail-aille.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il m'a fait bon {accueuil>accueil}.",
+    "e": "Après c, on écrit « -ueil » : « accueil ».",
+    "id": "ail-aille.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le {chèvrefeuil>chèvrefeuille} sent bon.",
+    "e": "Exception : « chèvrefeuille » est masculin mais s'écrit « -euille ».",
+    "id": "ail-aille.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Je {travail>travaille} le samedi.",
+    "e": "C'est le verbe travailler : « je travaille ».",
+    "id": "ail-aille.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il garde son orgueil et son portefeuille.",
+    "e": "Correct : « orgueil » (-ueil après g), « portefeuille » (exception).",
+    "id": "ail-aille.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Le ___ sonne à sept heures.",
+    "o": [
+     "réveil",
+     "réveille"
+    ],
+    "a": 0,
+    "e": "« Le réveil » (nom masculin) : « -eil ».",
+    "id": "ail-aille.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle a reçu une {médail>médaille}.",
+    "e": "« Une médaille » est féminin : « -aille ».",
+    "id": "ail-aille.17"
+   }
+  ],
+  "bref": "- **masculin** (un) : -**ail**, -**eil**, -**euil** → le travail, le soleil, le fauteuil ;\n- **féminin** (une) : -**aille**, -**eille**, -**euille** → la paille, l'abeille, la feuille.\n- Exceptions : **un** porte**feuille** ; et l'**accueil**, l'**orgueil** (-ueil après c, g)."
+ },
+ {
   "id": "amment-emment",
   "titre": "Les adverbes en -amment et -emment",
   "resume": "Prudent donne prudemment, courant donne couramment : regardez l'adjectif.",
@@ -9534,6 +9737,210 @@ window.PLUME_REGLES = [
   "bref": "- Une couleur **simple** s'accorde : des robes **vertes**, des yeux **bleus**.\n- Un **nom** employé comme couleur ne s'accorde pas : des yeux **marron**, des robes **orange**.\n- Une couleur **composée** ne s'accorde pas : des robes **bleu clair**.\n\n**Le test** : si on peut dire « de la couleur **d'un** fruit, d'une chose », c'est un nom → invariable."
  },
  {
+  "id": "dans-tant",
+  "titre": "dans ou d'en, tant ou temps, quelquefois ou quelques fois",
+  "resume": "Dans la boîte (à l'intérieur), il vient d'en parler (de + en) ; tant de travail, le temps passe ; quelquefois (parfois).",
+  "niveau": "college",
+  "fiche": "- **dans** indique l'intérieur : le chat dort **dans** son panier. **d'en** est formé de **de** et **en** : il vient **d'en** parler ; les voisins **d'en** face ; elle descend **d'en** haut.\n- **tant** veut dire **tellement**, **autant** : j'ai **tant** de travail. Le **temps** est la durée ou la météo : le **temps** passe vite ; quel **temps** fait-il ? **t'en** est formé de **te** et **en** : tu **t'en** vas, va-**t'en**.\n- **quelquefois** (un mot) veut dire **parfois**. **quelques fois** (deux mots) veut dire **un petit nombre de fois**.\n\n**Le test** : remplacez par « à l'intérieur de », « tellement », « parfois »… et voyez lequel convient.\n\n**Pour aller plus loin**\n- Expressions : **tant** pis, **tant** mieux, **tant** que ; de **temps** en **temps**, il est **temps** de.\n- Ne **t'en** fais pas : « te » + « en ».",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le chat dort {d'en>dans} son panier.",
+    "e": "À l'intérieur du panier : « dans ».",
+    "id": "dans-tant.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il vient {dans>d'en} parler à sa mère.",
+    "e": "« Venir de parler de cela » : de + en, « d'en ».",
+    "id": "dans-tant.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Quel beau {tant>temps} aujourd'hui !",
+    "e": "La météo : « temps ».",
+    "id": "dans-tant.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "J'ai {temps>tant} de travail !",
+    "e": "Tellement de travail : « tant ».",
+    "id": "dans-tant.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Tu {tant>t'en} vas déjà ?",
+    "e": "« Tu te vas de là » : te + en, « t'en ».",
+    "id": "dans-tant.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Je vais {quelques fois>quelquefois} à la piscine, mais pas souvent.",
+    "e": "Parfois : « quelquefois », en un mot.",
+    "id": "dans-tant.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Je l'ai croisé {quelquefois>quelques fois} cette semaine, trois ou quatre.",
+    "e": "Un petit nombre de fois : « quelques fois », en deux mots.",
+    "id": "dans-tant.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Les voisins {dans>d'en} face sont très gentils.",
+    "e": "L'expression est « d'en face ».",
+    "id": "dans-tant.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Quelquefois, il passe tant de temps dans sa chambre qu'on l'oublie.",
+    "e": "Correct : « quelquefois » (parfois), « tant » (tellement), « temps » (durée), « dans » (à l'intérieur).",
+    "id": "dans-tant.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il est ___ de partir.",
+    "o": [
+     "temps",
+     "tant",
+     "t'en"
+    ],
+    "a": 0,
+    "e": "« Il est temps de » : la durée, « temps ».",
+    "id": "dans-tant.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "tant ou temps ?",
+    "c": [
+     "tant (tellement)",
+     "temps (durée, météo)"
+    ],
+    "items": [
+     [
+      "j'ai … de livres",
+      0
+     ],
+     [
+      "le … passe vite",
+      1
+     ],
+     [
+      "… pis !",
+      0
+     ],
+     [
+      "quel … fait-il ?",
+      1
+     ],
+     [
+      "il a … mangé",
+      0
+     ],
+     [
+      "de … en …",
+      1
+     ]
+    ],
+    "e": "Si l'on peut dire « tellement », c'est « tant ». La durée ou la météo : « temps ».",
+    "id": "dans-tant.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "{Va-tant>Va-t'en} !",
+    "e": "Impératif de « s'en aller » : « va-t'en » (t' = te).",
+    "id": "dans-tant.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle descend {dans>d'en} haut.",
+    "e": "L'expression est « d'en haut » (de + en haut).",
+    "id": "dans-tant.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a {temps>tant} mangé qu'il a mal au ventre.",
+    "e": "Tellement mangé : « tant ».",
+    "id": "dans-tant.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il est temps d'en finir.",
+    "e": "Correct : « il est temps » (la durée), « d'en finir » (de + en).",
+    "id": "dans-tant.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Je vais ___ au cinéma, mais rarement.",
+    "o": [
+     "quelquefois",
+     "quelques fois"
+    ],
+    "a": 0,
+    "e": "Parfois : « quelquefois ».",
+    "id": "dans-tant.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ne {tant>t'en} fais pas !",
+    "e": "« Te » + « en » : « ne t'en fais pas ».",
+    "id": "dans-tant.17"
+   }
+  ],
+  "bref": "- **dans** = à l'intérieur ; **d'en** = de + en → il vient **d'en** parler, les voisins **d'en** face.\n- **tant** = tellement ; **temps** = la durée ou la météo ; **t'en** = te + en (va-**t'en**).\n- **quelquefois** = parfois ; **quelques fois** = plusieurs fois."
+ },
+ {
   "id": "dates-nombres",
   "titre": "Écrire une date, un nombre, une somme",
   "resume": "Le 1er mai, lundi 3 juin, 12 500 habitants, 12,50 €, 15 % : les règles d'écriture des dates et des nombres.",
@@ -13158,6 +13565,302 @@ window.PLUME_REGLES = [
    }
   ],
   "bref": "- Les pronoms se placent **après** le verbe, avec des **traits d'union** : **dis-lui**, **donne-le-moi**.\n- L'ordre : **le, la, les** d'abord, puis **moi, lui, leur** : donne-**le-moi**, rends-**les-leur**.\n- Devant **en** et **y**, on ajoute un **s** : **vas-y**, **manges-en**."
+ },
+ {
+  "id": "indre-soudre",
+  "titre": "Verbes en -indre et -soudre à tous les temps",
+  "resume": "Nous peignions, il craignit, il résolut, que je joigne, dissous : les formes des verbes en -indre et -soudre.",
+  "niveau": "lycee",
+  "fiche": "**Les verbes en -indre** (peindre, craindre, joindre, éteindre, plaindre) :\n- devant une voyelle, le radical prend **gn** : nous pei**gn**ons, je pei**gn**ais, il pei**gn**it, que je pei**gn**e ;\n- le futur se forme sur l'infinitif sans e : je **peindrai**, je **craindrai** ;\n- le participe passé se termine par **-t** : **peint**, **craint**, **joint**, **éteint**.\n\n**Les verbes en -soudre** (résoudre, dissoudre, absoudre) :\n- devant une voyelle, le radical devient **solv** : nous réso**lv**ons, je réso**lv**ais, que je réso**lv**e ;\n- passé simple de résoudre : il **résolut** ;\n- participes : **résolu** ; **dissous** (dissoute), **absous** (absoute).\n\n**Pour aller plus loin**\n- À l'imparfait, « nous » prend -ions après gn : nous pei**gn**ions, nous crai**gn**ions.\n- Les rectifications de 1990 admettent **dissout**, **absout** (comme dissoute, absoute).",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "conj",
+    "v": "peindre",
+    "temps": "à l'imparfait de l'indicatif",
+    "r": "peignions",
+    "pr": "nous",
+    "o": [
+     "peindions",
+     "peignons"
+    ],
+    "e": "« peindre » à l'imparfait de l'indicatif : je peignais, tu peignais, il peignait, nous peignions, vous peigniez, ils peignaient.",
+    "src": "verbiste",
+    "id": "indre-soudre.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "conj",
+    "v": "craindre",
+    "temps": "au passé simple",
+    "r": "craignit",
+    "pr": "il",
+    "o": [
+     "craindit",
+     "craignait"
+    ],
+    "e": "« craindre » au passé simple : je craignis, tu craignis, il craignit, nous craignîmes, vous craignîtes, ils craignirent.",
+    "src": "verbiste",
+    "id": "indre-soudre.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "conj",
+    "v": "joindre",
+    "temps": "au subjonctif présent",
+    "r": "joigne",
+    "pr": "que je",
+    "o": [
+     "joinde",
+     "joins"
+    ],
+    "e": "« joindre » au subjonctif présent : que je joigne, que tu joignes, qu'il joigne, que nous joignions, que vous joigniez, qu'ils joignent.",
+    "src": "verbiste",
+    "id": "indre-soudre.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "conj",
+    "v": "éteindre",
+    "temps": "au futur simple",
+    "r": "éteindrai",
+    "pr": "j'",
+    "o": [
+     "éteinderai",
+     "éteignerai"
+    ],
+    "e": "« éteindre » au futur simple : j'éteindrai, tu éteindras, il éteindra, nous éteindrons, vous éteindrez, ils éteindront.",
+    "src": "verbiste",
+    "id": "indre-soudre.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "conj",
+    "v": "résoudre",
+    "temps": "à l'imparfait de l'indicatif",
+    "r": "résolvais",
+    "pr": "je",
+    "o": [
+     "résoudais",
+     "résolais"
+    ],
+    "e": "« résoudre » à l'imparfait de l'indicatif : je résolvais, tu résolvais, il résolvait, nous résolvions, vous résolviez, ils résolvaient.",
+    "src": "verbiste",
+    "id": "indre-soudre.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "conj",
+    "v": "résoudre",
+    "temps": "au passé simple",
+    "r": "résolut",
+    "pr": "il",
+    "o": [
+     "résolva",
+     "résoudit"
+    ],
+    "e": "« résoudre » au passé simple : je résolus, tu résolus, il résolut, nous résolûmes, vous résolûtes, ils résolurent.",
+    "src": "verbiste",
+    "id": "indre-soudre.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "conj",
+    "v": "plaindre",
+    "temps": "au subjonctif présent",
+    "r": "plaignions",
+    "pr": "que nous",
+    "o": [
+     "plaindions",
+     "plaignons"
+    ],
+    "e": "« plaindre » au subjonctif présent : que je plaigne, que tu plaignes, qu'il plaigne, que nous plaignions, que vous plaigniez, qu'ils plaignent.",
+    "src": "verbiste",
+    "id": "indre-soudre.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "conj",
+    "v": "craindre",
+    "temps": "au participe passé (masculin singulier)",
+    "r": "craint",
+    "pr": "",
+    "o": [
+     "craindu",
+     "craind"
+    ],
+    "e": "« craindre » au participe passé (masculin singulier) : participe passé : craint, craints, crainte, craintes.",
+    "src": "verbiste",
+    "id": "indre-soudre.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle a {peindu>peint} la cuisine en jaune.",
+    "e": "Le participe passé de « peindre » est « peint ».",
+    "id": "indre-soudre.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il faut que tu ___ ce problème.",
+    "o": [
+     "résolves",
+     "résoudes",
+     "résous"
+    ],
+    "a": 0,
+    "e": "Subjonctif de « résoudre » : radical « résolv- », « que tu résolves ».",
+    "id": "indre-soudre.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "quel radical ?",
+    "c": [
+     "-gn- (verbes en -indre)",
+     "-solv- (verbes en -soudre)"
+    ],
+    "items": [
+     [
+      "nous (peindre), imparfait",
+      0
+     ],
+     [
+      "nous (résoudre), imparfait",
+      1
+     ],
+     [
+      "que je (craindre)",
+      0
+     ],
+     [
+      "que je (dissoudre)",
+      1
+     ],
+     [
+      "il (joindre), passé simple",
+      0
+     ],
+     [
+      "vous (absoudre), présent",
+      1
+     ]
+    ],
+    "e": "Devant une voyelle, -indre prend -gn- et -soudre prend -solv-.",
+    "id": "indre-soudre.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "conj",
+    "v": "dissoudre",
+    "temps": "au participe passé (masculin singulier)",
+    "r": "dissous",
+    "pr": "",
+    "o": [
+     "dissout",
+     "dissolu"
+    ],
+    "e": "« dissoudre » au participe passé (masculin singulier) : participe passé : dissous, dissous, dissoute, dissoutes.",
+    "alt": [
+     "dissout"
+    ],
+    "src": "verbiste",
+    "id": "indre-soudre.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "conj",
+    "v": "joindre",
+    "temps": "au passé simple",
+    "r": "joignîmes",
+    "pr": "nous",
+    "o": [
+     "joindîmes",
+     "joignions"
+    ],
+    "e": "« joindre » au passé simple : je joignis, tu joignis, il joignit, nous joignîmes, vous joignîtes, ils joignirent.",
+    "src": "verbiste",
+    "id": "indre-soudre.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Nous {craindions>craignions} l'orage toute la nuit.",
+    "e": "Devant une voyelle, radical « craign- » : « craignions ».",
+    "id": "indre-soudre.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le sucre s'est dissous dans le café.",
+    "e": "Correct : participe passé de « dissoudre », « dissous ».",
+    "id": "indre-soudre.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Hier, il ___ enfin l'énigme.",
+    "o": [
+     "résolut",
+     "résolva",
+     "résoudit"
+    ],
+    "a": 0,
+    "e": "Passé simple de « résoudre » : « il résolut ».",
+    "id": "indre-soudre.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "conj",
+    "v": "éteindre",
+    "temps": "à l'imparfait de l'indicatif",
+    "r": "éteignaient",
+    "pr": "ils",
+    "o": [
+     "éteindaient",
+     "éteignent"
+    ],
+    "e": "« éteindre » à l'imparfait de l'indicatif : j'éteignais, tu éteignais, il éteignait, nous éteignions, vous éteigniez, ils éteignaient.",
+    "src": "verbiste",
+    "id": "indre-soudre.17"
+   }
+  ],
+  "bref": "- **-indre** : **gn** devant une voyelle → nous pei**gn**ions, il crai**gn**it, que je joi**gn**e ; participe **peint, craint, joint**.\n- **-soudre** : **solv** devant une voyelle → je réso**lv**ais, que je réso**lv**e ; passé simple il **résolut** ; participes **résolu**, **dissous**."
  },
  {
   "id": "infinitif-participe",
@@ -17919,6 +18622,211 @@ window.PLUME_REGLES = [
    }
   ],
   "bref": "- **on** est un pronom, comme **il** : on mange, on arrive.\n- **ont** est le verbe **avoir** au pluriel : ils ont faim, elles ont fini.\n\n**Le test** : remplacez par **il** ou par **avaient**.\n> On a gagné. → Il a gagné ✔ → **on**\n> Ils ont gagné. → Ils avaient gagné ✔ → **ont**"
+ },
+ {
+  "id": "or-cour-verre",
+  "titre": "or ou hors, cour, cours ou court, vers, vert ou verre",
+  "resume": "Une bague en or, hors du terrain ; la cour de l'école, un cours de piano, il court ; un verre d'eau, un pull vert, vers la plage.",
+  "niveau": "college",
+  "fiche": "- **or** : le métal précieux (une bague en **or**), ou un mot de liaison (**or**, ce jour-là…). **hors** : en dehors (**hors** du terrain, **hors** de danger).\n- la **cour** : un espace (la **cour** de l'école) ou l'entourage d'un roi (la **cour** du roi).\n- le **cours** : une leçon (un **cours** de piano), une rivière (un **cours** d'eau), le déroulement (au **cours** de l'année).\n- **court** : pas long (un film **court**), ou le verbe courir (il **court** vite).\n- un **verre** : la matière ou le récipient (un **verre** d'eau). **vert** : la couleur (une porte **verte**). **vers** : en direction de (**vers** la plage), une ligne de poème, un animal.\n\n**Le test** : cherchez le sens, ou mettez au féminin : court → **courte** ; vert → **verte**.\n\n**Pour aller plus loin**\n- **court** au féminin : une jupe **courte** ; le t de « vert » s'entend dans **verte**.\n- Un **ver** de terre (animal) s'écrit sans s au singulier.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle porte une bague en {hors>or}.",
+    "e": "Le métal : « or ».",
+    "id": "or-cour-verre.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le ballon est sorti {or>hors} du terrain.",
+    "e": "En dehors : « hors ».",
+    "id": "or-cour-verre.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Les enfants jouent dans la {cours>cour}.",
+    "e": "L'espace de l'école : « cour ».",
+    "id": "or-cour-verre.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "J'ai un {cour>cours} de piano ce soir.",
+    "e": "Une leçon : « cours ».",
+    "id": "or-cour-verre.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il {cours>court} très vite.",
+    "e": "Le verbe courir avec « il » : « court ».",
+    "id": "or-cour-verre.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle boit un {vers>verre} d'eau.",
+    "e": "Le récipient : « verre ».",
+    "id": "or-cour-verre.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a peint la porte en {verre>vert}.",
+    "e": "La couleur : « vert ».",
+    "id": "or-cour-verre.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Nous marchons {vert>vers} la plage.",
+    "e": "En direction de : « vers ».",
+    "id": "or-cour-verre.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le cours de dessin a lieu dans la cour.",
+    "e": "Correct : le « cours » (la leçon), la « cour » (l'espace).",
+    "id": "or-cour-verre.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Ce film est trop ___.",
+    "o": [
+     "court",
+     "cours",
+     "cour"
+    ],
+    "a": 0,
+    "e": "Pas long : l'adjectif « court ».",
+    "id": "or-cour-verre.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "cour ou cours ?",
+    "c": [
+     "cour",
+     "cours"
+    ],
+    "items": [
+     [
+      "la … de l'école",
+      0
+     ],
+     [
+      "un … de maths",
+      1
+     ],
+     [
+      "un … d'eau",
+      1
+     ],
+     [
+      "la … du roi",
+      0
+     ],
+     [
+      "au … de l'année",
+      1
+     ],
+     [
+      "une … pavée",
+      0
+     ]
+    ],
+    "e": "L'espace ou l'entourage d'un roi : cour. La leçon, la rivière, le déroulement : cours.",
+    "id": "or-cour-verre.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ce poète écrit de beaux {verres>vers}.",
+    "e": "Les lignes d'un poème : « vers ».",
+    "id": "or-cour-verre.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le {cour>cours} de la rivière est rapide.",
+    "e": "Le déroulement d'une rivière : « cours ».",
+    "id": "or-cour-verre.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Les blessés sont {or>hors} de danger.",
+    "e": "En dehors du danger : « hors ».",
+    "id": "or-cour-verre.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Or, ce jour-là, il pleuvait.",
+    "e": "Correct : « or », mot de liaison qui introduit un fait nouveau.",
+    "id": "or-cour-verre.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Ce vase est en ___.",
+    "o": [
+     "verre",
+     "vert",
+     "vers"
+    ],
+    "a": 0,
+    "e": "La matière : « verre ».",
+    "id": "or-cour-verre.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le roi et sa {cours>cour} sont arrivés.",
+    "e": "L'entourage du roi : « cour ».",
+    "id": "or-cour-verre.17"
+   }
+  ],
+  "bref": "- **or** (métal), **hors** (en dehors) ;\n- la **cour** (espace), un **cours** (leçon, rivière), **court** (pas long ; il court) ;\n- un **verre** (récipient), **vert** (couleur), **vers** (en direction de ; poème)."
  },
  {
   "id": "ou-ou",
@@ -24693,6 +25601,412 @@ window.PLUME_REGLES = [
   "bref": "- **s'y** = **se + y**, devant un verbe : il **s'y** rend → je **m'y** rends.\n- **si** marque une condition ou l'intensité : **si** tu veux ; il fait **si** froid.\n- **ci** = ici, avec un trait d'union : celui-**ci**, **ci**-dessous."
  },
  {
+  "id": "sitot-bientot",
+  "titre": "sitôt ou si tôt, bientôt ou bien tôt",
+  "resume": "Sitôt arrivé (dès que), si tôt (tellement tôt) ; à bientôt (dans peu de temps), bien tôt (très tôt).",
+  "niveau": "lycee",
+  "fiche": "- **sitôt** (un mot) veut dire **dès que, aussitôt** : **sitôt** arrivé, il s'est couché.\n- **si tôt** (deux mots) veut dire **tellement tôt** : pourquoi te lèves-tu **si tôt** ? (on pourrait dire « si tard »)\n- **bientôt** (un mot) veut dire **dans peu de temps** : à **bientôt** ; les vacances arrivent **bientôt**.\n- **bien tôt** (deux mots) veut dire **très tôt** : il est arrivé **bien tôt** ce matin (on pourrait dire « bien tard »).\n\n**Le test** : remplacez par **si tard** ou **bien tard**. Si la phrase reste correcte (avec le sens contraire), écrivez en **deux mots**.\n\n**Pour aller plus loin**\n- **Sitôt dit, sitôt fait** : aussitôt dit, aussitôt fait.\n- **Sitôt** peut se construire avec un nom et un participe : **sitôt** la nuit tombée.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Pourquoi te lèves-tu {sitôt>si tôt} ?",
+    "e": "« Si tard » fonctionne : tellement tôt, en deux mots.",
+    "id": "sitot-bientot.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "{Si tôt>Sitôt} arrivé, il s'est couché.",
+    "e": "Dès qu'il est arrivé : « sitôt », en un mot.",
+    "id": "sitot-bientot.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "À {bien tôt>bientôt} !",
+    "e": "Dans peu de temps : « bientôt ».",
+    "id": "sitot-bientot.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il est arrivé {bientôt>bien tôt} ce matin : à cinq heures.",
+    "e": "« Bien tard » fonctionne : très tôt, en deux mots.",
+    "id": "sitot-bientot.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Les vacances arrivent {bien tôt>bientôt}.",
+    "e": "Dans peu de temps : « bientôt ».",
+    "id": "sitot-bientot.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "{Si tôt>Sitôt} la porte fermée, il a éteint la lumière.",
+    "e": "Dès que la porte a été fermée : « sitôt ».",
+    "id": "sitot-bientot.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Je ne pensais pas te revoir {sitôt>si tôt}.",
+    "e": "« Si tard » fonctionne : tellement tôt, en deux mots.",
+    "id": "sitot-bientot.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il sera {bien tôt>bientôt} midi.",
+    "e": "Dans peu de temps : « bientôt ».",
+    "id": "sitot-bientot.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Sitôt levé, il est parti, bien tôt pour un dimanche.",
+    "e": "Correct : « sitôt » (dès que), « bien tôt » (très tôt).",
+    "id": "sitot-bientot.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "À ___, les amis !",
+    "o": [
+     "bientôt",
+     "bien tôt"
+    ],
+    "a": 0,
+    "e": "Dans peu de temps : « bientôt ».",
+    "id": "sitot-bientot.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "en un mot ou en deux mots ?",
+    "c": [
+     "un mot (sitôt, bientôt)",
+     "deux mots (si tôt, bien tôt)"
+    ],
+    "items": [
+     [
+      "… arrivé, il dormit. (dès que)",
+      0
+     ],
+     [
+      "Il est venu … ce matin. (très tôt)",
+      1
+     ],
+     [
+      "À … !",
+      0
+     ],
+     [
+      "Pourquoi pars-tu … ? (tellement tôt)",
+      1
+     ],
+     [
+      "Il viendra … (dans peu de temps)",
+      0
+     ],
+     [
+      "C'est … pour dîner. (très tôt)",
+      1
+     ]
+    ],
+    "e": "Dès que, dans peu de temps : un mot. Très tôt, tellement tôt : deux mots.",
+    "id": "sitot-bientot.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "{Si tôt>Sitôt} dit, sitôt fait.",
+    "e": "Expression figée « sitôt dit, sitôt fait » (aussitôt dit).",
+    "id": "sitot-bientot.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "C'est {bientôt>bien tôt} pour se coucher : il n'est que huit heures.",
+    "e": "« Bien tard » fonctionne : très tôt, en deux mots.",
+    "id": "sitot-bientot.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il partira {bien tôt>bientôt}, dans quelques jours.",
+    "e": "Dans peu de temps : « bientôt ».",
+    "id": "sitot-bientot.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Je ne pensais pas qu'il partirait si tôt.",
+    "e": "Correct : tellement tôt (« si tard » fonctionne), en deux mots.",
+    "id": "sitot-bientot.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "___ la nuit tombée, les étoiles apparurent.",
+    "o": [
+     "Sitôt",
+     "Si tôt"
+    ],
+    "a": 0,
+    "e": "Dès que la nuit fut tombée : « sitôt ».",
+    "id": "sitot-bientot.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Tu rentres {sitôt>si tôt} aujourd'hui ?",
+    "e": "Tellement tôt (« si tard » fonctionne) : en deux mots.",
+    "id": "sitot-bientot.17"
+   }
+  ],
+  "bref": "- **sitôt** = dès que ; **si tôt** = tellement tôt (≠ si tard).\n- **bientôt** = dans peu de temps ; **bien tôt** = très tôt (≠ bien tard).\n- **Le test** : « si tard », « bien tard » marchent ? → en **deux mots**."
+ },
+ {
+  "id": "son-g-j",
+  "titre": "Le son « g » et le son « j » : g, gu, ge",
+  "resume": "Guitare (gu devant i), pigeon (ge devant o), girafe (g devant i se dit « j »).",
+  "niveau": "college",
+  "fiche": "La lettre **g** se prononce de deux façons :\n- « **j** » devant **e, i, y** : **g**irafe, **g**entil ;\n- « **g** » devant **a, o, u** : **g**âteau, **g**omme, **g**uidon (le u se lit avec le i).\n\nPour avoir le **son « g » devant e ou i**, on ajoute un **u** : **gu**itare, **gu**erre, **gu**êpe, **gu**ide.\n\nPour avoir le **son « j » devant a ou o**, on ajoute un **e** : pi**ge**on, na**ge**oire, ven**ge**ance, bour**ge**on.\n\n**Le test** : prononcez la lettre qui suit le g. Devant e ou i, g se dit « j » ; ajoutez **u** pour « g ». Devant a ou o, g se dit « g » ; ajoutez **e** pour « j ».\n\n**Le piège** : à la fin d'un mot, le son « g » s'écrit souvent **-gue** : ba**gue**, lan**gue**, fi**gue**.\n\n**Pour aller plus loin**\n- **gu** se retrouve dans les verbes en -guer : nous navi**gu**ons.\n- **ge** devant a, o se retrouve dans les verbes en -ger : nous man**ge**ons, il na**ge**ait.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il joue de la {gitare>guitare}.",
+    "e": "Son « g » devant i : « gu », « guitare ».",
+    "id": "son-g-j.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le {pigon>pigeon} mange du pain.",
+    "e": "Son « j » devant o : « ge », « pigeon ».",
+    "id": "son-g-j.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "La {gerre>guerre} est enfin finie.",
+    "e": "Son « g » devant e : « gu », « guerre ».",
+    "id": "son-g-j.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle porte une jolie {bage>bague}.",
+    "e": "Son « g » en fin de mot : « -gue », « bague ».",
+    "id": "son-g-j.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Au zoo, nous avons vu une {guirafe>girafe}.",
+    "e": "Son « j » devant i : g suffit, « girafe ».",
+    "id": "son-g-j.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le {gépard>guépard} court très vite.",
+    "e": "Son « g » devant é : « gu », « guépard ».",
+    "id": "son-g-j.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le poisson a des {nagoires>nageoires}.",
+    "e": "Son « j » devant o : « ge », « nageoires ».",
+    "id": "son-g-j.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le {gide>guide} nous montre le chemin.",
+    "e": "Son « g » devant i : « gu », « guide ».",
+    "id": "son-g-j.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le pigeon s'est posé sur la guitare du garçon.",
+    "e": "Correct : « ge » devant o (pigeon), « gu » devant i (guitare), « g » devant a (garçon).",
+    "id": "son-g-j.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il s'est mordu la ___.",
+    "o": [
+     "langue",
+     "lange"
+    ],
+    "a": 0,
+    "e": "Son « g » en fin de mot : « -gue », « langue ».",
+    "id": "son-g-j.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "g ou gu ?",
+    "c": [
+     "g",
+     "gu"
+    ],
+    "items": [
+     [
+      "…arage",
+      0
+     ],
+     [
+      "…ide",
+      1
+     ],
+     [
+      "…omme",
+      0
+     ],
+     [
+      "…êpe",
+      1
+     ],
+     [
+      "…ant",
+      0
+     ],
+     [
+      "…irlande",
+      1
+     ]
+    ],
+    "e": "Devant a, o : g suffit (garage, gomme, gant). Devant e, i : gu pour le son « g » (guide, guêpe, guirlande).",
+    "id": "son-g-j.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a reçu une {guifle>gifle}.",
+    "e": "Son « j » devant i : g suffit, « gifle ».",
+    "id": "son-g-j.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ce {plongon>plongeon} était parfait.",
+    "e": "Son « j » devant o : « ge », « plongeon ».",
+    "id": "son-g-j.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il criait {vengance>vengeance}.",
+    "e": "Son « j » devant a : « ge », « vengeance ».",
+    "id": "son-g-j.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le guide a montré la cage du geai.",
+    "e": "Correct : « gu » devant i, « ge » pour le son « j » devant a (geai).",
+    "id": "son-g-j.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Elle mange une ___.",
+    "o": [
+     "figue",
+     "fige"
+    ],
+    "a": 0,
+    "e": "Son « g » en fin de mot : « -gue », « figue ».",
+    "id": "son-g-j.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Un {bourgon>bourgeon} apparaît sur la branche.",
+    "e": "Son « j » devant o : « ge », « bourgeon ».",
+    "id": "son-g-j.17"
+   }
+  ],
+  "bref": "- Son « **g** » devant **e, i** : on écrit **gu** → **gu**itare, **gu**erre.\n- Son « **j** » devant **a, o** : on écrit **ge** → pi**ge**on, na**ge**oire.\n- **g** seul devant **e, i** se dit « j » : **g**irafe ; devant **a, o, u**, « g » : **g**âteau."
+ },
+ {
   "id": "son-s",
   "titre": "Le son « s » : s, ss, c, ç, sc",
   "resume": "Poisson (ss entre deux voyelles), glace (c devant e), garçon (ç devant o).",
@@ -26809,6 +28123,215 @@ window.PLUME_REGLES = [
   "bref": "On met un **trait d'union** :\n- entre un **impératif** et son pronom : **dis-moi**, **allez-y** ;\n- quand le sujet est **après le verbe** : **est-ce**, **viens-tu**, **a-t-il** ;\n- dans les **nombres** jusqu'à cent : **vingt-deux** ;\n- dans **peut-être** quand il signifie « sans doute »."
  },
  {
+  "id": "trema",
+  "titre": "Le tréma : naïf, maïs, Noël",
+  "resume": "Le tréma indique qu'on prononce séparément deux voyelles : naïf, maïs, Noël, égoïste.",
+  "niveau": "college",
+  "fiche": "Le **tréma** se place sur **e, i, u** pour indiquer que la voyelle se prononce **à part** de la voyelle qui la précède.\n> naïf, maïs, Noël, égoïste, héroïne, canoë, ouïe, haïr (ils haïssent)\n\nSans tréma, les voyelles se lisent ensemble : **mais** se lit « mè », **maïs** se lit « ma-is ».\n\n**Le test** : prononcez le mot. Entendez-vous deux sons séparés (na-if) ? → tréma.\n\n**Le piège** : au féminin, **aigu** et **ambigu** font **aiguë** et **ambiguë** ; depuis les rectifications de 1990, on peut aussi écrire **aigüe** et **ambigüe**.\n\n**Pour aller plus loin**\n- Le tréma de **haïr** disparaît au singulier du présent : je **hais**, tu **hais**, il **hait** (on prononce « è »), mais nous **haïssons**.\n- **Noël** prend une majuscule et un tréma.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il est très {naif>naïf}.",
+    "e": "On prononce « na-if » : tréma sur le i.",
+    "id": "trema.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Nous mangeons du {mais>maïs} grillé.",
+    "e": "La céréale se prononce « ma-is » : « maïs ». « Mais » est la conjonction.",
+    "id": "trema.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Joyeux {Noel>Noël} !",
+    "e": "On prononce « no-el » : tréma sur le e.",
+    "id": "trema.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il est un peu {égoiste>égoïste}.",
+    "e": "On prononce « égo-iste » : tréma sur le i.",
+    "id": "trema.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ils se {haissent>haïssent}.",
+    "e": "On prononce « ha-issent » : tréma sur le i.",
+    "id": "trema.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "C'est l'{héroine>héroïne} du roman.",
+    "e": "On prononce « héro-ine » : tréma sur le i.",
+    "id": "trema.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a une voix très {aigue>aiguë}.",
+    "e": "Féminin de « aigu » : « aiguë » (ou « aigüe » depuis 1990).",
+    "alt": [
+     "aigüe"
+    ],
+    "id": "trema.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le {canoe>canoë} glisse sur la rivière.",
+    "e": "On prononce « cano-é » : tréma sur le e.",
+    "id": "trema.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le canoë de mon aïeul est rangé dans le garage.",
+    "e": "Correct : « canoë », « aïeul » prennent un tréma.",
+    "id": "trema.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Le ___ est une céréale.",
+    "o": [
+     "maïs",
+     "mais"
+    ],
+    "a": 0,
+    "e": "La céréale : « maïs », avec un tréma.",
+    "id": "trema.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "avec ou sans tréma ?",
+    "c": [
+     "avec tréma",
+     "sans tréma"
+    ],
+    "items": [
+     [
+      "na…f (na-if)",
+      0
+     ],
+     [
+      "m…s (conjonction « mais »)",
+      1
+     ],
+     [
+      "No…l",
+      0
+     ],
+     [
+      "h…e (une haie)",
+      1
+     ],
+     [
+      "égo…ste",
+      0
+     ],
+     [
+      "p…n (le pain)",
+      1
+     ]
+    ],
+    "e": "Deux voyelles prononcées séparément : tréma. Un seul son : pas de tréma.",
+    "id": "trema.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Sa réponse est {ambigue>ambiguë}.",
+    "e": "Féminin de « ambigu » : « ambiguë » (ou « ambigüe » depuis 1990).",
+    "alt": [
+     "ambigüe"
+    ],
+    "id": "trema.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il est d'une grande {naiveté>naïveté}.",
+    "e": "On prononce « na-iveté » : tréma sur le i.",
+    "id": "trema.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "L'{ouie>ouïe} du chien est très fine.",
+    "e": "On prononce « ou-ie » : tréma sur le i.",
+    "id": "trema.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle ressent une douleur aigüe au genou.",
+    "e": "Correct : depuis 1990, « aigüe » est admis, à côté de « aiguë ».",
+    "id": "trema.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Ils ___ le mensonge.",
+    "o": [
+     "haïssent",
+     "haissent"
+    ],
+    "a": 0,
+    "e": "On prononce « ha-issent » : tréma sur le i.",
+    "id": "trema.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Mon {aieul>aïeul} vivait à la campagne.",
+    "e": "On prononce « a-ieul » : tréma sur le i.",
+    "id": "trema.17"
+   }
+  ],
+  "bref": "Le **tréma** (¨) montre qu'on **prononce séparément** deux voyelles :\n> na**ï**f (na-if), ma**ï**s (ma-is), No**ë**l (no-el), égo**ï**ste.\n\nSans tréma, elles font un seul son : **mais** (la conjonction) / **maïs** (la céréale)."
+ },
+ {
   "id": "tu-s",
   "titre": "Avec « tu », toujours un s",
   "resume": "Tu manges, tu veux, tu étais : le verbe conjugué avec « tu » finit par s ou x.",
@@ -27356,6 +28879,210 @@ window.PLUME_REGLES = [
    }
   ],
   "bref": "Le radical de ces verbes change pour garder le même son :\n- **-cer** : **ç** devant a et o → nous commen**ç**ons ;\n- **-ger** : **ge** devant a et o → nous man**ge**ons ;\n- **-eler / -eter** : j'ach**è**te, mais j'appe**ll**e, je je**tt**e ;\n- **-yer** : **i** devant un e muet → j'emplo**i**e."
+ },
+ {
+  "id": "verbes-defectifs",
+  "titre": "Les verbes défectifs : falloir, pleuvoir, gésir, frire",
+  "resume": "Il faut, il pleut (seulement avec « il ») ; ci-gît ; nous faisons frire : les verbes qui n'ont pas toutes leurs formes.",
+  "niveau": "superieur",
+  "fiche": "Un verbe **défectif** n'existe pas à toutes les personnes ou à tous les temps.\n\n- **falloir** et **pleuvoir** (comme **neiger**) ne se conjuguent qu'avec **il** : il **faut**, il **fallait**, il **faudra** ; il **pleut**, il **pleuvait**, il **pleuvra**.\n- **gésir** (être étendu, mort) ne s'emploie qu'au présent et à l'imparfait : il **gît** (avec un accent), ils **gisent**, il **gisait**. Sur les tombes : **ci-gît**.\n- **frire** n'a que quelques formes (je fris, frit) ; ailleurs, on dit **faire frire** : nous **faisons frire** les pommes de terre.\n- **clore** : il **clôt** (ou **clot** depuis 1990), participe **clos** : la séance est **close**.\n\n**Le test** : si une forme paraît étrange (« nous frions », « je faux »), passez par une autre tournure (faire frire, il faut que je…).\n\n**Pour aller plus loin**\n- **pleuvoir** au sens figuré peut avoir un sujet pluriel : les critiques **pleuvent**.\n- **échoir** : la date est **échue** ; le loyer **échoit** le 1er du mois.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il {faux>faut} partir maintenant.",
+    "e": "« Falloir » ne se conjugue qu'avec « il » : « il faut ».",
+    "id": "verbes-defectifs.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ce jour-là, il {pleuva>pleuvait} depuis le matin.",
+    "e": "Imparfait de « pleuvoir » : « il pleuvait ».",
+    "id": "verbes-defectifs.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ici {git>gît} un grand poète.",
+    "e": "« Gésir » au présent : « il gît », avec un accent circonflexe.",
+    "id": "verbes-defectifs.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Nous {frions>faisons frire} les pommes de terre.",
+    "e": "« Frire » n'a pas de forme avec « nous » : on dit « faire frire ».",
+    "id": "verbes-defectifs.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il {faudrat>faudra} se lever tôt demain.",
+    "e": "Futur de « falloir » : « il faudra ».",
+    "id": "verbes-defectifs.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Les blessés {gîsent>gisent} sur le sol.",
+    "e": "« Gésir » avec « ils » : « gisent », sans accent.",
+    "id": "verbes-defectifs.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il {pleuvera>pleuvra} cet après-midi.",
+    "e": "Futur de « pleuvoir » : « il pleuvra ».",
+    "id": "verbes-defectifs.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "La séance est {clôse>close}.",
+    "e": "Le participe de « clore » est « clos », « close », sans accent.",
+    "id": "verbes-defectifs.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ci-gît un soldat inconnu.",
+    "e": "Correct : « ci-gît », formule des tombes.",
+    "id": "verbes-defectifs.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il ___ que tu viennes.",
+    "o": [
+     "faut",
+     "faux",
+     "fault"
+    ],
+    "a": 0,
+    "e": "« Falloir » avec « il » : « il faut ».",
+    "id": "verbes-defectifs.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "forme qui existe ou forme fautive ?",
+    "c": [
+     "forme correcte",
+     "forme fautive"
+    ],
+    "items": [
+     [
+      "il faut",
+      0
+     ],
+     [
+      "je faux",
+      1
+     ],
+     [
+      "il gît",
+      0
+     ],
+     [
+      "nous frions",
+      1
+     ],
+     [
+      "il pleuvra",
+      0
+     ],
+     [
+      "il pleuvera",
+      1
+     ]
+    ],
+    "e": "Falloir et pleuvoir se conjuguent avec « il » ; frire passe par « faire frire ».",
+    "id": "verbes-defectifs.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Les critiques {pleut>pleuvent} sur le nouveau film.",
+    "e": "Au sens figuré, « pleuvoir » peut avoir un sujet pluriel : « pleuvent ».",
+    "id": "verbes-defectifs.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le blessé {gisa>gisait} au bord de la route.",
+    "e": "« Gésir » n'a pas de passé simple : imparfait, « gisait ».",
+    "id": "verbes-defectifs.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le loyer {échoie>échoit} le premier du mois.",
+    "e": "« Échoir » avec « il » : « échoit ».",
+    "id": "verbes-defectifs.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il fallut partir avant l'aube.",
+    "e": "Correct : passé simple de « falloir », avec « il » : « il fallut ».",
+    "id": "verbes-defectifs.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Ils ___ sur le champ de bataille.",
+    "o": [
+     "gisaient",
+     "gisèrent"
+    ],
+    "a": 0,
+    "e": "« Gésir » n'a pas de passé simple : imparfait, « gisaient ».",
+    "id": "verbes-defectifs.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "La date limite est {échute>échue}.",
+    "e": "Participe passé de « échoir » : « échu », « échue ».",
+    "id": "verbes-defectifs.17"
+   }
+  ],
+  "bref": "Certains verbes n'ont **pas toutes leurs formes** :\n- **falloir**, **pleuvoir** : seulement avec **il** → il **faut**, il **pleuvait** ;\n- **gésir** : il **gît**, ci-**gît**, ils **gisent** ;\n- **frire** : nous **faisons frire** (et non « nous frions »)."
  },
  {
   "id": "vingt-cent-mille",

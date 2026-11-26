@@ -14,15 +14,16 @@ Chaque règle se crée en suivant [la procédure](PROCEDURE-CREATION-REGLE.md). 
 3. L'orthographe d'usage (consonnes doubles, accents, -amment / -emment, majuscules, trait d'union) : la catégorie entièrement absente.
 4. La ponctuation, puis les règles 🟢.
 
-## Déjà réalisées (129 règles, 2280 exercices)
+## Déjà réalisées (137 règles, 2416 exercices)
 
 Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases sont originales, sauf celles qui portent une ligne `Source :` (LanguageTool, Verbiste).
 
-### Collège (60 règles)
+### Collège (65 règles)
 
 | Règle | Identifiant | Exercices (socle + avancés) |
 |---|---|---|
 | -ai ou -ais à la fin des verbes | `ai-ais` | 11 + 8 |
+| -ail ou -aille, -eil ou -eille, -euil ou -euille | `ail-aille` | 11 + 6 |
 | a ou as, es ou est, ai, aie ou ait | `a-as-es-est` | 11 + 6 |
 | a ou à | `a-a` | 10 + 23 |
 | Avec « tu », toujours un s | `tu-s` | 11 + 9 |
@@ -33,6 +34,7 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | chaque ou chacun | `chaque-chacun` | 11 + 6 |
 | COD et COI | `cod-coi` | 11 + 8 |
 | Conjuguer les verbes pronominaux | `pronominaux-conj` | 11 + 6 |
+| dans ou d'en, tant ou temps, quelquefois ou quelques fois | `dans-tant` | 11 + 6 |
 | Doubler ou non la consonne | `consonnes-doubles` | 11 + 8 |
 | du ou dû, sur ou sûr, mur ou mûr | `du-du` | 11 + 8 |
 | et ou est | `et-est` | 11 + 8 |
@@ -50,8 +52,10 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | Le féminin des noms et des adjectifs | `feminin` | 11 + 7 |
 | Le pluriel des noms | `pluriel-noms` | 11 + 8 |
 | Le présent des trois groupes | `conj-base-present` | 10 + 5 |
+| Le son « g » et le son « j » : g, gu, ge | `son-g-j` | 11 + 6 |
 | Le son « s » : s, ss, c, ç, sc | `son-s` | 11 + 6 |
 | Le trait d'union | `trait-union` | 11 + 8 |
+| Le tréma : naïf, maïs, Noël | `trema` | 11 + 6 |
 | Les accents : é, è, ê | `accents` | 11 + 8 |
 | Les accents sur les majuscules : À, É, Ç | `majuscules-accentuees` | 11 + 6 |
 | Les lettres muettes en fin de mot | `lettres-muettes` | 11 + 6 |
@@ -67,6 +71,7 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | mes, mais, met ou mets | `mes-mais-met` | 11 + 8 |
 | ni ou n'y | `ni-n-y` | 11 + 7 |
 | on, ont ou on n' | `on-ont` | 11 + 8 |
+| or ou hors, cour, cours ou court, vers, vert ou verre | `or-cour-verre` | 11 + 6 |
 | ou ou où | `ou-ou` | 12 + 8 |
 | parce que ou par ce que | `parce-que` | 11 + 6 |
 | Participe passé : pris, fini, dit, mis | `pp-terminaison` | 11 + 8 |
@@ -83,7 +88,7 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | Verbes en -cer, -ger, -eler, -eter, -yer | `verbes-cer-ger` | 11 + 9 |
 | ça ou sa | `ca-sa` | 11 + 7 |
 
-### Lycée (40 règles)
+### Lycée (42 règles)
 
 | Règle | Identifiant | Exercices (socle + avancés) |
 |---|---|---|
@@ -123,12 +128,14 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | Présent : les verbes en -dre, -indre, -soudre, -cre | `conj-present` | 8 + 9 |
 | Quel, quelle ou qu'elle | `quel-quelle-qu-elle` | 9 + 7 |
 | quoique ou quoi que | `quoique` | 11 + 6 |
+| sitôt ou si tôt, bientôt ou bien tôt | `sitot-bientot` | 11 + 6 |
 | Subjonctif présent : que nous croyions, que j'aie | `conj-subjonctif` | 8 + 8 |
 | Tout, tous, toute, toutes | `tout` | 10 + 7 |
+| Verbes en -indre et -soudre à tous les temps | `indre-soudre` | 11 + 6 |
 | voir ou voire | `voir-voire` | 11 + 6 |
 | Écrire les nombres : vingt, cent, mille | `vingt-cent-mille` | 10 + 6 |
 
-### Supérieur (29 règles)
+### Supérieur (30 règles)
 
 | Règle | Identifiant | Exercices (socle + avancés) |
 |---|---|---|
@@ -148,6 +155,7 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | Les paronymes | `paronymes` | 8 + 7 |
 | Les paronymes, 2e série : irruption, compréhensif, recouvrer | `paronymes-2` | 11 + 6 |
 | Les pléonasmes : monter en haut, sortir dehors | `pleonasmes` | 11 + 6 |
+| Les verbes défectifs : falloir, pleuvoir, gésir, frire | `verbes-defectifs` | 11 + 6 |
 | Les écrits professionnels : formules et tournures | `ecrits-pro` | 11 + 6 |
 | Participe passé : avec « en », avec le « le » neutre, suivi d'un attribut | `pp-cas-difficiles` | 11 + 6 |
 | Participe passé : conclu, inclus, dû | `conj-participe` | 8 + 6 |
@@ -174,11 +182,11 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 - [x] 🟠 davantage / d'avantage — supérieur → `davantage`
 - [x] 🟠 voir / voire — supérieur → `voir-voire`
 - [x] 🟠 censé / sensé — supérieur → `cense-sense`
-- [ ] 🟢 dans / d'en — collège
-- [ ] 🟢 quelquefois / quelques fois — collège
-- [ ] 🟢 tant / temps / t'en — collège
-- [ ] 🟢 sitôt / si tôt, bientôt / bien tôt — lycée
-- [ ] 🟢 tache / tâche, cote / côte / cotte — lycée
+- [x] 🟢 dans / d'en — collège → `dans-tant`
+- [x] 🟢 quelquefois / quelques fois — collège → `dans-tant`
+- [x] 🟢 tant / temps / t'en — collège → `dans-tant`
+- [x] 🟢 sitôt / si tôt, bientôt / bien tôt — lycée → `sitot-bientot`
+- [x] 🟢 tache / tâche, cote / côte / cotte — lycée → `accent-circonflexe`
 
 ## 2. Accords
 
@@ -204,10 +212,10 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 - [x] 🟠 Plus-que-parfait et futur antérieur — collège → `pqp-futur-anterieur`
 - [x] 🟠 Imparfait ou passé simple dans un récit — collège → `imparfait-passe-simple`
 - [x] 🟠 Subjonctif passé — lycée → `subjonctif-passe`
-- [ ] 🟠 Verbes en -indre et -soudre (complet) — lycée
+- [x] 🟠 Verbes en -indre et -soudre (complet) — lycée → `indre-soudre`
 - [x] 🟠 Passif et voix pronominale — lycée → `passif`
 - [x] 🟠 Impératif + pronoms (donne-le-moi, vas-y, manges-en) — lycée → `imperatif-pronoms`
-- [ ] 🟢 Verbes défectifs (falloir, pleuvoir, clore, frire) — supérieur
+- [x] 🟢 Verbes défectifs (falloir, pleuvoir, clore, frire) — supérieur → `verbes-defectifs`
 - [x] 🟢 Subjonctif imparfait (reconnaître, lire) — supérieur → `subjonctif-imparfait`
 
 ## 4. Orthographe d'usage (catégorie à créer)
@@ -221,9 +229,9 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 - [x] 🟠 Préfixes : ac-, ap-, ad-, at-, ir-, il-, im- — lycée → `prefixes-in` (ac-, ap-… déjà dans `consonnes-doubles`)
 - [x] 🟠 Élision et apostrophe (presqu'île, lorsqu'il, jusqu'à) — lycée → `elision`
 - [x] 🟠 Accent circonflexe : quand le garder (dû, sûr, mûr, jeûne) — supérieur → `accent-circonflexe`
-- [ ] 🟢 Le son « g » et « j » : g, ge, gu — collège
-- [ ] 🟢 Noms en -ail / -aille, -eil / -eille, -euil / -euille — collège
-- [ ] 🟢 Tréma (naïf, Noël, aigüe en 1990) — collège
+- [x] 🟢 Le son « g » et « j » : g, ge, gu — collège → `son-g-j`
+- [x] 🟢 Noms en -ail / -aille, -eil / -eille, -euil / -euille — collège → `ail-aille`
+- [x] 🟢 Tréma (naïf, Noël, aigüe en 1990) — collège → `trema`
 - [ ] 🟢 Rectifications orthographiques de 1990 — supérieur
 - [x] 🟢 Abréviations et sigles (M., Mme, n°, etc.) — supérieur → `abreviations`
 
@@ -273,7 +281,7 @@ Homophones
 - [x] 🟠 du / dû, sur / sûr, mur / mûr — lycée → `du-du`
 - [x] 🟠 parce que / par ce que — lycée → `parce-que`
 - [x] 🟠 a / as, es / est, ai / aie / ait (les formes d'être et d'avoir qui se ressemblent) — collège → `a-as-es-est`
-- [ ] 🟢 or / hors, cour / cours / court, vers / vert / verre, compte / conte / comte — collège
+- [x] 🟢 or / hors, cour / cours / court, vers / vert / verre, compte / conte / comte — collège → `or-cour-verre` (compte / conte / comte : `homophones-rares`)
 - [x] 🟢 différent / différend, fond / fonds / fonts, pause / pose, repaire / repère — supérieur → `homophones-rares`
 
 Accords et grammaire
