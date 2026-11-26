@@ -14,11 +14,11 @@ Chaque règle se crée en suivant [la procédure](PROCEDURE-CREATION-REGLE.md). 
 3. L'orthographe d'usage (consonnes doubles, accents, -amment / -emment, majuscules, trait d'union) : la catégorie entièrement absente.
 4. La ponctuation, puis les règles 🟢.
 
-## Déjà réalisées (137 règles, 2416 exercices)
+## Déjà réalisées (148 règles, 2603 exercices)
 
 Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases sont originales, sauf celles qui portent une ligne `Source :` (LanguageTool, Verbiste).
 
-### Collège (65 règles)
+### Collège (67 règles)
 
 | Règle | Identifiant | Exercices (socle + avancés) |
 |---|---|---|
@@ -54,10 +54,12 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | Le présent des trois groupes | `conj-base-present` | 10 + 5 |
 | Le son « g » et le son « j » : g, gu, ge | `son-g-j` | 11 + 6 |
 | Le son « s » : s, ss, c, ç, sc | `son-s` | 11 + 6 |
+| Le son « é » en fin de verbe : -é, -ée, -er, -ez, -ait, -ais | `e-er-ez-ait` | 11 + 6 |
 | Le trait d'union | `trait-union` | 11 + 8 |
 | Le tréma : naïf, maïs, Noël | `trema` | 11 + 6 |
 | Les accents : é, è, ê | `accents` | 11 + 8 |
 | Les accents sur les majuscules : À, É, Ç | `majuscules-accentuees` | 11 + 6 |
+| Les classes de mots : nom, verbe, adjectif, adverbe… | `classes-mots` | 11 + 6 |
 | Les lettres muettes en fin de mot | `lettres-muettes` | 11 + 6 |
 | Les majuscules | `majuscules` | 11 + 8 |
 | Les mots en -tion, -sion, -ssion | `tion-sion` | 11 + 6 |
@@ -88,7 +90,7 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | Verbes en -cer, -ger, -eler, -eter, -yer | `verbes-cer-ger` | 11 + 9 |
 | ça ou sa | `ca-sa` | 11 + 7 |
 
-### Lycée (42 règles)
+### Lycée (49 règles)
 
 | Règle | Identifiant | Exercices (socle + avancés) |
 |---|---|---|
@@ -103,6 +105,7 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | Impératif : va, cueille, aie, veuillez | `conj-imperatif` | 8 + 6 |
 | Indicatif ou subjonctif | `modes-conjonctions` | 9 + 9 |
 | L'accord avec « on » et le « vous » de politesse | `accord-on-vous` | 11 + 6 |
+| L'accord avec « quelque chose », « personne », « rien » | `quelque-chose-personne` | 11 + 6 |
 | L'accord des adjectifs de couleur | `couleurs` | 11 + 8 |
 | L'impératif avec des pronoms : donne-le-moi, vas-y | `imperatif-pronoms` | 11 + 6 |
 | L'interrogation indirecte | `interrogation-indirecte` | 11 + 8 |
@@ -116,18 +119,24 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | Le subjonctif passé : que j'aie fini | `subjonctif-passe` | 11 + 6 |
 | Les adverbes en -amment et -emment | `amment-emment` | 11 + 8 |
 | Les deux-points et le point-virgule | `deux-points` | 11 + 6 |
+| Les guillemets et les citations | `guillemets` | 11 + 6 |
 | Les mots souvent mal orthographiés | `mots-difficiles` | 11 + 8 |
+| Les points de suspension et « etc. » | `points-suspension` | 11 + 6 |
 | Les pronoms relatifs : qui, que, où, lequel | `pronoms-relatifs` | 11 + 8 |
 | Les préfixes il-, ir-, im- : illégal, irréel, immobile | `prefixes-in` | 11 + 6 |
 | Les prépositions : à vélo, en voiture, au Portugal | `prepositions` | 11 + 6 |
+| Les registres de langue : familier, courant, soutenu | `registres-langue` | 11 + 6 |
+| Millier, dizaine, million et les ordinaux | `millier-ordinaux` | 11 + 6 |
 | même ou mêmes | `meme` | 11 + 6 |
 | notre ou nôtre, votre ou vôtre | `notre-notre` | 11 + 7 |
 | Nous criions, nous payions, nous gagnions : verbes en -ier, -yer, -gner, -iller | `ier-yer-gner` | 11 + 6 |
 | Participe passé avec avoir : le COD placé avant | `pp-cod-avant` | 9 + 7 |
+| Passer du discours direct au discours indirect | `discours-indirect` | 11 + 6 |
 | plutôt ou plus tôt | `plutot-plus-tot` | 12 + 7 |
 | Présent : les verbes en -dre, -indre, -soudre, -cre | `conj-present` | 8 + 9 |
 | Quel, quelle ou qu'elle | `quel-quelle-qu-elle` | 9 + 7 |
 | quoique ou quoi que | `quoique` | 11 + 6 |
+| Repérer les propositions subordonnées | `subordonnees` | 11 + 6 |
 | sitôt ou si tôt, bientôt ou bien tôt | `sitot-bientot` | 11 + 6 |
 | Subjonctif présent : que nous croyions, que j'aie | `conj-subjonctif` | 8 + 8 |
 | Tout, tous, toute, toutes | `tout` | 10 + 7 |
@@ -135,7 +144,7 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | voir ou voire | `voir-voire` | 11 + 6 |
 | Écrire les nombres : vingt, cent, mille | `vingt-cent-mille` | 10 + 6 |
 
-### Supérieur (30 règles)
+### Supérieur (32 règles)
 
 | Règle | Identifiant | Exercices (socle + avancés) |
 |---|---|---|
@@ -151,10 +160,12 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | Les adjectifs composés : nouveau-nés, grandes ouvertes, haut placés | `adjectifs-composes` | 11 + 6 |
 | Les anglicismes à éviter | `anglicismes` | 11 + 6 |
 | Les barbarismes : formes déformées à éviter | `barbarismes` | 11 + 6 |
+| Les espaces autour de la ponctuation | `espaces-ponctuation` | 11 + 6 |
 | Les noms qui changent de genre : délice, orgue, gens, quelque chose | `noms-double-genre` | 11 + 6 |
 | Les paronymes | `paronymes` | 8 + 7 |
 | Les paronymes, 2e série : irruption, compréhensif, recouvrer | `paronymes-2` | 11 + 6 |
 | Les pléonasmes : monter en haut, sortir dehors | `pleonasmes` | 11 + 6 |
+| Les rectifications orthographiques de 1990 | `rectifications-1990` | 11 + 6 |
 | Les verbes défectifs : falloir, pleuvoir, gésir, frire | `verbes-defectifs` | 11 + 6 |
 | Les écrits professionnels : formules et tournures | `ecrits-pro` | 11 + 6 |
 | Participe passé : avec « en », avec le « le » neutre, suivi d'un attribut | `pp-cas-difficiles` | 11 + 6 |
@@ -177,7 +188,7 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 - [x] 🟠 si / s'y / ci — collège → `si-s-y`
 - [x] 🟠 ni / n'y — collège → `ni-n-y`
 - [x] 🟠 près / prêt — collège → `pres-pret`
-- [ ] 🟠 -é / -ée / -er / -ez / -ait (version complète) — collège
+- [x] 🟠 -é / -ée / -er / -ez / -ait (version complète) — collège → `e-er-ez-ait`
 - [x] 🟠 quoique / quoi que — supérieur → `quoique`
 - [x] 🟠 davantage / d'avantage — supérieur → `davantage`
 - [x] 🟠 voir / voire — supérieur → `voir-voire`
@@ -200,8 +211,8 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 - [x] 🟠 Sujets coordonnés (ou, ni, comme, ainsi que, avec) — supérieur → `sujets-coordonnes`
 - [x] 🟠 Noms collectifs (une foule de, un grand nombre de, la moitié de) — supérieur → `noms-collectifs`
 - [x] 🟠 Participe passé des verbes impersonnels et de coûter, valoir, peser, courir — supérieur → `pp-couter-valoir`
-- [ ] 🟢 Accord de « quelque chose », « personne », « rien » — lycée
-- [ ] 🟢 Un millier, une dizaine, accord des ordinaux — lycée
+- [x] 🟢 Accord de « quelque chose », « personne », « rien » — lycée → `quelque-chose-personne`
+- [x] 🟢 Un millier, une dizaine, accord des ordinaux — lycée → `millier-ordinaux`
 - [x] 🟢 Adjectifs composés (des enfants nouveau-nés, ivres morts) — supérieur → `adjectifs-composes`
 - [x] 🟢 Accord de « possible » (le plus de fautes possible) — supérieur → `accord-possible`
 - [x] 🟢 Participe passé avec « en » et avec le « le » neutre — supérieur → `pp-cas-difficiles`
@@ -232,25 +243,25 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 - [x] 🟢 Le son « g » et « j » : g, ge, gu — collège → `son-g-j`
 - [x] 🟢 Noms en -ail / -aille, -eil / -eille, -euil / -euille — collège → `ail-aille`
 - [x] 🟢 Tréma (naïf, Noël, aigüe en 1990) — collège → `trema`
-- [ ] 🟢 Rectifications orthographiques de 1990 — supérieur
+- [x] 🟢 Rectifications orthographiques de 1990 — supérieur → `rectifications-1990`
 - [x] 🟢 Abréviations et sigles (M., Mme, n°, etc.) — supérieur → `abreviations`
 
 ## 5. Grammaire (catégorie à créer)
 
-- [ ] 🟠 Classes de mots (nom, verbe, adjectif, adverbe, préposition…) — collège
+- [x] 🟠 Classes de mots (nom, verbe, adjectif, adverbe, préposition…) — collège → `classes-mots`
 - [x] 🟠 Attribut du sujet — collège → `attribut-sujet`
 - [x] 🟠 Pronoms personnels COD et COI (le, la, lui, leur, en, y) — collège → `en-y` (le, la, lui, leur : `cod-coi`)
 - [x] 🟠 Prépositions : à / de, en / dans (aller à vélo, en voiture) — lycée → `prepositions`
-- [ ] 🟢 Discours direct et indirect — lycée
-- [ ] 🟢 Propositions subordonnées (repérage) — lycée
+- [x] 🟢 Discours direct et indirect — lycée → `discours-indirect`
+- [x] 🟢 Propositions subordonnées (repérage) — lycée → `subordonnees`
 
 ## 6. Ponctuation et typographie (catégorie à créer)
 
 - [x] 🟠 Point-virgule et deux-points — lycée → `deux-points`
 - [x] 🟠 Les majuscules accentuées (À, É) — collège → `majuscules-accentuees`
-- [ ] 🟠 Espaces avant ; : ! ? et dans les guillemets « » — supérieur
-- [ ] 🟢 Guillemets et citations — lycée
-- [ ] 🟢 Points de suspension et « etc. » — lycée
+- [x] 🟠 Espaces avant ; : ! ? et dans les guillemets « » — supérieur → `espaces-ponctuation`
+- [x] 🟢 Guillemets et citations — lycée → `guillemets`
+- [x] 🟢 Points de suspension et « etc. » — lycée → `points-suspension`
 - [x] 🟢 Nombres en chiffres ou en lettres, séparateurs, dates — supérieur → `dates-nombres`
 
 ## 7. Bien écrire et vocabulaire
@@ -261,7 +272,7 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 - [x] 🟠 Paronymes, 2e série (éruption / irruption, compréhensible / compréhensif) — supérieur → `paronymes-2`
 - [x] 🟠 « Malgré que », « de manière à ce que » — supérieur → `tournures-critiquees`
 - [x] 🟠 Genre des noms piégeux (un astérisque, une acné, un pétale, une oasis) — supérieur → `genre-noms`
-- [ ] 🟢 Registres de langue (familier, courant, soutenu) — lycée
+- [x] 🟢 Registres de langue (familier, courant, soutenu) — lycée → `registres-langue`
 - [x] 🟢 Noms qui changent de genre (amour, délice, orgue) — supérieur → `noms-double-genre`
 
 ## 8. Écrits professionnels (catégorie à créer)

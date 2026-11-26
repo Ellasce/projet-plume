@@ -5550,6 +5550,299 @@ window.PLUME_REGLES = [
   "bref": "- **chaque** est suivi d'un **nom** : **chaque** élève, **chaque** jour.\n- **chacun** s'emploie **seul** : **chacun** doit venir ; ces livres coûtent dix euros **chacun**.\n- Toujours au **singulier** : chaque enfant **a**, chacun **a**."
  },
  {
+  "id": "classes-mots",
+  "titre": "Les classes de mots : nom, verbe, adjectif, adverbe…",
+  "resume": "Nom, verbe, adjectif, adverbe, déterminant, pronom, préposition, conjonction : reconnaitre la classe d'un mot pour bien l'accorder.",
+  "niveau": "college",
+  "fiche": "**Les mots variables** changent de forme (genre, nombre, personne) :\n- le **nom** désigne un être, une chose, une idée : un **chien**, la **joie** ;\n- le **déterminant** se place devant le nom : **le**, **une**, **mes**, **ce**, **plusieurs** ;\n- l'**adjectif** précise le nom : une robe **rouge** ;\n- le **pronom** remplace un nom : **il**, **elle**, **celui-ci**, **le** (je le vois) ;\n- le **verbe** exprime une action ou un état et se conjugue : il **court**, elle **est**.\n\n**Les mots invariables** ne changent jamais :\n- l'**adverbe** modifie un verbe, un adjectif ou un autre adverbe : il court **vite**, **très** grand ;\n- la **préposition** introduit un complément : **à**, **de**, **pour**, **sans**, **avec** ;\n- la **conjonction** relie des mots ou des propositions : **et**, **mais**, **ou**, **donc**, **que**, **quand** ;\n- l'**interjection** exprime une émotion : **oh**, **hélas**, **bravo**.\n\n**Le test** : peut-on mettre « le » ou « un » devant ? → **nom**. Peut-on le conjuguer ? → **verbe**. Peut-on le mettre au féminin pour qualifier un nom ? → **adjectif**.\n\n**Le piège** : un même mot change de classe selon la phrase. Il **mange** (verbe) ; le **manger** (nom) ; il parle **fort** (adverbe) ; un café **fort** (adjectif).\n\n**Pour aller plus loin**\n- La classe d'un mot ne change pas sa fonction : un nom peut être sujet, COD, complément…\n- Les adverbes en **-ment** viennent souvent d'un adjectif : lent → lentement.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « le chat dort », « chat » est un ___.",
+    "o": [
+     "nom",
+     "verbe",
+     "adjectif"
+    ],
+    "a": 0,
+    "e": "On peut mettre « le » devant : « chat » est un nom.",
+    "id": "classes-mots.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « elle court vite », « vite » est un ___.",
+    "o": [
+     "adverbe",
+     "adjectif",
+     "verbe"
+    ],
+    "a": 0,
+    "e": "« Vite » modifie le verbe « court » et ne s'accorde pas : adverbe.",
+    "id": "classes-mots.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « une robe rouge », « rouge » est un ___.",
+    "o": [
+     "adjectif",
+     "nom",
+     "adverbe"
+    ],
+    "a": 0,
+    "e": "« Rouge » précise le nom « robe » : adjectif.",
+    "id": "classes-mots.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « je le vois », « le » est un ___.",
+    "o": [
+     "pronom",
+     "déterminant",
+     "nom"
+    ],
+    "a": 0,
+    "e": "« Le » remplace un nom et se place devant le verbe : pronom.",
+    "id": "classes-mots.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « il part sans moi », « sans » est une ___.",
+    "o": [
+     "préposition",
+     "conjonction",
+     "adverbe"
+    ],
+    "a": 0,
+    "e": "« Sans » introduit le complément « moi » : préposition.",
+    "id": "classes-mots.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « il pleut mais je sors », « mais » est une ___.",
+    "o": [
+     "conjonction",
+     "préposition",
+     "adverbe"
+    ],
+    "a": 0,
+    "e": "« Mais » relie deux propositions : conjonction de coordination.",
+    "id": "classes-mots.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « nous chantons », « chantons » est un ___.",
+    "o": [
+     "verbe",
+     "nom",
+     "adjectif"
+    ],
+    "a": 0,
+    "e": "« Chantons » est conjugué : verbe.",
+    "id": "classes-mots.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « mes amis arrivent », « mes » est un ___.",
+    "o": [
+     "déterminant",
+     "pronom",
+     "adjectif"
+    ],
+    "a": 0,
+    "e": "« Mes » se place devant le nom « amis » : déterminant possessif.",
+    "id": "classes-mots.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Dans cette phrase, « très » est un adverbe : le gâteau est très bon.",
+    "e": "Correct : « très » modifie l'adjectif « bon » et ne s'accorde pas.",
+    "id": "classes-mots.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « hélas, il est parti », « hélas » est une ___.",
+    "o": [
+     "interjection",
+     "conjonction",
+     "adverbe"
+    ],
+    "a": 0,
+    "e": "« Hélas » exprime une émotion : interjection.",
+    "id": "classes-mots.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "mot variable ou invariable ?",
+    "c": [
+     "variable",
+     "invariable"
+    ],
+    "items": [
+     [
+      "un nom",
+      0
+     ],
+     [
+      "un adverbe",
+      1
+     ],
+     [
+      "un adjectif",
+      0
+     ],
+     [
+      "une préposition",
+      1
+     ],
+     [
+      "un verbe",
+      0
+     ],
+     [
+      "une conjonction",
+      1
+     ]
+    ],
+    "e": "Noms, adjectifs, déterminants, pronoms et verbes varient ; adverbes, prépositions, conjonctions et interjections, jamais.",
+    "id": "classes-mots.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « il parle fort », « fort » est un ___.",
+    "o": [
+     "adverbe",
+     "adjectif"
+    ],
+    "a": 0,
+    "e": "« Fort » modifie le verbe « parle » et reste invariable : adverbe.",
+    "id": "classes-mots.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « le savoir est précieux », « savoir » est un ___.",
+    "o": [
+     "nom",
+     "verbe"
+    ],
+    "a": 0,
+    "e": "Précédé du déterminant « le », « savoir » est ici un nom.",
+    "id": "classes-mots.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elles parlent trop {fortes>fort}.",
+    "e": "« Fort » modifie le verbe « parlent » : c'est un adverbe, invariable.",
+    "id": "classes-mots.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ils sont restés tard parce qu'ils parlaient doucement.",
+    "e": "Correct : « tard » et « doucement » sont des adverbes, invariables.",
+    "id": "classes-mots.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « elle est partie avant lui », « avant » est une ___.",
+    "o": [
+     "préposition",
+     "conjonction",
+     "adjectif"
+    ],
+    "a": 0,
+    "e": "« Avant » introduit le complément « lui » : préposition.",
+    "id": "classes-mots.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "adjectif ou adverbe ?",
+    "c": [
+     "adjectif",
+     "adverbe"
+    ],
+    "items": [
+     [
+      "un café fort",
+      0
+     ],
+     [
+      "il crie fort",
+      1
+     ],
+     [
+      "une voix douce",
+      0
+     ],
+     [
+      "il parle doucement",
+      1
+     ],
+     [
+      "un mur haut",
+      0
+     ],
+     [
+      "il saute haut",
+      1
+     ]
+    ],
+    "e": "L'adjectif précise un nom et s'accorde ; l'adverbe modifie un verbe et reste invariable.",
+    "id": "classes-mots.17"
+   }
+  ],
+  "bref": "- **Variables** : **nom** (une table), **déterminant** (la, mes), **adjectif** (rouge), **pronom** (elle), **verbe** (chanter).\n- **Invariables** : **adverbe** (vite), **préposition** (avec), **conjonction** (mais), **interjection** (hélas).\n- Un mot peut changer de classe : **le** chat (déterminant) / je **le** vois (pronom)."
+ },
+ {
   "id": "cod-coi",
   "titre": "COD et COI",
   "resume": "Le complément direct se rattache sans préposition ; l'indirect avec « à » ou « de ».",
@@ -10765,6 +11058,252 @@ window.PLUME_REGLES = [
   "bref": "- **Deux-points** ( : ) pour **annoncer** : une explication, une liste, une citation → elle n'est pas venue **:** elle était malade.\n- **Point-virgule** ( ; ) pour **relier** deux phrases de même importance → les uns lisaient **;** les autres jouaient.\n- Après l'un ou l'autre, **minuscule**."
  },
  {
+  "id": "discours-indirect",
+  "titre": "Passer du discours direct au discours indirect",
+  "resume": "Il dit : « Je viendrai demain. » → Il dit qu'il viendra le lendemain : pronoms, temps et indicateurs de temps changent.",
+  "niveau": "lycee",
+  "fiche": "**Le discours direct** cite les paroles telles quelles : Elle a dit : « Je suis fatiguée. »\n**Le discours indirect** les intègre dans la phrase : Elle a dit **qu'elle était** fatiguée.\n\n**1. Les pronoms changent** : je, me, mon → il / elle, le / la, son.\n> Il a dit : « J'ai perdu **mon** livre. » → Il a dit qu'**il** avait perdu **son** livre.\n\n**2. Les temps changent** si le verbe introducteur est au passé :\n- présent → **imparfait** : « Je pars » → il a dit qu'il **partait** ;\n- passé composé → **plus-que-parfait** : « J'ai fini » → il a dit qu'il **avait fini** ;\n- futur → **conditionnel présent** : « Je viendrai » → il a dit qu'il **viendrait**.\n\n**3. Les repères de temps et de lieu changent** : demain → **le lendemain** ; hier → **la veille** ; aujourd'hui → **ce jour-là** ; ici → **là**.\n\n**4. Questions et ordres** :\n- « Est-ce que tu viens ? » → il demande **si** je viens ;\n- « Qu'est-ce que tu veux ? » → il demande **ce que** je veux ;\n- « Viens ! » → il me dit **de** venir.\n\n**Le test** : relisez la phrase comme si vous étiez celui qui la rapporte : qui parle, et quand ?\n\n**Pour aller plus loin**\n- Si le verbe introducteur est au présent, les temps ne changent pas : il dit qu'il **viendra**.\n- Le discours indirect libre (fréquent dans les romans) supprime le verbe introducteur : Il viendrait le lendemain, c'était promis.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il m'a demandé {est-ce que>si} je venais.",
+    "e": "Au discours indirect, la question totale est introduite par « si ».",
+    "id": "discours-indirect.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Elle a dit : « Je partirai demain. » → Elle a dit qu'elle ___ le lendemain.",
+    "o": [
+     "partirait",
+     "partira",
+     "partirai"
+    ],
+    "a": 0,
+    "e": "Après un verbe introducteur au passé, le futur devient conditionnel : « partirait ».",
+    "id": "discours-indirect.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il m'a demandé {qu'est-ce que>ce que} je voulais.",
+    "e": "Au discours indirect, « qu'est-ce que » devient « ce que ».",
+    "id": "discours-indirect.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Paul a dit : « Je suis fatigué. » → Paul a dit qu'il ___ fatigué.",
+    "o": [
+     "était",
+     "est",
+     "sera"
+    ],
+    "a": 0,
+    "e": "Après un verbe introducteur au passé, le présent devient imparfait : « était ».",
+    "id": "discours-indirect.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il m'a crié : « Attends ! » → Il m'a crié ___.",
+    "o": [
+     "d'attendre",
+     "attends",
+     "que j'attends"
+    ],
+    "a": 0,
+    "e": "L'impératif devient « de » + infinitif : « d'attendre ».",
+    "id": "discours-indirect.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il a dit : « J'ai perdu mes clés. » → Il a dit qu'il ___ ses clés.",
+    "o": [
+     "avait perdu",
+     "a perdu",
+     "perdra"
+    ],
+    "a": 0,
+    "e": "Après un verbe introducteur au passé, le passé composé devient plus-que-parfait : « avait perdu ».",
+    "id": "discours-indirect.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a annoncé qu'il viendrait {demain>le lendemain}.",
+    "e": "Au discours indirect passé, « demain » devient « le lendemain ».",
+    "id": "discours-indirect.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Elle a dit : « Je l'ai vu hier. » → Elle a dit qu'elle l'avait vu ___.",
+    "o": [
+     "la veille",
+     "hier",
+     "demain"
+    ],
+    "a": 0,
+    "e": "Au discours indirect passé, « hier » devient « la veille ».",
+    "id": "discours-indirect.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le guide nous a demandé si nous avions bien dormi.",
+    "e": "Correct : question totale introduite par « si », passé composé devenu plus-que-parfait.",
+    "id": "discours-indirect.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il m'a demandé ___ me faisait peur.",
+    "o": [
+     "ce qui",
+     "qu'est-ce qui",
+     "ce que"
+    ],
+    "a": 0,
+    "e": "Au discours indirect, « qu'est-ce qui » devient « ce qui ».",
+    "id": "discours-indirect.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "discours direct ou indirect ?",
+    "c": [
+     "discours direct",
+     "discours indirect"
+    ],
+    "items": [
+     [
+      "Il a dit : « Je pars. »",
+      0
+     ],
+     [
+      "Il a dit qu'il partait.",
+      1
+     ],
+     [
+      "Elle demande : « Tu viens ? »",
+      0
+     ],
+     [
+      "Elle demande si je viens.",
+      1
+     ],
+     [
+      "Il crie : « Arrête ! »",
+      0
+     ],
+     [
+      "Il me crie d'arrêter.",
+      1
+     ]
+    ],
+    "e": "Le discours direct cite les paroles entre guillemets ; le discours indirect les intègre dans une subordonnée.",
+    "id": "discours-indirect.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il a dit : « Je reviendrai ici. » → Il a dit qu'il reviendrait ___.",
+    "o": [
+     "là",
+     "ici"
+    ],
+    "a": 0,
+    "e": "Au discours indirect, « ici » devient « là ».",
+    "id": "discours-indirect.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle m'a dit qu'elle avait terminé son travail {aujourd'hui>ce jour-là}.",
+    "e": "Au discours indirect passé, « aujourd'hui » devient « ce jour-là ».",
+    "id": "discours-indirect.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il dit qu'il ___ demain.",
+    "o": [
+     "viendra",
+     "viendrait",
+     "viendrais"
+    ],
+    "a": 0,
+    "e": "Le verbe introducteur est au présent : le futur ne change pas.",
+    "id": "discours-indirect.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ma sœur m'a demandé pourquoi je riais.",
+    "e": "Correct : « pourquoi » se garde ; le présent « ris » devient l'imparfait « riais ».",
+    "id": "discours-indirect.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il a dit : « J'aime mon travail. » → Il a dit qu'il aimait ___ travail.",
+    "o": [
+     "son",
+     "mon",
+     "ton"
+    ],
+    "a": 0,
+    "e": "Au discours indirect, le possessif change selon celui qui rapporte : « mon » → « son ».",
+    "id": "discours-indirect.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le professeur nous a demandé si nous {avons>avions} compris.",
+    "e": "« Avez-vous compris ? » est au passé composé ; après un verbe introducteur au passé, il devient plus-que-parfait : « avions compris ».",
+    "id": "discours-indirect.17"
+   }
+  ],
+  "bref": "> Il a dit : « **Je viendrai demain**. » → Il a dit qu'**il viendrait le lendemain**.\n\n- pronoms : je → **il** ; mon → **son** ;\n- temps (verbe introducteur au passé) : présent → **imparfait**, futur → **conditionnel**, passé composé → **plus-que-parfait** ;\n- demain → **le lendemain**, hier → **la veille** ;\n- question : « Est-ce que… ? » → **si** ; impératif → **de** + infinitif."
+ },
+ {
   "id": "dont-que",
   "titre": "dont ou que",
   "resume": "« Dont » remplace un complément introduit par « de ».",
@@ -11206,6 +11745,223 @@ window.PLUME_REGLES = [
    }
   ],
   "bref": "- **dû** (avec accent) vient du verbe **devoir** : j'ai **dû** partir. Sinon, **du** : **du** pain.\n- **sûr** = **certain** : je suis **sûr**. Sinon, **sur** : **sur** la table.\n- **mûr** = **à point** : un fruit **mûr**. Sinon, **mur** : le **mur**."
+ },
+ {
+  "id": "e-er-ez-ait",
+  "titre": "Le son « é » en fin de verbe : -é, -ée, -er, -ez, -ait, -ais",
+  "resume": "Il a chanté, elle est partie, il faut chanter, vous chantez, il chantait : choisir la bonne terminaison du son « é ».",
+  "niveau": "college",
+  "fiche": "Toutes ces terminaisons se prononcent presque pareil. On choisit grâce à des **tests**.\n\n**1. Y a-t-il un auxiliaire (avoir, être) juste avant ?**\n- Oui → **participe passé** : -é, -ée, -és, -ées. Il a **mangé**. Elle est **tombée**.\n- Avec **être**, il s'accorde avec le sujet : elles sont **arrivées**.\n\n**2. Pas d'auxiliaire, et le verbe suit une préposition ou un autre verbe ?**\n- → **infinitif** en -er (test : « prendre ») : il veut **manger** ; avant de **partir**.\n\n**3. Le sujet est « vous » ?**\n- → **-ez** : vous **mangez**.\n\n**4. Le verbe est seul, conjugué, et raconte une action passée qui dure ?**\n- → **imparfait** : je **mangeais**, tu **mangeais**, il **mangeait**, ils **mangeaient**.\n- Test : remplacez le sujet par « nous » → nous **mangions** : c'est l'imparfait.\n\n**5. Le participe sans auxiliaire, à côté d'un nom** s'accorde comme un adjectif : une porte **fermée**, des fruits **abîmés**.\n\n**Le test rapide** : remplacez par **prendre** / **pris** / **prenait**. On entend la bonne forme.\n\n**Pour aller plus loin**\n- **Il a mangé** (passé composé) / **il mangeait** (imparfait) : l'auxiliaire fait la différence.\n- **Je mangerai** (futur, -ai) / **je mangerais** (conditionnel, -ais) : remplacez par « il » → il mangera / il mangerait.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Hier, elle {chanté>chantait} dans la chorale.",
+    "e": "Pas d'auxiliaire, action passée qui dure : imparfait « chantait » (elle prenait).",
+    "id": "e-er-ez-ait.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elles sont {arrivé>arrivées} en retard.",
+    "e": "Avec « être », le participe s'accorde avec « elles » : « arrivées ».",
+    "id": "e-er-ez-ait.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il ___ souvent la télévision le soir.",
+    "o": [
+     "regardait",
+     "regardé",
+     "regarder"
+    ],
+    "a": 0,
+    "e": "Pas d'auxiliaire : imparfait « regardait » (il prenait).",
+    "id": "e-er-ez-ait.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Je {jouait>jouais} dehors quand il a plu.",
+    "e": "Avec « je », l'imparfait se termine par « -ais ».",
+    "id": "e-er-ez-ait.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "La fenêtre {fermer>fermée} laisse passer le froid.",
+    "e": "Participe employé avec le nom « fenêtre » (féminin) : « fermée ».",
+    "id": "e-er-ez-ait.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Vous ___ trop vite.",
+    "o": [
+     "marchez",
+     "marcher",
+     "marché"
+    ],
+    "a": 0,
+    "e": "Le sujet est « vous » : « -ez ».",
+    "id": "e-er-ez-ait.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Les enfants {jouait>jouaient} au ballon.",
+    "e": "Le sujet est pluriel : imparfait « jouaient ».",
+    "id": "e-er-ez-ait.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a {laver>lavé} la voiture.",
+    "e": "Après l'auxiliaire « avoir » : participe « lavé » (il a pris).",
+    "id": "e-er-ez-ait.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Quand nous étions petits, nous allions jouer au parc et nous rentrions fatigués.",
+    "e": "Correct : imparfait (« étions », « allions », « rentrions »), infinitif « jouer », participe « fatigués ».",
+    "id": "e-er-ez-ait.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Elle est ___ à la maison.",
+    "o": [
+     "restée",
+     "resté",
+     "rester"
+    ],
+    "a": 0,
+    "e": "Avec « être », le participe s'accorde avec « elle » : « restée ».",
+    "id": "e-er-ez-ait.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "imparfait ou participe passé ?",
+    "c": [
+     "imparfait (-ait)",
+     "participe passé (-é)"
+    ],
+    "items": [
+     [
+      "il … souvent (chanter)",
+      0
+     ],
+     [
+      "il a … (chanter)",
+      1
+     ],
+     [
+      "elle … chaque soir (danser)",
+      0
+     ],
+     [
+      "nous avons … (manger)",
+      1
+     ],
+     [
+      "autrefois, on … dehors (jouer)",
+      0
+     ],
+     [
+      "ils ont … (gagner)",
+      1
+     ]
+    ],
+    "e": "Avec un auxiliaire : participe passé. Sans auxiliaire, action passée qui dure : imparfait.",
+    "id": "e-er-ez-ait.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Les lettres {envoyé>envoyées} hier sont arrivées.",
+    "e": "Participe employé avec le nom « lettres » (féminin pluriel) : « envoyées ».",
+    "id": "e-er-ez-ait.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Tu {rêvait>rêvais} souvent de voyages.",
+    "e": "Avec « tu », l'imparfait se termine par « -ais ».",
+    "id": "e-er-ez-ait.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il commençait à pleuvoir, alors nous avons rangé les chaises.",
+    "e": "Correct : infinitif après « commencer à », participe après « avons ».",
+    "id": "e-er-ez-ait.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Ils se sont ___ dans la forêt.",
+    "o": [
+     "promenés",
+     "promener",
+     "promenaient"
+    ],
+    "a": 0,
+    "e": "Après l'auxiliaire « être », participe accordé avec « ils » : « promenés ».",
+    "id": "e-er-ez-ait.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Autrefois, mes grands-parents {habité>habitaient} à la campagne.",
+    "e": "Pas d'auxiliaire, habitude passée, sujet pluriel : imparfait « habitaient ».",
+    "id": "e-er-ez-ait.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il n'a rien {manger>mangé} depuis ce matin.",
+    "e": "Après l'auxiliaire « avoir » (« il n'a rien pris ») : participe « mangé ».",
+    "id": "e-er-ez-ait.17"
+   }
+  ],
+  "bref": "- **-er** : infinitif (on peut dire « prendre ») → il faut **chanter** ;\n- **-é, -ée, -és, -ées** : participe (on peut dire « pris ») → il a **chanté**, elles sont **arrivées** ;\n- **-ez** : avec **vous** → vous **chantez** ;\n- **-ais, -ait, -aient** : imparfait, sans auxiliaire → je **chantais**, il **chantait**, ils **chantaient**."
  },
  {
   "id": "ecrits-pro",
@@ -11816,6 +12572,295 @@ window.PLUME_REGLES = [
    }
   ],
   "bref": "- **en** remplace **de** + une chose : du pain → j'**en** veux ; parler **de** ce film → j'**en** parle.\n- **y** remplace **à** + une chose, ou un **lieu** : penser **à** ton voyage → j'**y** pense ; aller **à** Paris → j'**y** vais.\n- Pour une **personne** avec à : **lui, leur** → je **lui** téléphone."
+ },
+ {
+  "id": "espaces-ponctuation",
+  "titre": "Les espaces autour de la ponctuation",
+  "resume": "Une espace avant ; : ! ? et à l'intérieur des guillemets « », aucune avant le point et la virgule : la typographie française.",
+  "niveau": "superieur",
+  "fiche": "En français, les espaces autour de la ponctuation suivent une règle simple.\n\n**Les signes simples** (une seule partie) : **pas d'espace avant**, une espace après.\n> Il pleut. Paul, viens ici… Nous partons.\n\n**Les signes doubles** (deux parties superposées : ; : ! ?) : **une espace avant**, une espace après.\n> Attention ! Tu viens ? Voici la liste : pain, lait ; fromage.\n\n**Les guillemets français** « » : une espace **après** le guillemet ouvrant et **avant** le guillemet fermant.\n> Il a dit : « Je reviens. »\n\n**Les parenthèses et les crochets** : une espace **à l'extérieur**, **aucune à l'intérieur**.\n> Le musée (fermé le lundi) ouvre à 9 h.\n\n**Le test** : le signe a-t-il deux parties (; : ! ? « »)  ? Alors il prend une espace des deux côtés.\n\n**L'espace insécable** : l'espace placée avant ; : ! ? » (et après «) doit être insécable, pour que le signe ne passe pas seul à la ligne suivante.\n\n**Pour aller plus loin**\n- L'anglais ne met **pas** d'espace avant ; : ! ? : ne pas transposer cet usage en français.\n- Le tiret d'incise s'entoure d'espaces : il est venu — enfin — à midi.\n- Le symbole **%** et les unités se séparent du nombre par une espace : 15 %, 20 km.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Pour poser la question à un ami, on écrit : ___",
+    "o": [
+     "Tu viens ?",
+     "Tu viens?",
+     "Tu viens ?!"
+    ],
+    "a": 0,
+    "e": "Le point d'interrogation est un signe double : une espace avant.",
+    "id": "espaces-ponctuation.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Pour saluer Paul dans un message : ___",
+    "o": [
+     "Bonjour, Paul.",
+     "Bonjour , Paul .",
+     "Bonjour ,Paul."
+    ],
+    "a": 0,
+    "e": "Virgule et point sont des signes simples : pas d'espace avant, une espace après.",
+    "id": "espaces-ponctuation.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a crié : {\"Au feu !\">« Au feu ! »}",
+    "e": "En français, on emploie les guillemets « », avec une espace à l'intérieur.",
+    "id": "espaces-ponctuation.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Sur le panneau du chantier, on lit : ___",
+    "o": [
+     "Attention !",
+     "Attention!",
+     "Attention !!"
+    ],
+    "a": 0,
+    "e": "Le point d'exclamation est un signe double : une espace avant.",
+    "id": "espaces-ponctuation.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Pour renvoyer le lecteur à une page : ___",
+    "o": [
+     "(voir page 3)",
+     "( voir page 3 )",
+     "(voir page 3 )"
+    ],
+    "a": 0,
+    "e": "Pas d'espace à l'intérieur des parenthèses.",
+    "id": "espaces-ponctuation.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Pour décrire une hésitation : ___",
+    "o": [
+     "Il attend… puis part.",
+     "Il attend … puis part.",
+     "Il attend …puis part."
+    ],
+    "a": 0,
+    "e": "Les points de suspension sont un signe simple : pas d'espace avant, une espace après.",
+    "id": "espaces-ponctuation.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Pour citer un mot de remerciement : ___",
+    "o": [
+     "« Merci »",
+     "«Merci»",
+     "« Merci»"
+    ],
+    "a": 0,
+    "e": "Les guillemets français prennent une espace à l'intérieur, des deux côtés.",
+    "id": "espaces-ponctuation.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Pour annoncer une liste de courses : ___",
+    "o": [
+     "Il faut trois choses : du pain, du lait, du beurre.",
+     "Il faut trois choses: du pain, du lait, du beurre.",
+     "Il faut trois choses :du pain, du lait, du beurre."
+    ],
+    "a": 0,
+    "e": "Les deux-points sont un signe double : une espace avant et une après.",
+    "id": "espaces-ponctuation.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a demandé : « Tu viens ce soir ? »",
+    "e": "Correct : espace avant les deux-points et le point d'interrogation, espaces à l'intérieur des guillemets.",
+    "id": "espaces-ponctuation.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Pour relier deux phrases liées par le sens : ___",
+    "o": [
+     "Il pleut ; restons ici.",
+     "Il pleut; restons ici.",
+     "Il pleut ;restons ici."
+    ],
+    "a": 0,
+    "e": "Le point-virgule est un signe double : une espace avant et une après.",
+    "id": "espaces-ponctuation.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "une espace avant le signe ou aucune ?",
+    "c": [
+     "une espace avant",
+     "aucune espace avant"
+    ],
+    "items": [
+     [
+      "le point d'interrogation",
+      0
+     ],
+     [
+      "la virgule",
+      1
+     ],
+     [
+      "les deux-points",
+      0
+     ],
+     [
+      "le point",
+      1
+     ],
+     [
+      "le point-virgule",
+      0
+     ],
+     [
+      "les points de suspension",
+      1
+     ]
+    ],
+    "e": "Les signes doubles (; : ! ?) prennent une espace avant ; les signes simples, non.",
+    "id": "espaces-ponctuation.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Pour préciser les horaires du musée : ___",
+    "o": [
+     "Le musée (fermé le lundi) ouvre à 9 h.",
+     "Le musée( fermé le lundi )ouvre à 9 h.",
+     "Le musée (fermé le lundi)ouvre à 9 h."
+    ],
+    "a": 0,
+    "e": "Une espace à l'extérieur des parenthèses, aucune à l'intérieur.",
+    "id": "espaces-ponctuation.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle a répondu : {\"Non merci.\">« Non merci. »}",
+    "e": "En français, on emploie les guillemets « », avec une espace à l'intérieur.",
+    "id": "espaces-ponctuation.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Pour exprimer la surprise : ___",
+    "o": [
+     "Quoi ? Déjà ?",
+     "Quoi? Déjà?",
+     "Quoi ?Déjà ?"
+    ],
+    "a": 0,
+    "e": "Le point d'interrogation prend une espace avant et une après.",
+    "id": "espaces-ponctuation.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le taux a baissé de 15 % en un an.",
+    "e": "Correct : le symbole % se sépare du nombre par une espace.",
+    "id": "espaces-ponctuation.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "L'espace avant « ? » est insécable ___.",
+    "o": [
+     "pour que le signe ne passe pas seul à la ligne",
+     "pour agrandir le signe",
+     "pour marquer une pause plus longue"
+    ],
+    "a": 0,
+    "e": "L'espace insécable garde le signe sur la même ligne que le mot qui le précède.",
+    "id": "espaces-ponctuation.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "signe simple ou signe double ?",
+    "c": [
+     "signe simple",
+     "signe double"
+    ],
+    "items": [
+     [
+      ".",
+      0
+     ],
+     [
+      "!",
+      1
+     ],
+     [
+      ",",
+      0
+     ],
+     [
+      ";",
+      1
+     ],
+     [
+      "…",
+      0
+     ],
+     [
+      ":",
+      1
+     ]
+    ],
+    "e": "Les signes doubles ont deux parties superposées et prennent une espace avant.",
+    "id": "espaces-ponctuation.17"
+   }
+  ],
+  "bref": "- **Pas d'espace avant** : le point, la virgule, les points de suspension → Bonjour, Paul.\n- **Une espace avant** les signes doubles **; : ! ?** → Vraiment ? Oui !\n- **Des espaces à l'intérieur** des guillemets → « Bonjour ».\n- **Pas d'espace à l'intérieur** des parenthèses → (voir page 3)."
  },
  {
   "id": "et-est",
@@ -12661,6 +13706,237 @@ window.PLUME_REGLES = [
    }
   ],
   "bref": "Certains noms trompent par leur forme. Il faut **retenir** leur genre :\n- **masculins** : un astérisque, un armistice, un tentacule, un haltère, un intervalle, un apogée, un en-tête ;\n- **féminins** : une oasis, une acné, une échappatoire, une anagramme, une épithète, une orbite."
+ },
+ {
+  "id": "guillemets",
+  "titre": "Les guillemets et les citations",
+  "resume": "« Je reviens », dit-il. Guillemets français, majuscule après les deux-points, ponctuation dans ou hors des guillemets.",
+  "niveau": "lycee",
+  "fiche": "**Les guillemets français** sont les chevrons **« »**. On met une espace après « et avant ».\n\n**1. La citation annoncée** par les deux-points commence par une **majuscule** ; sa ponctuation reste **à l'intérieur** :\n> Elle a demandé : « Tu viens ? »\n\n**2. La citation fondue** dans la phrase (sans deux-points) commence par une **minuscule** ; la ponctuation de la phrase reste **à l'extérieur** :\n> Il trouve ce film « vraiment génial ».\n\n**3. L'incise** : après les paroles, on inverse le sujet : « Je reviens », **dit-il**. La virgule se place après le guillemet fermant.\n\n**4. Une citation dans une citation** prend les guillemets anglais **“ ”** :\n> Il raconte : « Elle m'a répondu “jamais”, puis elle est partie. »\n\n**Le test** : la citation est-elle une phrase complète annoncée par deux-points ? Majuscule, ponctuation dedans. Sinon, minuscule, ponctuation dehors.\n\n**Pour aller plus loin**\n- Les guillemets servent aussi à signaler un mot employé dans un sens particulier : ce « progrès » inquiète.\n- Les titres d'œuvres s'écrivent en italique plutôt qu'entre guillemets ; les titres d'articles ou de chapitres, entre guillemets.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il m'a dit : {\"Je reviens.\">« Je reviens. »}",
+    "e": "En français, on emploie les guillemets « ».",
+    "id": "guillemets.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle a demandé : « {tu>Tu} viens ce soir ? »",
+    "e": "Une citation complète, annoncée par les deux-points, commence par une majuscule.",
+    "id": "guillemets.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il trouve ce film « vraiment ___ ».",
+    "o": [
+     "génial",
+     "Génial"
+    ],
+    "a": 0,
+    "e": "La citation est fondue dans la phrase, sans deux-points : minuscule.",
+    "id": "guillemets.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "« Je suis fatigué », ___.",
+    "o": [
+     "dit-il",
+     "il dit",
+     "il a dit"
+    ],
+    "a": 0,
+    "e": "Après les paroles, l'incise inverse le sujet : « dit-il ».",
+    "id": "guillemets.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le panneau indiquait : « {défense>Défense} d'entrer. »",
+    "e": "Une citation complète annoncée par les deux-points commence par une majuscule.",
+    "id": "guillemets.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a crié : « Attention ! »",
+    "e": "Correct : majuscule après les deux-points, point d'exclamation à l'intérieur des guillemets.",
+    "id": "guillemets.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Elle se dit « ___ épuisée ».",
+    "o": [
+     "complètement",
+     "Complètement"
+    ],
+    "a": 0,
+    "e": "La citation est fondue dans la phrase : minuscule.",
+    "id": "guillemets.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "« Viens vite ! », {cria-t'il>cria-t-il}.",
+    "e": "Dans l'incise, le « t » ajouté s'entoure de traits d'union : « cria-t-il ».",
+    "id": "guillemets.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans une citation à l'intérieur d'une autre, on emploie les guillemets ___.",
+    "o": [
+     "“ ”",
+     "« »",
+     "' '"
+    ],
+    "a": 0,
+    "e": "Pour une citation dans une citation, on emploie les guillemets anglais “ ”.",
+    "id": "guillemets.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le directeur a annoncé : « {la>La} réunion est reportée. »",
+    "e": "Une citation complète annoncée par les deux-points commence par une majuscule.",
+    "id": "guillemets.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "majuscule ou minuscule au début de la citation ?",
+    "c": [
+     "majuscule",
+     "minuscule"
+    ],
+    "items": [
+     [
+      "Il a dit : « … reviens. » (je)",
+      0
+     ],
+     [
+      "Il se sent « … las » (très)",
+      1
+     ],
+     [
+      "Elle a écrit : « … » (merci)",
+      0
+     ],
+     [
+      "Ce plat est « … délicieux » (vraiment)",
+      1
+     ],
+     [
+      "Le maire a déclaré : « … est ouvert. » (le pont)",
+      0
+     ],
+     [
+      "Il parle d'un « … voyage » (long)",
+      1
+     ]
+    ],
+    "e": "Après les deux-points, la citation complète prend une majuscule ; fondue dans la phrase, une minuscule.",
+    "id": "guillemets.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il raconte : « Elle m'a répondu {\"non\">“non”}, puis elle est partie. »",
+    "e": "Pour une citation dans une citation, on emploie les guillemets anglais “ ”.",
+    "id": "guillemets.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il qualifie ce projet de « vrai ___ ».",
+    "o": [
+     "désastre",
+     "Désastre"
+    ],
+    "a": 0,
+    "e": "La citation est fondue dans la phrase : minuscule.",
+    "id": "guillemets.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "« Nous partirons demain », {il annonça>annonça-t-il}.",
+    "e": "Après les paroles, l'incise inverse le sujet : « annonça-t-il ».",
+    "id": "guillemets.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle juge cette décision « injuste et brutale ».",
+    "e": "Correct : citation fondue dans la phrase, minuscule, point final à l'extérieur.",
+    "id": "guillemets.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il a demandé : « Qui est là ___ »",
+    "o": [
+     "?",
+     "."
+    ],
+    "a": 0,
+    "e": "La phrase citée est une question : le point d'interrogation reste à l'intérieur des guillemets.",
+    "id": "guillemets.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "En français, une citation s'ouvre par le signe ___.",
+    "o": [
+     "«",
+     "\"",
+     "“"
+    ],
+    "a": 0,
+    "e": "En français, la citation s'ouvre par le guillemet « et se ferme par ».",
+    "id": "guillemets.17"
+   }
+  ],
+  "bref": "- En français : **« »**, avec une espace à l'intérieur → « Bonjour ».\n- Citation annoncée par **:** → **majuscule** : Il a dit : « **J**e reviens. »\n- Citation **fondue** dans la phrase → **minuscule**, ponctuation **dehors** : Il se dit « **é**puisé »."
  },
  {
   "id": "homophones-rares",
@@ -16280,6 +17556,228 @@ window.PLUME_REGLES = [
    }
   ],
   "bref": "- **mes** = les miens, les miennes : **mes** clés → **tes** clés.\n- **mais** marque une opposition : il fait beau, **mais** froid → il fait beau, **pourtant** froid.\n- **met / mets** = verbe **mettre** : il **met** → il **mettait**."
+ },
+ {
+  "id": "millier-ordinaux",
+  "titre": "Millier, dizaine, million et les ordinaux",
+  "resume": "Deux milliers, une dizaine de personnes sont venues, les premières pages, le vingt et unième siècle : noms de nombre et ordinaux.",
+  "niveau": "lycee",
+  "fiche": "**Les noms de nombre** : millier, centaine, dizaine, douzaine, vingtaine, million, milliard sont des **noms**. Ils prennent un **s** au pluriel et sont suivis de **de** :\n> deux **milliers** de livres, trois **millions** d'habitants, des **centaines** d'oiseaux.\n\nNe pas confondre avec **mille**, adjectif numéral **invariable** : deux **mille** livres.\n\n**L'accord du verbe** après « une dizaine de », « une centaine de » + nom au pluriel : le verbe se met le plus souvent au **pluriel**, car on pense aux personnes ou aux choses :\n> Une dizaine d'élèves **sont** absents.\n\n**Les ordinaux** (premier, deuxième, troisième, dernier…) sont des **adjectifs** : ils s'accordent avec le nom.\n> les **premières** neiges, les deux **derniers** chapitres.\n\n**Les ordinaux composés** : seul le dernier mot prend **-ième** : vingt et **unième**, trente-**deuxième**, cent **unième**.\n\n**Le test** : peut-on mettre « un » ou « une » devant (un millier, une dizaine) ? C'est un nom : il s'accorde.\n\n**Pour aller plus loin**\n- **Second** s'emploie plutôt quand il n'y a que deux éléments ; **deuxième** quand la liste continue.\n- Abréviations : **1er**, **1re**, **2e**, **XXIe** siècle (et non 2ème ni XXIème).",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Deux {millier>milliers} de personnes ont manifesté.",
+    "e": "« Millier » est un nom : il prend un s au pluriel.",
+    "id": "millier-ordinaux.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "La ville compte trois {million>millions} d'habitants.",
+    "e": "« Million » est un nom : il prend un s au pluriel.",
+    "id": "millier-ordinaux.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Une dizaine d'élèves ___ absents ce matin.",
+    "o": [
+     "sont",
+     "est"
+    ],
+    "a": 0,
+    "e": "Après « une dizaine de » + nom pluriel, le verbe se met au pluriel : « sont ».",
+    "id": "millier-ordinaux.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Lisez les {premiers>premières} pages du roman.",
+    "e": "L'ordinal s'accorde avec « pages », féminin pluriel : « premières ».",
+    "id": "millier-ordinaux.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Nous vivons au vingt et ___ siècle.",
+    "o": [
+     "unième",
+     "un",
+     "unième-ième"
+    ],
+    "a": 0,
+    "e": "Dans un ordinal composé, seul le dernier mot prend « -ième » : « vingt et unième ».",
+    "id": "millier-ordinaux.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a reçu des {centaine>centaines} de lettres.",
+    "e": "« Centaine » est un nom : il prend un s au pluriel.",
+    "id": "millier-ordinaux.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Le livre coûte deux ___ euros.",
+    "o": [
+     "mille",
+     "milles",
+     "milliers"
+    ],
+    "a": 0,
+    "e": "« Mille » est un adjectif numéral invariable.",
+    "id": "millier-ordinaux.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Les deux {dernier>derniers} jours ont été pluvieux.",
+    "e": "L'ordinal « dernier » s'accorde avec « jours » : « derniers ».",
+    "id": "millier-ordinaux.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Des milliers d'oiseaux ont survolé la ville le 1er mai.",
+    "e": "Correct : « milliers » prend un s ; « 1er » est l'abréviation de « premier ».",
+    "id": "millier-ordinaux.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il est arrivé à la ___ place.",
+    "o": [
+     "trente-deuxième",
+     "trente-deuxièmes",
+     "trentième-deuxième"
+    ],
+    "a": 0,
+    "e": "Seul le dernier mot de l'ordinal composé prend « -ième ».",
+    "id": "millier-ordinaux.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "variable (nom) ou invariable ?",
+    "c": [
+     "variable",
+     "invariable"
+    ],
+    "items": [
+     [
+      "millier",
+      0
+     ],
+     [
+      "mille",
+      1
+     ],
+     [
+      "million",
+      0
+     ],
+     [
+      "dizaine",
+      0
+     ],
+     [
+      "deux (adjectif numéral)",
+      1
+     ],
+     [
+      "milliard",
+      0
+     ]
+    ],
+    "e": "Millier, million, milliard, dizaine sont des noms : ils varient. Mille et les adjectifs numéraux simples sont invariables.",
+    "id": "millier-ordinaux.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a mangé deux {douzaine>douzaines} d'huîtres.",
+    "e": "« Douzaine » est un nom : il prend un s au pluriel.",
+    "id": "millier-ordinaux.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ce château date du {XVIème>XVIe} siècle.",
+    "e": "L'abréviation de l'ordinal est « e » : « XVIe ».",
+    "id": "millier-ordinaux.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Les {premiers>premières} à partir sont les filles.",
+    "e": "L'ordinal s'accorde avec « filles », féminin pluriel : « premières ».",
+    "id": "millier-ordinaux.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le projet a coûté deux milliards d'euros.",
+    "e": "Correct : « milliard » est un nom, il prend un s au pluriel.",
+    "id": "millier-ordinaux.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "C'est la ___ fois que je te le dis.",
+    "o": [
+     "centième",
+     "cents",
+     "centièmes"
+    ],
+    "a": 0,
+    "e": "L'ordinal s'accorde avec « fois », au singulier : « centième ».",
+    "id": "millier-ordinaux.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle est {2ème>2e} du classement.",
+    "e": "L'abréviation de « deuxième » est « 2e ».",
+    "id": "millier-ordinaux.17"
+   }
+  ],
+  "bref": "- **millier, centaine, dizaine, million, milliard** sont des **noms** → deux milli**ers**, trois milli**ons** (mais **mille** est invariable) ;\n- **une dizaine de** personnes **sont** venues (accord avec le complément) ;\n- les ordinaux s'accordent : les **premières** pages ; ordinaux composés : **vingt et unième**."
  },
  {
   "id": "modes-conjonctions",
@@ -21336,6 +22834,234 @@ window.PLUME_REGLES = [
   "bref": "- **plus tôt** (deux mots) est le contraire de **plus tard** : il est arrivé **plus tôt**.\n- **plutôt** (un mot) signifie « de préférence » ou « assez » : je prendrai **plutôt** un thé ; c'est **plutôt** bon.\n\n> Viens plus tôt. → Viens plus tard ✔ (le sens s'inverse, mais la phrase reste correcte) → **plus tôt**\n> C'est plutôt cher. → C'est plus tard cher ✘ → **plutôt**"
  },
  {
+  "id": "points-suspension",
+  "titre": "Les points de suspension et « etc. »",
+  "resume": "Trois points, jamais plus ; « etc. » avec un seul point, sans points de suspension : écrire une énumération inachevée.",
+  "niveau": "lycee",
+  "fiche": "**Les points de suspension** (…) sont toujours **trois**. Ils marquent :\n- une énumération inachevée : des pommes, des poires, des cerises… ;\n- une hésitation ou une phrase interrompue : Je… je ne sais pas.\n\nIls se collent au mot qui précède et sont suivis d'une espace.\n\n**« Etc. »** (du latin *et cetera*, « et le reste ») :\n- s'écrit avec **un seul point** : etc. ;\n- est précédé d'une **virgule** : des stylos, des cahiers, **etc.**\n\n**Le piège** : « etc. » et les points de suspension ont le même sens. On n'écrit donc **jamais** « etc… » ni « etc.… ».\n\n**En fin de phrase**, le point de « etc. » ou les points de suspension servent de point final : on n'ajoute pas de second point.\n\n**Le test** : comptez les points. Trois pour les points de suspension, un seul après « etc ».\n\n**Pour aller plus loin**\n- Dans une citation, **(…)** ou **[…]** signale qu'on a coupé une partie du texte.\n- Les points de suspension peuvent suivre un point d'interrogation ou d'exclamation : Tu viens ?…",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a acheté des pommes, des poires, {etc…>etc.}",
+    "e": "« Etc. » prend un seul point, sans points de suspension.",
+    "id": "points-suspension.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle {hésita….>hésita…} puis entra.",
+    "e": "Les points de suspension sont toujours trois.",
+    "id": "points-suspension.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Prends des stylos, des cahiers ___",
+    "o": [
+     ", etc.",
+     "etc…",
+     ", etc…"
+    ],
+    "a": 0,
+    "e": "« Etc. » est précédé d'une virgule et prend un seul point.",
+    "id": "points-suspension.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il y avait des chats, des chiens, {ect.>etc.}",
+    "e": "« Et cetera » s'abrège « etc. », et non « ect. ».",
+    "id": "points-suspension.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Le sac contenait des clés, un livre, ___",
+    "o": [
+     "un carnet…",
+     "un carnet….",
+     "un carnet, etc…"
+    ],
+    "a": 0,
+    "e": "Les points de suspension sont trois, et jamais avec « etc. ».",
+    "id": "points-suspension.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Nous avons vu des lions, des {zèbres etc.>zèbres, etc.}",
+    "e": "« Etc. » est précédé d'une virgule.",
+    "id": "points-suspension.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Je… je ne sais pas {quoi dire....>quoi dire…}",
+    "e": "Les points de suspension sont trois, jamais quatre.",
+    "id": "points-suspension.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "On trouve des fraises, des framboises, des myrtilles ___",
+    "o": [
+     "etc.",
+     "etc..",
+     "etc…"
+    ],
+    "a": 0,
+    "e": "« Etc. » prend un seul point, qui sert aussi de point final.",
+    "id": "points-suspension.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il aime le tennis, le judo, la natation, etc.",
+    "e": "Correct : virgule avant « etc. », un seul point.",
+    "id": "points-suspension.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Les points de suspension comptent ___ points.",
+    "o": [
+     "trois",
+     "quatre",
+     "deux ou trois"
+    ],
+    "a": 0,
+    "e": "Les points de suspension sont toujours trois.",
+    "id": "points-suspension.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "écriture correcte ou fautive ?",
+    "c": [
+     "correcte",
+     "fautive"
+    ],
+    "items": [
+     [
+      "du pain, du lait, etc.",
+      0
+     ],
+     [
+      "du pain, du lait, etc…",
+      1
+     ],
+     [
+      "Il partit…",
+      0
+     ],
+     [
+      "Il partit….",
+      1
+     ],
+     [
+      "des fruits, des légumes…",
+      0
+     ],
+     [
+      "des fruits, des légumes etc.",
+      1
+     ]
+    ],
+    "e": "Trois points de suspension ; « etc. » avec une virgule et un seul point, jamais avec des points de suspension.",
+    "id": "points-suspension.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il cite : « Je pense, (…) donc je suis. »",
+    "e": "Correct : (…) signale un passage coupé dans une citation.",
+    "id": "points-suspension.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il y avait des tables, des chaises, {etc.…>etc.}",
+    "e": "« Etc. » ne se combine jamais avec les points de suspension.",
+    "id": "points-suspension.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Prends ton manteau, ton écharpe, tes gants, ___",
+    "o": [
+     "etc.",
+     "etc.…"
+    ],
+    "a": 0,
+    "e": "« Etc. » prend un seul point, sans points de suspension.",
+    "id": "points-suspension.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Tu viens ?… Non ? Tant pis.",
+    "e": "Correct : les points de suspension peuvent suivre un point d'interrogation.",
+    "id": "points-suspension.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "« Etc. » signifie « ___ ».",
+    "o": [
+     "et le reste",
+     "et ainsi de suite jusqu'à la fin",
+     "en conclusion"
+    ],
+    "a": 0,
+    "e": "« Et cetera », en latin, signifie « et le reste ».",
+    "id": "points-suspension.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il venait {d'arriver..>d'arriver…} quand l'orage éclata.",
+    "e": "Les points de suspension sont trois, jamais deux.",
+    "id": "points-suspension.17"
+   }
+  ],
+  "bref": "- Les points de suspension : **trois points**, jamais plus → Il hésita…\n- **etc.** : **un seul point**, précédé d'une **virgule** → du pain, du lait, **etc.**\n- **Jamais** « etc… » : on choisit l'un **ou** l'autre."
+ },
+ {
   "id": "pp-cas-difficiles",
   "titre": "Participe passé : avec « en », avec le « le » neutre, suivi d'un attribut",
   "resume": "Des pommes, j'en ai mangé ; c'est plus grave que je ne l'avais pensé ; ces fleurs, je les ai trouvées belles.",
@@ -24556,6 +26282,237 @@ window.PLUME_REGLES = [
   ]
  },
  {
+  "id": "quelque-chose-personne",
+  "titre": "L'accord avec « quelque chose », « personne », « rien »",
+  "resume": "Quelque chose est arrivé, personne n'est venu, rien n'est perdu : ces pronoms sont masculins singuliers.",
+  "niveau": "lycee",
+  "fiche": "**Les pronoms** quelque chose, personne, rien sont **masculins singuliers**. Le verbe, l'attribut et le participe s'accordent au masculin singulier.\n> Quelque chose s'est cass**é**. Personne n'est sort**i**. Rien n'a été oubli**é**.\n\n**Avec « de »** + adjectif, l'adjectif reste au **masculin** :\n> quelque chose de **beau**, personne d'**autre**, rien de **nouveau**.\n\n**Le test** : y a-t-il un déterminant devant (**une** personne, **cette** chose) ? Alors c'est un **nom** féminin, et on accorde au féminin. Sans déterminant, c'est le **pronom** : masculin.\n> **Une** personne est venu**e**. / **Personne** n'est venu.\n\n**Le piège** : « chose » est féminin, mais « quelque chose » est masculin : quelque chose de **bon** (et non « de bonne »).\n\n**Pour aller plus loin**\n- « Personne » pronom va avec « ne » : Personne **n**'est venu.\n- « Autre chose » est aussi masculin : autre chose de **plus important**.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Quelque chose s'est {cassée>cassé} dans la cuisine.",
+    "e": "« Quelque chose » est masculin singulier : « cassé ».",
+    "id": "quelque-chose-personne.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Personne n'est {venue>venu} à la réunion.",
+    "e": "« Personne » pronom est masculin singulier : « venu ».",
+    "id": "quelque-chose-personne.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Rien n'a été ___.",
+    "o": [
+     "oublié",
+     "oubliée",
+     "oubliés"
+    ],
+    "a": 0,
+    "e": "« Rien » est masculin singulier : « oublié ».",
+    "id": "quelque-chose-personne.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "J'ai goûté quelque chose de très {bonne>bon}.",
+    "e": "Après « quelque chose de », l'adjectif reste au masculin : « bon ».",
+    "id": "quelque-chose-personne.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Une personne est ___ ce matin.",
+    "o": [
+     "passée",
+     "passé"
+    ],
+    "a": 0,
+    "e": "« Une personne » est un nom féminin : « passée ».",
+    "id": "quelque-chose-personne.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il n'y a rien de {nouvelle>nouveau} aujourd'hui.",
+    "e": "Après « rien de », l'adjectif reste au masculin : « nouveau ».",
+    "id": "quelque-chose-personne.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Personne n'était ___ de la nouvelle.",
+    "o": [
+     "surpris",
+     "surprise",
+     "surprises"
+    ],
+    "a": 0,
+    "e": "« Personne » pronom est masculin singulier : « surpris ».",
+    "id": "quelque-chose-personne.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Quelque chose de ___ s'est produit.",
+    "o": [
+     "étrange et inquiétant",
+     "étranges et inquiétants"
+    ],
+    "a": 0,
+    "e": "« Quelque chose » est masculin singulier : les adjectifs restent au singulier.",
+    "id": "quelque-chose-personne.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Personne n'est parti, mais une personne est arrivée en retard.",
+    "e": "Correct : « personne » pronom (masculin, « parti ») et « une personne » nom (féminin, « arrivée »).",
+    "id": "quelque-chose-personne.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Les personnes ___ ont applaudi.",
+    "o": [
+     "présentes",
+     "présents",
+     "présent"
+    ],
+    "a": 0,
+    "e": "« Les personnes » est un nom féminin pluriel : « présentes ».",
+    "id": "quelque-chose-personne.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "accord au masculin ou au féminin ?",
+    "c": [
+     "masculin",
+     "féminin"
+    ],
+    "items": [
+     [
+      "quelque chose de beau…",
+      0
+     ],
+     [
+      "une personne est venu…",
+      1
+     ],
+     [
+      "personne n'est venu…",
+      0
+     ],
+     [
+      "cette chose est belle…",
+      1
+     ],
+     [
+      "rien n'est perdu…",
+      0
+     ],
+     [
+      "la personne est partie…",
+      1
+     ]
+    ],
+    "e": "Les pronoms (quelque chose, personne, rien) sont masculins ; les noms (une personne, une chose) sont féminins.",
+    "id": "quelque-chose-personne.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Rien n'est {perdue>perdu}, tout peut encore changer.",
+    "e": "« Rien » est masculin singulier : « perdu ».",
+    "id": "quelque-chose-personne.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Je cherche autre chose de plus ___.",
+    "o": [
+     "original",
+     "originale"
+    ],
+    "a": 0,
+    "e": "« Autre chose » est masculin : « original ».",
+    "id": "quelque-chose-personne.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Personne d'{autres>autre} ne le sait.",
+    "e": "« Personne d'autre » : l'adjectif reste au masculin singulier.",
+    "id": "quelque-chose-personne.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Quelque chose de grave est arrivé à cette personne âgée.",
+    "e": "Correct : « quelque chose » masculin (« grave », « arrivé »), « personne » nom féminin (« âgée »).",
+    "id": "quelque-chose-personne.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Aucune personne n'est ___.",
+    "o": [
+     "sortie",
+     "sorti"
+    ],
+    "a": 0,
+    "e": "« Aucune personne » : « personne » est ici un nom, féminin : « sortie ».",
+    "id": "quelque-chose-personne.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Quelque chose m'a {parue>paru} bizarre.",
+    "e": "« Quelque chose » est masculin : « paru ».",
+    "id": "quelque-chose-personne.17"
+   }
+  ],
+  "bref": "Les pronoms **quelque chose**, **personne** et **rien** sont **masculins singuliers** :\n> Quelque chose est arriv**é**. Personne n'est ven**u**. Rien n'est perd**u**.\n\nMais le **nom** « **une** personne » est féminin : une personne est ven**ue**."
+ },
+ {
   "id": "quelque-quel-que",
   "titre": "Quelque, quelques, quel que",
   "resume": "Quels que soient vos choix… mais quelque cent personnes.",
@@ -24933,6 +26890,538 @@ window.PLUME_REGLES = [
    }
   ],
   "bref": "- **quoique** (un mot) = **bien que** : **quoiqu'**il pleuve → **bien qu'**il pleuve.\n- **quoi que** (deux mots) = **quelle que soit la chose que** : **quoi que** tu fasses."
+ },
+ {
+  "id": "rectifications-1990",
+  "titre": "Les rectifications orthographiques de 1990",
+  "resume": "Connaitre, évènement, vingt-et-un, des après-midis : les graphies rectifiées, admises à côté des graphies traditionnelles.",
+  "niveau": "superieur",
+  "fiche": "Les **rectifications de 1990** proposent des graphies plus régulières. Elles sont recommandées, mais **les deux orthographes restent correctes**.\n\n**1. L'accent circonflexe sur i et u disparait** : connaitre, il parait, il plait, une boite, une ile, le cout, une flute, s'entrainer.\nIl reste dans les **terminaisons verbales** (nous fûmes, vous fûtes, qu'il fût) et dans **dû, mûr, sûr, jeûne**, pour les distinguer de du, mur, sur, jeune.\n\n**2. Les nombres** prennent des traits d'union partout : **vingt-et-un**, **trois-cents**, **deux-mille-vingt**.\n\n**3. L'accent suit la prononciation** : **évènement**, **règlementaire**, je **cèderai**, j'**allègerai**.\n\n**4. Les verbes en -eler et -eter** prennent un accent grave : il **ruissèle**, il **étiquète**, il **renouvèle**. Exceptions : **appeler** et **jeter** gardent la consonne double (il appelle, il jette).\n\n**5. Les noms composés verbe + nom** suivent la règle des noms simples : un **pèse-lettre**, des **pèse-lettres** ; un **après-midi**, des **après-midis**.\n\n**6. Soudures et tréma** : **portemonnaie**, **weekend**, **entretemps** ; **aigüe**, **ambigüe** (le tréma sur la voyelle prononcée).\n\n**Le test** : avant de corriger une graphie qui vous surprend, demandez-vous si c'est une graphie rectifiée. Si oui, elle est correcte.\n\n**Pour aller plus loin**\n- Le participe **laissé** suivi d'un infinitif reste invariable : elle s'est **laissé** convaincre.\n- Les mots étrangers prennent un pluriel français : des **matchs**, des **scénarios**, des **sandwichs**.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a pris ce qui lui était {du>dû}.",
+    "e": "« Dû » garde son accent, même en orthographe rectifiée, pour le distinguer de « du ».",
+    "id": "rectifications-1990.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Selon les rectifications, on peut écrire : je ne le ___ pas.",
+    "o": [
+     "connais",
+     "connaîs"
+    ],
+    "a": 0,
+    "e": "« Connais » n'a jamais eu d'accent ; seul « il connaît » le perd (« il connait »).",
+    "id": "rectifications-1990.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il {appèle>appelle} son frère tous les soirs.",
+    "e": "« Appeler » fait partie des exceptions : il garde la consonne double, « il appelle ».",
+    "id": "rectifications-1990.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle est {sure>sûre} de son choix.",
+    "e": "« Sûr » garde son accent, même en orthographe rectifiée, pour le distinguer de « sur ».",
+    "id": "rectifications-1990.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "En orthographe rectifiée, le nombre 21 s'écrit ___.",
+    "o": [
+     "vingt-et-un",
+     "vingt et-un",
+     "vingt-et un"
+    ],
+    "a": 0,
+    "e": "Depuis 1990, un trait d'union relie tous les mots du nombre : « vingt-et-un ».",
+    "id": "rectifications-1990.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ce jour-là, nous {fumes>fûmes} très surpris.",
+    "e": "Les terminaisons du passé simple gardent leur accent : « nous fûmes ».",
+    "id": "rectifications-1990.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il {jète>jette} ses vieux papiers.",
+    "e": "« Jeter » fait partie des exceptions : il garde la consonne double, « il jette ».",
+    "id": "rectifications-1990.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ces fruits ne sont pas encore {murs>mûrs}.",
+    "e": "« Mûr » garde son accent, même en orthographe rectifiée, pour le distinguer de « mur ».",
+    "id": "rectifications-1990.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il connait bien cet évènement et il s'entraine chaque weekend.",
+    "e": "Correct : « connait », « évènement », « s'entraine », « weekend » sont des graphies rectifiées.",
+    "id": "rectifications-1990.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "En orthographe rectifiée, l'eau ___ sur la vitre.",
+    "o": [
+     "ruissèle",
+     "ruissele",
+     "ruisselle"
+    ],
+    "a": 0,
+    "e": "Les verbes en -eler prennent un accent grave : « ruissèle » (« ruisselle » est la graphie traditionnelle).",
+    "id": "rectifications-1990.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "graphie traditionnelle ou rectifiée ?",
+    "c": [
+     "traditionnelle",
+     "rectifiée"
+    ],
+    "items": [
+     [
+      "connaître",
+      0
+     ],
+     [
+      "connaitre",
+      1
+     ],
+     [
+      "événement",
+      0
+     ],
+     [
+      "évènement",
+      1
+     ],
+     [
+      "vingt et un",
+      0
+     ],
+     [
+      "vingt-et-un",
+      1
+     ]
+    ],
+    "e": "La graphie rectifiée supprime le circonflexe sur i, suit la prononciation et ajoute des traits d'union.",
+    "id": "rectifications-1990.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Pendant le carême, il observe un {jeune>jeûne} strict.",
+    "e": "« Jeûne » garde son accent, même en orthographe rectifiée, pour le distinguer de « jeune ».",
+    "id": "rectifications-1990.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "En orthographe rectifiée, on écrit des ___.",
+    "o": [
+     "après-midis",
+     "après-midi",
+     "après-midies"
+    ],
+    "a": 0,
+    "e": "Les noms composés prennent la marque du pluriel au pluriel : « des après-midis ».",
+    "id": "rectifications-1990.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il fallait qu'il {fut>fût} présent.",
+    "e": "Le subjonctif imparfait garde son accent : « qu'il fût ».",
+    "id": "rectifications-1990.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle a rangé son portemonnaie dans une boite en bois.",
+    "e": "Correct : « portemonnaie » (soudure) et « boite » (sans circonflexe) sont des graphies rectifiées.",
+    "id": "rectifications-1990.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "En orthographe rectifiée, le texte est ___.",
+    "o": [
+     "règlementaire",
+     "réglèmentaire",
+     "réglementère"
+    ],
+    "a": 0,
+    "e": "L'accent suit la prononciation : « règlementaire ».",
+    "id": "rectifications-1990.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "le circonflexe disparait-il en orthographe rectifiée ?",
+    "c": [
+     "il disparait",
+     "il reste"
+    ],
+    "items": [
+     [
+      "une boîte",
+      0
+     ],
+     [
+      "le coût",
+      0
+     ],
+     [
+      "il est dû",
+      1
+     ],
+     [
+      "nous fûmes",
+      1
+     ],
+     [
+      "une flûte",
+      0
+     ],
+     [
+      "il est sûr",
+      1
+     ]
+    ],
+    "e": "Le circonflexe sur i et u disparait, sauf dans dû, mûr, sûr, jeûne et dans les terminaisons verbales.",
+    "id": "rectifications-1990.17"
+   }
+  ],
+  "bref": "Depuis **1990**, des graphies **rectifiées** sont admises, à côté des graphies traditionnelles :\n- plus de circonflexe sur **i** et **u** : conna**i**tre, bo**i**te, co**u**t — sauf **dû, mûr, sûr, jeûne** et nous **fûmes** ;\n- traits d'union dans les nombres : **vingt-et-un**, **deux-cent-trois** ;\n- **évènement**, il **ruissèle**, mais toujours il **appelle**, il **jette**."
+ },
+ {
+  "id": "registres-langue",
+  "titre": "Les registres de langue : familier, courant, soutenu",
+  "resume": "Bagnole, voiture, automobile : reconnaitre le registre d'un mot ou d'une tournure et choisir celui qui convient à l'écrit.",
+  "niveau": "lycee",
+  "fiche": "On ne parle pas à un ami comme on écrit à une administration. Le **registre** dépend de la situation.\n\n**Le registre familier** s'emploie à l'oral, avec des proches :\n> J'ai pas le temps, j'ai trop de boulot.\n\n**Le registre courant** est neutre ; il convient à presque toutes les situations :\n> Je n'ai pas le temps, j'ai trop de travail.\n\n**Le registre soutenu** appartient à l'écrit soigné et à la littérature :\n> Je ne dispose point du loisir nécessaire, accablé que je suis de labeur.\n\n**Le registre se voit** :\n- au **vocabulaire** : fric / argent / fortune ; bouquin / livre / ouvrage ;\n- à la **syntaxe** : « j'sais pas » (familier) / « je ne sais pas » (courant) / « je l'ignore » (soutenu) ; « t'as vu ? » / « tu as vu ? » / « as-tu vu ? ».\n\n**Le test** : pourriez-vous écrire ce mot dans une lettre à un inconnu ? Si non, il est familier.\n\n**Pour aller plus loin**\n- La suppression du « ne » dans la négation est la marque la plus fréquente du registre familier à l'écrit.\n- « On » à la place de « nous » est courant à l'oral ; dans un écrit soigné, préférer « nous ».",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Le mot familier de cette liste est « ___ ».",
+    "o": [
+     "bagnole",
+     "voiture",
+     "automobile"
+    ],
+    "a": 0,
+    "e": "« Bagnole » est familier ; « voiture » est courant, « automobile » est soutenu.",
+    "id": "registres-langue.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Dans une lettre de motivation : Je {voudrais bosser>voudrais travailler} dans votre entreprise.",
+    "e": "« Bosser » est familier ; à l'écrit professionnel, on écrit « travailler ».",
+    "id": "registres-langue.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "La question en registre soutenu est : « ___ »",
+    "o": [
+     "As-tu fini ?",
+     "T'as fini ?",
+     "Tu as fini ?"
+    ],
+    "a": 0,
+    "e": "L'inversion du sujet (« as-tu ») est la marque de l'interrogation soutenue.",
+    "id": "registres-langue.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Le mot courant de cette liste est « ___ ».",
+    "o": [
+     "livre",
+     "bouquin",
+     "ouvrage"
+    ],
+    "a": 0,
+    "e": "« Livre » est courant ; « bouquin » est familier, « ouvrage » est soutenu.",
+    "id": "registres-langue.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Dans un devoir : Le héros {sait pas>ne sait pas} quoi faire.",
+    "e": "À l'écrit, la négation garde le « ne » : « ne sait pas ».",
+    "id": "registres-langue.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Le mot soutenu de cette liste est « ___ ».",
+    "o": [
+     "demeure",
+     "maison",
+     "baraque"
+    ],
+    "a": 0,
+    "e": "« Demeure » est soutenu ; « maison » est courant, « baraque » est familier.",
+    "id": "registres-langue.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Pour parler de l'argent, le mot familier est « ___ ».",
+    "o": [
+     "fric",
+     "argent",
+     "fortune"
+    ],
+    "a": 0,
+    "e": "« Fric » est familier ; « argent » est courant.",
+    "id": "registres-langue.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Dans un rapport : Le projet a coûté {un max>beaucoup} d'argent.",
+    "e": "« Un max » est familier ; à l'écrit, on écrit « beaucoup ».",
+    "alt": [
+     "énormément"
+    ],
+    "id": "registres-langue.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Madame, je vous prie de bien vouloir m'excuser pour ce retard.",
+    "e": "Correct : registre soutenu, adapté à un courrier formel.",
+    "id": "registres-langue.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans un courriel professionnel, on écrit : « ___ »",
+    "o": [
+     "Je n'ai pas reçu votre réponse.",
+     "J'ai pas eu votre réponse.",
+     "Ta réponse, je l'ai pas eue."
+    ],
+    "a": 0,
+    "e": "Registre courant, négation complète : adapté à l'écrit professionnel.",
+    "id": "registres-langue.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "familier ou courant ?",
+    "c": [
+     "familier",
+     "courant"
+    ],
+    "items": [
+     [
+      "un mec",
+      0
+     ],
+     [
+      "un homme",
+      1
+     ],
+     [
+      "le boulot",
+      0
+     ],
+     [
+      "le travail",
+      1
+     ],
+     [
+      "rigoler",
+      0
+     ],
+     [
+      "rire",
+      1
+     ]
+    ],
+    "e": "Les mots familiers s'emploient à l'oral entre proches ; les mots courants conviennent partout.",
+    "id": "registres-langue.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Le verbe soutenu de cette liste est « ___ ».",
+    "o": [
+     "s'enquérir",
+     "demander",
+     "causer"
+    ],
+    "a": 0,
+    "e": "« S'enquérir » est soutenu ; « demander » est courant.",
+    "id": "registres-langue.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Dans une lettre : {On vous remercie>Nous vous remercions} de votre accueil.",
+    "e": "À l'écrit soigné, on préfère « nous » à « on ».",
+    "id": "registres-langue.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "La phrase en registre soutenu est : « ___ »",
+    "o": [
+     "J'ignore où il se trouve.",
+     "Je sais pas où il est.",
+     "Je ne sais pas où il est."
+    ],
+    "a": 0,
+    "e": "« J'ignore » et « se trouver » relèvent du registre soutenu.",
+    "id": "registres-langue.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Je ne sais pas à quelle heure part le train.",
+    "e": "Correct : registre courant, négation complète.",
+    "id": "registres-langue.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Le verbe familier de cette liste est « ___ ».",
+    "o": [
+     "piger",
+     "comprendre",
+     "saisir"
+    ],
+    "a": 0,
+    "e": "« Piger » est familier ; « comprendre » est courant.",
+    "id": "registres-langue.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "courant ou soutenu ?",
+    "c": [
+     "courant",
+     "soutenu"
+    ],
+    "items": [
+     [
+      "la maison",
+      0
+     ],
+     [
+      "la demeure",
+      1
+     ],
+     [
+      "la peur",
+      0
+     ],
+     [
+      "l'effroi",
+      1
+     ],
+     [
+      "finir",
+      0
+     ],
+     [
+      "achever",
+      1
+     ]
+    ],
+    "e": "Les mots soutenus appartiennent à l'écrit soigné et à la littérature.",
+    "id": "registres-langue.17"
+   }
+  ],
+  "bref": "- **Familier** : bagnole, boulot, t'as vu ?, j'sais pas.\n- **Courant** : voiture, travail, tu as vu ?, je ne sais pas.\n- **Soutenu** : automobile, labeur, as-tu vu ?, j'ignore.\n- À l'écrit (devoir, lettre, courriel professionnel) : **registre courant au moins**."
  },
  {
   "id": "sais-sait",
@@ -26858,6 +29347,306 @@ window.PLUME_REGLES = [
    }
   ],
   "bref": "Le subjonctif passé se forme avec **avoir** ou **être au subjonctif** + le participe passé :\n- que j'**aie**, que tu **aies**, qu'il **ait**, qu'ils **aient** fini ;\n- que je **sois**, qu'elle **soit**, qu'ils **soient** partis.\n\n> Je suis content que tu **aies** réussi (et non « que tu as réussi »)."
+ },
+ {
+  "id": "subordonnees",
+  "titre": "Repérer les propositions subordonnées",
+  "resume": "Relative (qui, que, dont, où), complétive (que après un verbe), circonstancielle (quand, parce que, bien que) : reconnaitre la subordonnée.",
+  "niveau": "lycee",
+  "fiche": "Une **proposition subordonnée** dépend d'une proposition principale. On la reconnait au **mot qui l'introduit** et à **ce qu'elle complète**.\n\n**1. La relative** commence par un pronom relatif (**qui, que, dont, où, lequel**) et complète un **nom**, son antécédent :\n> J'ai lu le **livre** que tu m'as prêté.\n\n**2. La complétive** commence par la conjonction **que** et complète un **verbe** (elle est souvent COD) :\n> Je **pense** que tu as raison.\n\n**3. La circonstancielle** commence par une conjonction (**quand, lorsque, parce que, puisque, bien que, si, pour que**…) et indique une circonstance :\n> Il est resté **parce qu'il pleuvait** (cause). Je sortirai **si tu viens** (condition).\n\n**4. L'interrogative indirecte** pose une question sans point d'interrogation, après un verbe comme **demander, savoir, ignorer** :\n> Je me demande **si elle viendra**.\n\n**Le test du « que »** : y a-t-il un nom juste avant, que « que » reprend ? → **relatif**. Suit-il un verbe (penser, dire, vouloir) sans rien reprendre ? → **conjonction**.\n\n**Pour aller plus loin**\n- Une subordonnée peut en contenir une autre : je pense que le livre **que tu lis** est bon.\n- La circonstancielle se déplace souvent : **Quand il pleut**, il reste chez lui.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « le livre que je lis », la subordonnée est une ___.",
+    "o": [
+     "relative",
+     "complétive",
+     "circonstancielle"
+    ],
+    "a": 0,
+    "e": "« Que » reprend le nom « livre » : c'est une relative.",
+    "id": "subordonnees.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « je pense que tu as raison », la subordonnée est une ___.",
+    "o": [
+     "complétive",
+     "relative",
+     "circonstancielle"
+    ],
+    "a": 0,
+    "e": "« Que » suit le verbe « penser » et ne reprend aucun nom : complétive.",
+    "id": "subordonnees.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « il sort quand il fait beau », la subordonnée est une ___.",
+    "o": [
+     "circonstancielle de temps",
+     "relative",
+     "complétive"
+    ],
+    "a": 0,
+    "e": "« Quand » introduit une circonstance de temps.",
+    "id": "subordonnees.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « je me demande où il habite », la subordonnée est une ___.",
+    "o": [
+     "interrogative indirecte",
+     "relative",
+     "circonstancielle de lieu"
+    ],
+    "a": 0,
+    "e": "Après « se demander », « où » pose une question indirecte.",
+    "id": "subordonnees.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « la maison où j'ai grandi », la subordonnée est une ___.",
+    "o": [
+     "relative",
+     "interrogative indirecte",
+     "circonstancielle de lieu"
+    ],
+    "a": 0,
+    "e": "« Où » reprend le nom « maison » : c'est une relative.",
+    "id": "subordonnees.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « il est parti parce qu'il était fatigué », la subordonnée exprime ___.",
+    "o": [
+     "la cause",
+     "le but",
+     "la condition"
+    ],
+    "a": 0,
+    "e": "« Parce que » introduit une circonstancielle de cause.",
+    "id": "subordonnees.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « je viendrai si tu m'invites », la subordonnée exprime ___.",
+    "o": [
+     "la condition",
+     "la cause",
+     "le temps"
+    ],
+    "a": 0,
+    "e": "« Si » introduit ici une circonstancielle de condition.",
+    "id": "subordonnees.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « elle sait que tu mens », « que » est ___.",
+    "o": [
+     "une conjonction",
+     "un pronom relatif"
+    ],
+    "a": 0,
+    "e": "« Que » suit le verbe « savoir » sans reprendre de nom : conjonction.",
+    "id": "subordonnees.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "L'ami dont je t'ai parlé arrive demain.",
+    "e": "Correct : « dont je t'ai parlé » est une relative qui complète « ami ».",
+    "id": "subordonnees.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « bien qu'il pleuve, nous sortons », la subordonnée exprime ___.",
+    "o": [
+     "la concession",
+     "la cause",
+     "le but"
+    ],
+    "a": 0,
+    "e": "« Bien que » introduit une circonstancielle de concession (une opposition).",
+    "id": "subordonnees.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "relative ou complétive ?",
+    "c": [
+     "relative",
+     "complétive"
+    ],
+    "items": [
+     [
+      "la robe que tu portes",
+      0
+     ],
+     [
+      "je crois que tu as tort",
+      1
+     ],
+     [
+      "le film qui commence",
+      0
+     ],
+     [
+      "il dit que c'est fini",
+      1
+     ],
+     [
+      "le jour où il est venu",
+      0
+     ],
+     [
+      "je veux que tu restes",
+      1
+     ]
+    ],
+    "e": "La relative complète un nom ; la complétive complète un verbe.",
+    "id": "subordonnees.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « il travaille pour que ses enfants réussissent », la subordonnée exprime ___.",
+    "o": [
+     "le but",
+     "la cause",
+     "la conséquence"
+    ],
+    "a": 0,
+    "e": "« Pour que » introduit une circonstancielle de but.",
+    "id": "subordonnees.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « je ne sais pas si elle viendra », la subordonnée est une ___.",
+    "o": [
+     "interrogative indirecte",
+     "circonstancielle de condition",
+     "complétive"
+    ],
+    "a": 0,
+    "e": "Après « savoir », « si » pose une question indirecte (« viendra-t-elle ? »).",
+    "id": "subordonnees.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « le stylo avec lequel j'écris », « lequel » est ___.",
+    "o": [
+     "un pronom relatif",
+     "un pronom interrogatif",
+     "une conjonction"
+    ],
+    "a": 0,
+    "e": "« Lequel » reprend le nom « stylo » : pronom relatif.",
+    "id": "subordonnees.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Lorsque le soleil se couche, les oiseaux se taisent.",
+    "e": "Correct : « lorsque le soleil se couche » est une circonstancielle de temps, placée en tête.",
+    "id": "subordonnees.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans « il parle si fort qu'on l'entend de loin », la subordonnée exprime ___.",
+    "o": [
+     "la conséquence",
+     "la cause",
+     "le but"
+    ],
+    "a": 0,
+    "e": "« Si… que » introduit une circonstancielle de conséquence.",
+    "id": "subordonnees.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "quelle circonstance ?",
+    "c": [
+     "temps",
+     "cause"
+    ],
+    "items": [
+     [
+      "quand il arrive",
+      0
+     ],
+     [
+      "parce qu'il pleut",
+      1
+     ],
+     [
+      "lorsque tu dors",
+      0
+     ],
+     [
+      "puisque tu insistes",
+      1
+     ],
+     [
+      "dès qu'il sonne",
+      0
+     ],
+     [
+      "comme il était tard",
+      1
+     ]
+    ],
+    "e": "Quand, lorsque, dès que marquent le temps ; parce que, puisque, comme (en tête) marquent la cause.",
+    "id": "subordonnees.17"
+   }
+  ],
+  "bref": "- **Relative** : complète un **nom** → le livre **que je lis**, la ville **où il vit**.\n- **Complétive** : « que » après un **verbe** → je pense **que tu as raison**.\n- **Circonstancielle** : **quand, parce que, bien que, si**… → il sort **quand il pleut**.\n- **Interrogative indirecte** : après **demander, savoir** → je me demande **où il est**."
  },
  {
   "id": "sujets-coordonnes",
