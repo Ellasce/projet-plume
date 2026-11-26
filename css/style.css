@@ -315,6 +315,17 @@ mark.a-corriger { background: var(--ko-fond); color: var(--ko); font-weight: 600
 .saisie input:focus { outline: 3px solid var(--accent); outline-offset: 1px; }
 .saisie input.bon { border-color: var(--ok); background: var(--ok-fond); }
 .saisie input.mauvais { border-color: var(--ko); background: var(--ko-fond); }
+.saisie textarea {
+  flex: 1 1 100%; min-height: 96px; padding: 10px 14px; resize: vertical;
+  font: inherit; font-size: 1.1rem; line-height: 1.5; color: var(--texte); background: var(--surface);
+  border: 1.5px solid var(--bord); border-radius: 12px;
+}
+.saisie textarea:focus { outline: 3px solid var(--accent); outline-offset: 1px; }
+.saisie textarea.bon { border-color: var(--ok); background: var(--ok-fond); }
+.saisie textarea.mauvais { border-color: var(--ko); background: var(--ko-fond); }
+.dictee-ecoute { margin-bottom: 12px; }
+mark.mot-ko { background: var(--ko-fond); color: var(--ko); font-weight: 600; text-decoration: underline wavy; text-underline-offset: 3px; }
+.liste-bilan { list-style: none; padding: 0; display: grid; gap: 12px; text-align: left; }
 
 /* Tri en deux colonnes */
 .tri { display: grid; gap: 10px; margin-bottom: 16px; }

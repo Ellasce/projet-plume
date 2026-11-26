@@ -151,7 +151,7 @@ function copier(src, dest = src) {
 const aujourdhui = new Date().toISOString().slice(0, 10);
 ecrire("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
   + pages.map((c) => "  <url><loc>" + site.url + (c === "/" ? "/" : c) + "</loc><lastmod>" + aujourdhui + "</lastmod></url>").join("\n") + "\n</urlset>\n");
-ecrire("robots.txt", ["User-agent: *", "Disallow: /session/", "Disallow: /relecture", "Disallow: /revisions", "Disallow: /erreurs", "Disallow: /test", "",
+ecrire("robots.txt", ["User-agent: *", "Disallow: /session/", "Disallow: /relecture", "Disallow: /revisions", "Disallow: /erreurs", "Disallow: /test", "Disallow: /dictee", "Disallow: /bilan", "",
   "Sitemap: " + site.url + "/sitemap.xml", ""].join("\n"));
 // Toute adresse sans fichier (sessions d'exercices…) reçoit l'accueil ; l'application affiche la bonne vue.
 ecrire("_redirects", "/* /index.html 200\n");

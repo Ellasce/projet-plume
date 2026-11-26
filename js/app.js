@@ -24,6 +24,8 @@
   var REGLES = [];          // liste à plat, dans l'ordre du parcours
   var REGLE_PAR_ID = {};
   var TAILLE_TEST = 15; // nombre maximal de questions du test de positionnement
+  var TAILLE_DICTEE = 6; // phrases par dictée
+  var TAILLE_BILAN = 20; // questions du bilan de fin de parcours
   var EXO_PAR_ID = {};
 
   (window.PLUME_REGLES || []).forEach(function (regle) {
@@ -89,7 +91,7 @@
   var stockage = { ok: true, persistant: null, demande: false };
 
   function etatVide() {
-    return { version: VERSION_DONNEES, exos: {}, regles: {}, xp: 0, serie: 0, dernierJour: null, testFait: false, derniere: null, parcours: null, test: null };
+    return { version: VERSION_DONNEES, exos: {}, regles: {}, xp: 0, serie: 0, dernierJour: null, testFait: false, derniere: null, parcours: null, test: null, bilans: {} };
   }
 
   // Complète et convertit des données lues (stockage ou fichier importé).
@@ -511,6 +513,15 @@
         + '<span class="parcours-titre">' + esc(r.titre) + '<small>' + esc(r.categorie.titre) + "</small></span></a></li>";
     });
     html += "</ol>";
+    var restantes = listeParcours.filter(function (r) { return statut(r) !== "acquise" && statut(r) !== "test"; }).length;
+    var dernierBilan = etat.bilans && etat.bilans[pc];
+    if (listeParcours.length) {
+      html += '<div class="encart bilan-parcours"><p><strong>Bilan du parcours.</strong> ' + Math.min(TAILLE_BILAN, listeParcours.length)
+        + " questions sur l'ensemble des règles, pour vérifier ce qui est vraiment acquis. "
+        + (restantes ? "Conseillé une fois le parcours terminé (encore " + restantes + " règle" + (restantes > 1 ? "s" : "") + ")." : "<strong>Votre parcours est terminé : c'est le moment !</strong>")
+        + (dernierBilan ? " Dernier bilan : " + dernierBilan.justes + " / " + dernierBilan.total + "." : "") + "</p>"
+        + lien("/bilan", "Faire le bilan", restantes ? "bouton petit" : "bouton principal") + "</div>";
+    }
     if (!debutant) {
       html += '<div class="encart rappel-projet"><p><strong>Le savoir libre, pour tous.</strong> Libre, gratuit, sans collecte de données.</p>'
         + lien("/projet", "Découvrir le Projet Plume", "bouton petit") + "</div>";
@@ -771,6 +782,9 @@
       html += "<p>Aucune erreur en attente. 👍</p>";
     }
     html += "</div>";
+
+    html += '<div class="encart"><h2>Dictée</h2><p>' + TAILLE_DICTEE + " phrases courtes, lues à voix haute par votre navigateur, prises dans les règles de votre parcours. "
+      + "Écoutez, écrivez, puis comparez.</p>" + lien("/dictee", "Commencer une dictée", "bouton principal") + "</div>";
 
     html += '<h2 class="titre-section">Entraînement mélangé par thème</h2><div class="grille-categories">';
     CATEGORIES.forEach(function (cat) {
@@ -1065,16 +1079,29 @@
         var candidats = essentiels(r).filter(function (e) { return e.t === "faute" && /\{/.test(e.s); });
         return melanger(candidats.length ? candidats : essentiels(r).slice())[0];
       });
+    } else if (mode === "dictee") {
+      exos = phrasesDictee();
+    } else if (mode === "bilan") {
+      // Une question par règle, prise de préférence dans les exercices avancés
+      // (que le parcours n'a pas forcément fait travailler), sans tri.
+      exos = reglesDuTest(reglesDuParcours(parcoursChoisi()), TAILLE_BILAN).map(function (r) {
+        var candidats = avances(r).filter(function (e) { return e.t !== "tri"; });
+        if (!candidats.length) candidats = essentiels(r).filter(function (e) { return e.t !== "tri"; });
+        return melanger(candidats.slice())[0];
+      }).filter(Boolean);
     }
-    if (!exos.length) return mode === "erreurs" || mode === "revisions" ? vueReviser() : vueAccueil();
-    var file = exos.map(function (exo) { return preparerQuestion(exo, mode === "test" ? "repere" : null); });
+    if (!exos.length) return mode === "erreurs" || mode === "revisions" || mode === "dictee" ? vueReviser() : vueAccueil();
+    var file = exos.map(function (exo) {
+      if (mode === "dictee") return { exo: exo, mode: "dictee", texte: texteDictee(exo), analyse: analyserPhrase(exo.s) };
+      return preparerQuestion(exo, mode === "test" ? "repere" : null);
+    });
     // Où revenir à la fin de la session
     var retour = { href: "/", titre: "Retour à l'accueil" };
     if (mode === "regle" || mode === "avance") retour = { href: "/regle/" + encodeURIComponent(regleId), titre: "Retour à la fiche" };
     else if (mode === "categorie") retour = { href: "/cours/" + regleId, titre: "Retour au thème" };
     else if (mode === "sous") retour = { href: "/cours/" + SOUS_PAR_ID[regleId].categorie.id, titre: "Retour au thème" };
-    else if (mode === "erreurs" || mode === "revisions") retour = { href: "/reviser", titre: "Retour à Réviser" };
-    session = { mode: mode, regleId: regleId, file: file, index: 0, justes: 0, total: 0, reposes: {}, resultatsTest: {}, retour: retour };
+    else if (mode === "erreurs" || mode === "revisions" || mode === "dictee") retour = { href: "/reviser", titre: "Retour à Réviser" };
+    session = { mode: mode, regleId: regleId, file: file, index: 0, justes: 0, total: 0, reposes: {}, resultatsTest: {}, retour: retour, parcours: parcoursChoisi() };
     // Comme dans un cours : d'abord la règle expliquée simplement, puis l'application.
     if (mode === "regle" || mode === "avance") { session.intro = true; return vueIntro(); }
     vueQuestion();
@@ -1203,13 +1230,23 @@
     session.repondu = false;
     var prefixes = { categorie: "Thème", sous: "Thème", erreurs: "Mes erreurs", revisions: "Révision", regle: "Révision", avance: "Révision" };
     var titre = session.mode === "test" ? "Test de positionnement"
+      : session.mode === "dictee" ? "Dictée · phrase " + (session.index + 1) + " sur " + session.file.length
+      : session.mode === "bilan" ? "Bilan du parcours"
       : ((session.mode === "regle" || session.mode === "avance") && exo.regle.id === session.regleId
         ? exo.regle.titre + (session.mode === "avance" ? " · avancé" : "") : prefixes[session.mode] + " · " + exo.regle.titre);
     var html = '<section class="session">'
       + '<div class="session-tete"><a href="' + session.retour.href + '" class="quitter" aria-label="Quitter la session">✕</a>' + barre(session.index / session.file.length) + "</div>"
       + '<p class="session-regle">' + esc(titre) + "</p>";
 
-    if (q.mode === "repere") {
+    if (q.mode === "dictee") {
+      html += '<p class="consigne">Écoutez la phrase, puis écrivez-la.</p>'
+        + (lectureVocale() ? '<div class="ligne-boutons dictee-ecoute"><button class="bouton" data-action="ecouter">▶ Écouter</button>'
+          + '<button class="bouton" data-action="ecouter-lent">Plus lentement</button></div>'
+          : '<p class="note">Votre navigateur ne sait pas lire un texte à voix haute : la dictée n\'est pas disponible ici.</p>')
+        + '<form class="saisie dictee" data-action="valider-dictee" autocomplete="off">'
+        + '<textarea id="saisie" rows="3" autocapitalize="sentences" autocorrect="off" spellcheck="false" aria-label="Votre phrase" placeholder="Écrivez la phrase entendue"></textarea>'
+        + '<button class="bouton principal" type="submit">Valider</button></form>';
+    } else if (q.mode === "repere") {
       html += '<p class="consigne">Cliquez sur la faute, ou sur « Aucune faute ».</p><p class="phrase">';
       q.analyse.jetons.forEach(function (j, i) {
         if (j.espace) html += " ";
@@ -1262,6 +1299,7 @@
     afficher(html, null);
     var champ = document.getElementById("saisie");
     if (champ) champ.focus();
+    if (q.mode === "dictee") lireDictee(false);
   }
 
   // Compare une réponse tapée à la réponse attendue : apostrophes, espaces et
@@ -1281,8 +1319,10 @@
     session.total++;
     if (juste) session.justes++;
 
-    if (session.mode === "test") {
+    if (session.mode === "test" || session.mode === "bilan") {
       session.resultatsTest[exo.regle.id] = juste;
+    } else if (session.mode === "dictee") {
+      enregistrerReponse(exo, juste);
     } else {
       enregistrerReponse(exo, juste);
       // Une erreur ? L'exercice revient un peu plus loin, présenté autrement (une seule fois).
@@ -1308,7 +1348,7 @@
         if (i === q.bonne) b.classList.add("bon");
         else if (i === detail.option) b.classList.add("mauvais");
       });
-    } else if (q.mode === "corrige" || q.mode === "conj-saisie") {
+    } else if (q.mode === "corrige" || q.mode === "conj-saisie" || q.mode === "dictee") {
       app.querySelector("#saisie").classList.add(juste ? "bon" : "mauvais");
     } else if (q.mode === "tri") {
       exo.items.forEach(function (it, i) {
@@ -1329,6 +1369,7 @@
     panneau.className = "retour-panneau visible " + (juste ? "ok" : "ko");
     panneau.innerHTML = '<p class="verdict">' + (juste ? "✔ Bonne réponse !" : "✘ Pas tout à fait.") + "</p>"
       + ((q.mode === "corrige" || q.mode === "conj-saisie") && !juste ? '<p class="note">Votre réponse : « ' + esc(detail.saisie || "") + " »</p>" : "")
+      + (q.mode === "dictee" && !juste ? '<p class="note">Votre phrase : ' + detail.marquee + "</p>" : "")
       + (corrige ? '<p class="corrige">' + corrige + "</p>" : "")
       + '<p class="explication">' + esc(exo.e) + "</p>"
       + creditSource(exo.src)
@@ -1346,6 +1387,85 @@
     if (src === "verbiste") texte = "Conjugaison : Verbiste, de Pierre Sarrazin (licence GPL).";
     else texte = "Phrase issue de LanguageTool (licence LGPL).";
     return '<p class="source">' + esc(texte) + "</p>";
+  }
+
+  /* --- Dictée : des phrases déjà corrigées du parcours, lues par le navigateur --- */
+  // Règles dont la difficulté ne s'entend pas ou porte sur la typographie.
+  var HORS_DICTEE = ["virgule", "deux-points", "points-suspension", "guillemets", "espaces-ponctuation", "abreviations",
+    "dates-nombres", "majuscules", "majuscules-accentuees", "rectifications-1990", "registres-langue", "classes-mots", "subordonnees"];
+
+  function texteDictee(exo) {
+    return exo.s.replace(/\{[^>}]*>([^}]*)\}/, "$1");
+  }
+
+  function phrasesDictee() {
+    var regles = reglesDuParcours(parcoursChoisi());
+    var commencees = regles.filter(function (r) { return statut(r) !== "nouvelle"; });
+    if (commencees.length >= TAILLE_DICTEE) regles = commencees;
+    var parRegle = [];
+    regles.forEach(function (r) {
+      if (HORS_DICTEE.indexOf(r.id) !== -1) return;
+      var ok = r.exercices.filter(function (e) {
+        if (e.t !== "faute" || e.src || (e.alt && e.alt.length)) return false;
+        var s = texteDictee(e), n = motsDe(s).length;
+        return n >= 5 && n <= 16 && !/[0-9:;«»"()…—\/\[\]]/.test(s);
+      });
+      if (ok.length) parRegle.push(melanger(ok.slice())[0]);
+    });
+    return melanger(parRegle).slice(0, TAILLE_DICTEE);
+  }
+
+  function lectureVocale() {
+    return "speechSynthesis" in window && typeof window.SpeechSynthesisUtterance === "function";
+  }
+
+  function lireDictee(lent) {
+    var q = session && session.file[session.index];
+    if (!q || q.mode !== "dictee" || !lectureVocale()) return;
+    var u = new SpeechSynthesisUtterance(q.texte);
+    u.lang = "fr-FR";
+    u.rate = lent ? 0.6 : 0.9;
+    var voix = window.speechSynthesis.getVoices().filter(function (v) { return /^fr/i.test(v.lang); });
+    if (voix.length) u.voice = voix.filter(function (v) { return /fr[-_]FR/i.test(v.lang); })[0] || voix[0];
+    window.speechSynthesis.cancel();
+    window.speechSynthesis.speak(u);
+  }
+
+  // Les mots d'une phrase (apostrophes et traits d'union compris), sans la ponctuation.
+  function motsDe(s) {
+    return String(s).replace(/[’‘`]/g, "'").match(/[0-9A-Za-zÀ-ÖØ-öø-ÿŒœ]+(?:['-][0-9A-Za-zÀ-ÖØ-öø-ÿŒœ]+)*'?/g) || [];
+  }
+
+  // Compare mot à mot (sans tenir compte des majuscules ni de la ponctuation) et
+  // marque les mots de la saisie qui ne correspondent pas à la phrase dictée.
+  function comparerDictee(attendu, saisi) {
+    var a = motsDe(attendu).map(function (m) { return m.toLowerCase(); });
+    var bOrig = motsDe(saisi), b = bOrig.map(function (m) { return m.toLowerCase(); });
+    var L = [], i, j;
+    for (i = 0; i <= a.length; i++) { L.push([]); for (j = 0; j <= b.length; j++) L[i].push(0); }
+    for (i = a.length - 1; i >= 0; i--) for (j = b.length - 1; j >= 0; j--)
+      L[i][j] = a[i] === b[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+    var bons = {};
+    i = 0; j = 0;
+    while (i < a.length && j < b.length) {
+      if (a[i] === b[j]) { bons[j] = true; i++; j++; }
+      else if (L[i + 1][j] >= L[i][j + 1]) i++;
+      else j++;
+    }
+    var manque = a.length - L[0][0];
+    var juste = a.length === b.length && manque === 0;
+    var marquee = bOrig.map(function (m, k) { return bons[k] ? esc(m) : '<mark class="mot-ko">' + esc(m) + "</mark>"; }).join(" ")
+      + (manque ? ' <span class="note">(' + manque + " mot" + (manque > 1 ? "s" : "") + " à revoir ou manquant" + (manque > 1 ? "s" : "") + ")</span>" : "");
+    return { juste: juste, marquee: marquee };
+  }
+
+  function validerDictee() {
+    var q = session.file[session.index];
+    var champ = document.getElementById("saisie");
+    if (!motsDe(champ.value).length) { champ.focus(); return; }
+    if (lectureVocale()) window.speechSynthesis.cancel();
+    var c = comparerDictee(q.texte, champ.value);
+    repondre(c.juste, { saisie: champ.value, marquee: c.marquee });
   }
 
   function validerSaisie() {
@@ -1381,17 +1501,20 @@
 
   // Test de positionnement : TAILLE_TEST règles au plus, prises à tour de rôle dans
   // chaque sous-thème (au hasard à l'intérieur), puis remises dans l'ordre du parcours.
-  function reglesDuTest() {
+  // Sert aussi au bilan de fin de parcours : « permises » limite alors le tirage aux règles du parcours.
+  function reglesDuTest(permises, taille) {
+    taille = taille || TAILLE_TEST;
     var groupes = [];
     CATEGORIES.forEach(function (c) {
       c.sous.forEach(function (s) {
-        var rs = s.regles.map(function (r) { return typeof r === "string" ? REGLE_PAR_ID[r] : r; }).filter(Boolean);
+        var rs = s.regles.map(function (r) { return typeof r === "string" ? REGLE_PAR_ID[r] : r; }).filter(Boolean)
+          .filter(function (r) { return !permises || permises.indexOf(r) !== -1; });
         if (rs.length) { melanger(rs).categorie = c.id; groupes.push(rs); }
       });
     });
     // Plus de sous-thèmes que de questions : on en retire dans les thèmes qui en ont le plus,
     // pour que chaque thème reste représenté.
-    while (groupes.length > TAILLE_TEST) {
+    while (groupes.length > taille) {
       var parCat = {};
       groupes.forEach(function (g) { parCat[g.categorie] = (parCat[g.categorie] || 0) + 1; });
       var max = Math.max.apply(null, Object.keys(parCat).map(function (k) { return parCat[k]; }));
@@ -1400,9 +1523,9 @@
     }
     melanger(groupes);
     var choisies = [];
-    for (var tour = 0; choisies.length < TAILLE_TEST && groupes.some(function (g) { return g.length > tour; }); tour++) {
+    for (var tour = 0; choisies.length < taille && groupes.some(function (g) { return g.length > tour; }); tour++) {
       groupes.forEach(function (g) {
-        if (choisies.length < TAILLE_TEST && g[tour] && choisies.indexOf(g[tour]) === -1) choisies.push(g[tour]);
+        if (choisies.length < taille && g[tour] && choisies.indexOf(g[tour]) === -1) choisies.push(g[tour]);
       });
     }
     return choisies.sort(function (a, b) { return REGLES.indexOf(a) - REGLES.indexOf(b); });
@@ -1410,8 +1533,9 @@
 
   function vueBilan() {
     var s = session;
-    var html = '<section class="bilan"><h1>' + (s.mode === "test" ? "Résultat du test" : "Session terminée") + "</h1>"
-      + '<p class="score">' + s.justes + " / " + s.total + " bonnes réponses</p>";
+    var titres = { test: "Résultat du test", bilan: "Bilan du parcours", dictee: "Dictée terminée" };
+    var html = '<section class="bilan"><h1>' + (titres[s.mode] || "Session terminée") + "</h1>"
+      + '<p class="score">' + s.justes + " / " + s.total + (s.mode === "dictee" ? " phrases sans faute" : " bonnes réponses") + "</p>";
 
     if (s.mode === "test") {
       etat.testFait = true;
@@ -1430,6 +1554,32 @@
       });
       html += "</ul>";
       sauver();
+    } else if (s.mode === "bilan") {
+      var titreP = (PARCOURS.filter(function (p) { return p.id === s.parcours; })[0] || { titre: "" }).titre;
+      etat.bilans = etat.bilans || {};
+      etat.bilans[s.parcours] = { date: Date.now(), justes: s.justes, total: s.total };
+      sauver();
+      var taux = s.total ? s.justes / s.total : 0;
+      html += "<p>Parcours « " + esc(titreP) + " » : " + (taux >= SEUIL_ACQUIS ? "<strong>très bon résultat</strong>, les règles sont bien en place."
+        : taux >= 0.5 ? "un bon socle, avec quelques règles à reprendre." : "plusieurs règles sont encore fragiles : reprenez-les avant de refaire le bilan.") + "</p>";
+      var parCat = {};
+      REGLES.filter(function (r) { return r.id in s.resultatsTest; }).forEach(function (r) {
+        var c = parCat[r.categorie.id] = parCat[r.categorie.id] || { titre: r.categorie.titre, justes: 0, total: 0, rates: [] };
+        c.total++;
+        if (s.resultatsTest[r.id]) c.justes++; else c.rates.push(r);
+      });
+      html += '<ul class="liste-bilan">';
+      CATEGORIES.forEach(function (cat) {
+        var c = parCat[cat.id];
+        if (!c) return;
+        html += "<li><strong>" + esc(c.titre) + "</strong> · " + c.justes + " / " + c.total + barre(c.justes / c.total)
+          + (c.rates.length ? '<ul class="liste-test">' + c.rates.map(function (r) {
+            return '<li class="ko">✘ ' + lien("/regle/" + encodeURIComponent(r.id), esc(r.titre)) + "</li>";
+          }).join("") + "</ul>" : "") + "</li>";
+      });
+      html += "</ul>";
+    } else if (s.mode === "dictee") {
+      html += '<p class="note">Chaque phrase compte aussi pour la règle qu\'elle illustre : les erreurs reviennent dans vos révisions.</p>';
     } else if (s.mode === "regle") {
       var r = REGLE_PAR_ID[s.regleId];
       html += "<p>" + esc(r.titre) + "</p>" + barre(maitrise(r));
@@ -1454,8 +1604,8 @@
       html += lien(relance, "Refaire une session", "bouton principal");
     } else if (s.mode === "avance" && maitriseAvancee(REGLE_PAR_ID[s.regleId]) < SEUIL_ACQUIS) {
       html += lien(relance, "Encore des exercices avancés", "bouton principal");
-    } else if (s.mode === "categorie" || s.mode === "sous") {
-      html += lien(relance, "Encore une session", "bouton principal");
+    } else if (s.mode === "categorie" || s.mode === "sous" || s.mode === "dictee") {
+      html += lien(relance, s.mode === "dictee" ? "Une autre dictée" : "Encore une session", "bouton principal");
     } else if (suivante) {
       html += lien("/session/" + encodeURIComponent(suivante.id), "Règle suivante : " + esc(suivante.titre), "bouton principal");
     }
@@ -1468,6 +1618,7 @@
   app.addEventListener("submit", function (ev) {
     ev.preventDefault();
     if (session && !session.repondu && ev.target.getAttribute("data-action") === "valider-saisie") validerSaisie();
+    if (session && !session.repondu && ev.target.getAttribute("data-action") === "valider-dictee") validerDictee();
   });
 
   app.addEventListener("click", function (ev) {
@@ -1491,6 +1642,8 @@
       }
       if (action === "valider-tri") return validerTri();
     }
+    if (session && action === "ecouter") return lireDictee(false);
+    if (session && action === "ecouter-lent") return lireDictee(true);
     if (session && action === "commencer") return commencerExercices();
     if (session && action === "suivant") return suivant();
     if (cible.hasAttribute("data-parcours")) {
@@ -1576,7 +1729,8 @@
       if (ev.key === "Enter") { ev.preventDefault(); suivant(); }
       return;
     }
-    if (ev.target.tagName === "INPUT") return; // la saisie gère elle-même « Entrée »
+    if (ev.target.tagName === "TEXTAREA" && ev.key === "Enter" && !ev.shiftKey) { ev.preventDefault(); validerDictee(); return; }
+    if (ev.target.tagName === "INPUT" || ev.target.tagName === "TEXTAREA") return; // la saisie gère elle-même « Entrée »
     var q = session.file[session.index];
     var n = Number(ev.key);
     if (q.options && n >= 1 && n <= q.options.length) repondre(n - 1 === q.bonne, { option: n - 1 });
@@ -1616,6 +1770,7 @@
     var chemin = decodeURIComponent(location.pathname).replace(/\.html$/, "");
     var parts = chemin.split("/").filter(Boolean);
     session = null;
+    if (lectureVocale()) window.speechSynthesis.cancel();
     switch (parts[0]) {
       case "cours": return parts[1] ? vueCategorie(parts[1]) : vueCours();
       case "regle": return vueRegle(parts[1], parts[2] === "plus-loin");
@@ -1631,6 +1786,8 @@
       case "revisions": return demarrerSession("revisions");
       case "erreurs": return demarrerSession("erreurs");
       case "test": return demarrerSession("test");
+      case "dictee": return demarrerSession("dictee");
+      case "bilan": return demarrerSession("bilan");
       default: return vueAccueil();
     }
   }

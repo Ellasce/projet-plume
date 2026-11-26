@@ -305,5 +305,5 @@ Conjugaison
 - [x] 🟠 Imparfait et subjonctif des verbes en -ier, -yer, -gner, -iller (nous criions, nous payions) — lycée → `ier-yer-gner`
 
 Fonctions du site (ce ne sont pas des règles)
-- [ ] Dictées courtes, lues par la synthèse vocale du navigateur
-- [ ] Bilan par thème à la fin du parcours (test de niveau final)
+- [x] Dictées courtes, lues par la synthèse vocale du navigateur → `/dictee` (onglet Réviser)
+- [x] Bilan par thème à la fin du parcours (test de niveau final) → `/bilan` (accueil, sous le parcours)
