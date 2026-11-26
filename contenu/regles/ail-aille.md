@@ -81,7 +81,7 @@ Niveau : collège.
     - le trav… → -ail, -eil (masculin)
     - la méd… → -aille, -eille (féminin)
     - le rév… → -ail, -eil (masculin)
-    - l'or… (de l'oreille) → -aille, -eille (féminin)
+    - la bout… → -aille, -eille (féminin)
     Pourquoi : Masculin : -ail, -eil. Féminin : -aille, -eille.
 
 ## Exercices avancés

@@ -59,9 +59,9 @@ Il reste dans les **terminaisons verbales** (nous fûmes, vous fûtes, qu'il fû
 1. Il a pris ce qui lui était [du → dû].
    Pourquoi : « Dû » garde son accent, même en orthographe rectifiée, pour le distinguer de « du ».
 
-2. Selon les rectifications, on peut écrire : je ne le ___ pas.
-   Choix : **connais** / connaîs
-   Pourquoi : « Connais » n'a jamais eu d'accent ; seul « il connaît » le perd (« il connait »).
+2. En orthographe rectifiée, le circonflexe disparait dans ___.
+   Choix : **connaître** / sûr / dû
+   Pourquoi : Sur le i et le u, le circonflexe disparait (« connaitre »), sauf s'il distingue deux mots : « sûr » (≠ sur), « dû » (≠ du).
 
 3. Il [appèle → appelle] son frère tous les soirs.
    Pourquoi : « Appeler » fait partie des exceptions : il garde la consonne double, « il appelle ».

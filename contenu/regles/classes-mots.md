@@ -79,7 +79,7 @@ Niveau : collège.
    Pourquoi : « Chantons » est conjugué : verbe.
 
 8. Dans « mes amis arrivent », « mes » est un ___.
-   Choix : **déterminant** / pronom / adjectif
+   Choix : **déterminant** / pronom / nom
    Pourquoi : « Mes » se place devant le nom « amis » : déterminant possessif.
 
 9. Dans cette phrase, « très » est un adverbe : le gâteau est très bon.
@@ -112,8 +112,8 @@ Niveau : collège.
 14. Elles parlent trop [fortes → fort].
     Pourquoi : « Fort » modifie le verbe « parlent » : c'est un adverbe, invariable.
 
-15. Ils sont restés tard parce qu'ils parlaient doucement.
-    Pourquoi : Correct : « tard » et « doucement » sont des adverbes, invariables.
+15. Elles sont rentrées tard et ont marché doucement.
+    Pourquoi : Correct : « tard » et « doucement » sont des adverbes, invariables, même avec un sujet féminin pluriel.
 
 16. Dans « elle est partie avant lui », « avant » est une ___.
     Choix : **préposition** / conjonction / adjectif

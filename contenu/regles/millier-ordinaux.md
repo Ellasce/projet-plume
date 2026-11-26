@@ -64,8 +64,8 @@ Ne pas confondre avec **mille**, adjectif numéral **invariable** : deux **mille
 4. Lisez les [premiers → premières] pages du roman.
    Pourquoi : L'ordinal s'accorde avec « pages », féminin pluriel : « premières ».
 
-5. Nous vivons au vingt et ___ siècle.
-   Choix : **unième** / un / unième-ième
+5. Nous vivons au ___ siècle.
+   Choix : **vingt et unième** / vingtième et unième / vingt et un
    Pourquoi : Dans un ordinal composé, seul le dernier mot prend « -ième » : « vingt et unième ».
 
 6. Il a reçu des [centaine → centaines] de lettres.
@@ -103,8 +103,8 @@ Ne pas confondre avec **mille**, adjectif numéral **invariable** : deux **mille
 13. Ce château date du [XVIème → XVIe] siècle.
     Pourquoi : L'abréviation de l'ordinal est « e » : « XVIe ».
 
-14. Les [premiers → premières] à partir sont les filles.
-    Pourquoi : L'ordinal s'accorde avec « filles », féminin pluriel : « premières ».
+14. Voici les [premiers → premières] fraises de l'année.
+    Pourquoi : L'ordinal s'accorde avec « fraises », féminin pluriel : « premières ».
 
 15. Le projet a coûté deux milliards d'euros.
     Pourquoi : Correct : « milliard » est un nom, il prend un s au pluriel.

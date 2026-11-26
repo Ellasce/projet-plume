@@ -57,8 +57,8 @@ Toutes ces terminaisons se prononcent presque pareil. On choisit grâce à des *
 
 ## Exercices essentiels
 
-1. Hier, elle [chanté → chantait] dans la chorale.
-   Pourquoi : Pas d'auxiliaire, action passée qui dure : imparfait « chantait » (elle prenait).
+1. Autrefois, elle [chanté → chantait] dans la chorale.
+   Pourquoi : Pas d'auxiliaire, habitude passée : imparfait « chantait » (elle prenait).
 
 2. Elles sont [arrivé → arrivées] en retard.
    Pourquoi : Avec « être », le participe s'accorde avec « elles » : « arrivées ».

@@ -1016,6 +1016,8 @@
       var m = /\{([^>}]*)>([^}]*)\}/.exec(exo.s);
       if (m) { q.fautif = m[1]; q.correct = m[2]; }
       q.mode = !m ? "repere" : (modeImpose || tirerMode(eviter));
+      // Guillemets « », “ ” et points de suspension : difficiles à taper au clavier.
+      if (q.mode === "corrige" && /[«»“”…]/.test(q.correct)) q.mode = "trou";
       if (q.mode === "trou") {
         q.options = melanger([q.fautif, q.correct]);
         q.bonne = q.options.indexOf(q.correct);

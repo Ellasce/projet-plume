@@ -109,7 +109,7 @@ Une **proposition subordonnée** dépend d'une proposition principale. On la rec
     Pourquoi : « Pour que » introduit une circonstancielle de but.
 
 13. Dans « je ne sais pas si elle viendra », la subordonnée est une ___.
-    Choix : **interrogative indirecte** / circonstancielle de condition / complétive
+    Choix : **interrogative indirecte** / circonstancielle de condition / relative
     Pourquoi : Après « savoir », « si » pose une question indirecte (« viendra-t-elle ? »).
 
 14. Dans « le stylo avec lequel j'écris », « lequel » est ___.

@@ -82,10 +82,10 @@ Niveau : lycée.
    Choix : **avait perdu** / a perdu / perdra
    Pourquoi : Après un verbe introducteur au passé, le passé composé devient plus-que-parfait : « avait perdu ».
 
-7. Il a annoncé qu'il viendrait [demain → le lendemain].
+7. Le mois dernier, il a annoncé qu'il viendrait [demain → le lendemain].
    Pourquoi : Au discours indirect passé, « demain » devient « le lendemain ».
 
-8. Elle a dit : « Je l'ai vu hier. » → Elle a dit qu'elle l'avait vu ___.
+8. L'an passé, elle a dit : « Je l'ai vu hier. » → Elle a dit qu'elle l'avait vu ___.
    Choix : **la veille** / hier / demain
    Pourquoi : Au discours indirect passé, « hier » devient « la veille ».
 
@@ -112,12 +112,12 @@ Niveau : lycée.
     Choix : **là** / ici
     Pourquoi : Au discours indirect, « ici » devient « là ».
 
-13. Elle m'a dit qu'elle avait terminé son travail [aujourd'hui → ce jour-là].
+13. Il y a un an, elle m'a dit qu'elle avait terminé son travail [aujourd'hui → ce jour-là].
     Pourquoi : Au discours indirect passé, « aujourd'hui » devient « ce jour-là ».
 
-14. Il dit qu'il ___ demain.
-    Choix : **viendra** / viendrait / viendrais
-    Pourquoi : Le verbe introducteur est au présent : le futur ne change pas.
+14. Il dit qu'il ___ fatigué en ce moment.
+    Choix : **est** / était / serait
+    Pourquoi : Le verbe introducteur est au présent : le temps des paroles ne change pas (« je suis fatigué » → « il est fatigué »).
 
 15. Ma sœur m'a demandé pourquoi je riais.
     Pourquoi : Correct : « pourquoi » se garde ; le présent « ris » devient l'imparfait « riais ».

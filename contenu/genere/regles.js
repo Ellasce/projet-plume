@@ -2953,7 +2953,7 @@ window.PLUME_REGLES = [
       0
      ],
      [
-      "l'or… (de l'oreille)",
+      "la bout…",
       1
      ]
     ],
@@ -5670,7 +5670,7 @@ window.PLUME_REGLES = [
     "o": [
      "déterminant",
      "pronom",
-     "adjectif"
+     "nom"
     ],
     "a": 0,
     "e": "« Mes » se place devant le nom « amis » : déterminant possessif.",
@@ -5781,8 +5781,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Ils sont restés tard parce qu'ils parlaient doucement.",
-    "e": "Correct : « tard » et « doucement » sont des adverbes, invariables.",
+    "s": "Elles sont rentrées tard et ont marché doucement.",
+    "e": "Correct : « tard » et « doucement » sont des adverbes, invariables, même avec un sujet féminin pluriel.",
     "id": "classes-mots.15"
    },
    {
@@ -11147,7 +11147,7 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Il a annoncé qu'il viendrait {demain>le lendemain}.",
+    "s": "Le mois dernier, il a annoncé qu'il viendrait {demain>le lendemain}.",
     "e": "Au discours indirect passé, « demain » devient « le lendemain ».",
     "id": "discours-indirect.7"
    },
@@ -11156,7 +11156,7 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "choix",
-    "s": "Elle a dit : « Je l'ai vu hier. » → Elle a dit qu'elle l'avait vu ___.",
+    "s": "L'an passé, elle a dit : « Je l'ai vu hier. » → Elle a dit qu'elle l'avait vu ___.",
     "o": [
      "la veille",
      "hier",
@@ -11248,7 +11248,7 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Elle m'a dit qu'elle avait terminé son travail {aujourd'hui>ce jour-là}.",
+    "s": "Il y a un an, elle m'a dit qu'elle avait terminé son travail {aujourd'hui>ce jour-là}.",
     "e": "Au discours indirect passé, « aujourd'hui » devient « ce jour-là ».",
     "id": "discours-indirect.13"
    },
@@ -11257,14 +11257,14 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "choix",
-    "s": "Il dit qu'il ___ demain.",
+    "s": "Il dit qu'il ___ fatigué en ce moment.",
     "o": [
-     "viendra",
-     "viendrait",
-     "viendrais"
+     "est",
+     "était",
+     "serait"
     ],
     "a": 0,
-    "e": "Le verbe introducteur est au présent : le futur ne change pas.",
+    "e": "Le verbe introducteur est au présent : le temps des paroles ne change pas (« je suis fatigué » → « il est fatigué »).",
     "id": "discours-indirect.14"
    },
    {
@@ -11758,8 +11758,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Hier, elle {chanté>chantait} dans la chorale.",
-    "e": "Pas d'auxiliaire, action passée qui dure : imparfait « chantait » (elle prenait).",
+    "s": "Autrefois, elle {chanté>chantait} dans la chorale.",
+    "e": "Pas d'auxiliaire, habitude passée : imparfait « chantait » (elle prenait).",
     "id": "e-er-ez-ait.1"
    },
    {
@@ -17610,11 +17610,11 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "choix",
-    "s": "Nous vivons au vingt et ___ siècle.",
+    "s": "Nous vivons au ___ siècle.",
     "o": [
-     "unième",
-     "un",
-     "unième-ième"
+     "vingt et unième",
+     "vingtième et unième",
+     "vingt et un"
     ],
     "a": 0,
     "e": "Dans un ordinal composé, seul le dernier mot prend « -ième » : « vingt et unième ».",
@@ -17739,8 +17739,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Les {premiers>premières} à partir sont les filles.",
-    "e": "L'ordinal s'accorde avec « filles », féminin pluriel : « premières ».",
+    "s": "Voici les {premiers>premières} fraises de l'année.",
+    "e": "L'ordinal s'accorde avec « fraises », féminin pluriel : « premières ».",
     "id": "millier-ordinaux.14"
    },
    {
@@ -26912,13 +26912,14 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "choix",
-    "s": "Selon les rectifications, on peut écrire : je ne le ___ pas.",
+    "s": "En orthographe rectifiée, le circonflexe disparait dans ___.",
     "o": [
-     "connais",
-     "connaîs"
+     "connaître",
+     "sûr",
+     "dû"
     ],
     "a": 0,
-    "e": "« Connais » n'a jamais eu d'accent ; seul « il connaît » le perd (« il connait »).",
+    "e": "Sur le i et le u, le circonflexe disparait (« connaitre »), sauf s'il distingue deux mots : « sûr » (≠ sur), « dû » (≠ du).",
     "id": "rectifications-1990.2"
    },
    {
@@ -29561,7 +29562,7 @@ window.PLUME_REGLES = [
     "o": [
      "interrogative indirecte",
      "circonstancielle de condition",
-     "complétive"
+     "relative"
     ],
     "a": 0,
     "e": "Après « savoir », « si » pose une question indirecte (« viendra-t-elle ? »).",
