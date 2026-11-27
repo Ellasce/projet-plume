@@ -21,23 +21,23 @@ Niveau : supérieur.
 ## En bref
 
 Un **barbarisme** est un mot déformé ou une forme qui n'existe pas :
-- ils croivent → ils **croient** ; il faut que je vais → que j'**aille** ;
-- comme même → **quand même** ; pécunier → **pécuniaire** ; en définitif → **en définitive** ;
-- un espèce de → **une** espèce de.
+- ~~ils croivent~~ → ils ==croient== ; ~~il faut que je vais~~ → que ==j'aille== ;
+- ~~comme même~~ → ==quand même== ; ~~pécunier~~ → ==pécuniaire== ; ~~en définitif~~ → ==en définitive== ;
+- ~~un espèce de~~ → ==une== espèce de.
 
 ## Fiche
 
 **Formes verbales qui n'existent pas** :
-- ils croivent → ils **croient** ; ils voyent → ils **voient** ;
-- il faut que je vais → il faut que j'**aille** ;
-- je m'en rappelle → je m'en **souviens** (ou je me le **rappelle** : on se rappelle quelque chose).
+- ~~ils croivent~~ → ils ==croient== ; ~~ils voyent~~ → ils ==voient== ;
+- ~~il faut que je vais~~ → il faut que ==j'aille== ;
+- ~~je m'en rappelle~~ → je m'en ==souviens== (ou je me le ==rappelle== : on se rappelle quelque chose).
 
 **Mots déformés** :
-- comme même → **quand même** ;
-- pécunier → **pécuniaire** (qui concerne l'argent) ;
-- en définitif → **en définitive** (finalement) ;
-- un espèce de → **une** espèce de (« espèce » est féminin) ;
-- aéropage → **aréopage** (une assemblée de personnes savantes).
+- ~~comme même~~ → ==quand même== ;
+- ~~pécunier~~ → ==pécuniaire== (qui concerne l'argent) ;
+- ~~en définitif~~ → ==en définitive== (finalement) ;
+- ~~un espèce de~~ → ==une== espèce de (« espèce » est féminin) ;
+- ~~aéropage~~ → ==aréopage== (une assemblée de personnes savantes).
 
 **Le test** : en cas de doute, cherchez le mot dans un dictionnaire : un barbarisme n'y figure pas.
 

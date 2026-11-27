@@ -7,20 +7,20 @@ Résumé : Pallier à, se rappeler de, malgré que, c'est de cela dont…
 ## Fiche
 
 Ces tournures sont très répandues à l'oral, mais elles sont déconseillées à l'écrit soigné.
-- **pallier à** → **pallier** un problème (le verbe se construit sans « à »).
-- **se rappeler de** quelque chose → **se rappeler** quelque chose (mais : se **souvenir de**).
-- **malgré que** → **bien que**, **quoique**. (« Malgré » s'emploie devant un nom : malgré la pluie.)
-- **c'est de cela dont il s'agit** → c'est de cela **qu'**il s'agit (« de » est déjà exprimé).
-- **aller au coiffeur** → aller **chez** le coiffeur (« chez » devant une personne).
+- ~~pallier à~~ → ==pallier== un problème (le verbe se construit sans « à »).
+- ~~se rappeler de~~ quelque chose → ==se rappeler== quelque chose (mais : se **souvenir de**).
+- ~~malgré que~~ → ==bien que==, ==quoique==. (« Malgré » s'emploie devant un nom : malgré la pluie.)
+- ~~c'est de cela dont il s'agit~~ → c'est de cela ==qu'il== s'agit (« de » est déjà exprimé).
+- ~~aller au coiffeur~~ → aller ==chez== le coiffeur (« chez » devant une personne).
 - **Pléonasmes** : collaborer ensemble, monter en haut, prévoir à l'avance, au jour d'aujourd'hui.
-- **Barbarismes** (mots déformés) : réouvrir → **rouvrir** ; obnibulé → **obnubilé** ; indemme → **indemne** ; dilemne → **dilemme**.
+- **Barbarismes** (mots déformés) : ~~réouvrir~~ → ==rouvrir== ; ~~obnibulé~~ → ==obnubilé== ; ~~indemme~~ → ==indemne== ; ~~dilemne~~ → ==dilemme==.
 
 > Ces mesures visent à pallier le manque de personnel.
 > Je me rappelle cette soirée. Je me souviens de cette soirée.
 
 ## Pour aller plus loin
 
-- **C'est à lui à qui** je pense → c'est à lui **que** je pense.
+- ~~C'est à lui à qui je pense~~ → c'est à lui ==que== je pense.
 
 ## Exercices essentiels
 

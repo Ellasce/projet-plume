@@ -37,7 +37,7 @@ Niveau : supérieur.
 - « **Chère Madame,** » : sans le nom de famille ;
 - « **Monsieur le Directeur,** » : le titre prend une majuscule.
 
-**Le piège** : « suite à votre demande » est critiqué → **à la suite de** votre demande.
+**Le piège** : ~~suite à votre demande~~ est critiqué → ==à la suite de== votre demande.
 
 ## Pour aller plus loin
 

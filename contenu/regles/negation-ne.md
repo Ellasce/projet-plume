@@ -22,15 +22,15 @@ Niveau : lycée.
 ## En bref
 
 À l'écrit, la négation a **deux parties** : **ne… pas**, **ne… jamais**, **ne… plus**, **ne… rien**.
-> Je sais pas. ✘ → Je **ne** sais **pas**. ✔
+> ~~Je sais pas.~~ → Je ==ne== sais pas.
 
 En début de phrase : **Personne ne** vient, **Rien n'**est prêt.
 
 ## Fiche
 
 À l'écrit, la négation a **deux parties** : **ne… pas**, **ne… plus**, **ne… jamais**, **ne… rien**, **ne… personne**, **ne… aucun**.
-> Je sais pas. ✘ → Je **ne** sais **pas**. ✔
-> Il vient plus. ✘ → Il **ne** vient **plus**. ✔
+> ~~Je sais pas.~~ → Je ==ne== sais pas.
+> ~~Il vient plus.~~ → Il ==ne== vient plus.
 
 Devant une voyelle, **ne** devient **n'** : je **n'**aime pas.
 

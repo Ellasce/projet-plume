@@ -11,7 +11,8 @@
     });
   }
 
-  // Mini-markdown des fiches : paragraphes, listes « - », exemples « > », **gras**.
+  // Mini-markdown des fiches : paragraphes, listes « - », exemples « > », **gras**,
+  // ~~forme fautive~~ (en rouge, précédée de ✘) et ==forme correcte== (surlignée en vert).
   function rendreFiche(texte) {
     var html = [];
     texte.trim().split(/\n\s*\n/).forEach(function (bloc) {
@@ -23,7 +24,9 @@
         if (exemples) { html.push('<div class="exemples">' + exemples.join("") + "</div>"); exemples = null; }
       }
       lignes.forEach(function (l) {
-        var t = esc(l.trim()).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+        var t = esc(l.trim()).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+          .replace(/~~(.+?)~~/g, '<span class="faux"><span aria-hidden="true">✘ </span><span class="lecteur">forme fautive : </span>$1</span>')
+          .replace(/==(.+?)==/g, '<mark class="juste">$1</mark>');
         if (/^- /.test(l.trim())) {
           if (!liste) { vider(); liste = []; }
           liste.push("<li>" + t.slice(2) + "</li>");

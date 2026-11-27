@@ -22,20 +22,20 @@ Niveau : supérieur.
 ## En bref
 
 À l'écrit soigné, on évite :
-- **malgré que** → **bien que** ;
-- **suite à** → **à la suite de** ;
-- **de manière à ce que** → **de manière que** ;
-- **conséquent** (= important) → **important**.
+- ~~malgré que~~ → ==bien que== ;
+- ~~suite à~~ → ==à la suite de== ;
+- ~~de manière à ce que~~ → ==de manière que== ;
+- ~~conséquent~~ (= important) → ==important==.
 
 ## Fiche
 
 Ces tournures sont fréquentes à l'oral et dans les courriels, mais elles sont **critiquées** à l'écrit soigné.
-- **malgré que** → **bien que**, **quoique** : **bien qu**'il pleuve (« malgré » s'emploie devant un nom : malgré la pluie).
-- **de manière à ce que**, **de façon à ce que** → **de manière que**, **de façon que** : parlez fort, **de manière qu**'on vous entende.
-- **suite à** → **à la suite de**, **en réponse à** : **à la suite de** votre appel.
-- **conséquent** au sens d'« important » → **important**, **considérable** : une somme **importante** (« conséquent » veut dire « logique, cohérent »).
-- **au niveau de**, quand il ne s'agit pas d'une hauteur → **en ce qui concerne**, **pour** : **en ce qui concerne** les salaires.
-- **causer à** quelqu'un → **parler à** quelqu'un.
+- ~~malgré que~~ → ==bien que==, ==quoique== : ==bien qu'il== pleuve (« malgré » s'emploie devant un nom : malgré la pluie).
+- ~~de manière à ce que~~, ~~de façon à ce que~~ → ==de manière que==, ==de façon que== : parlez fort, ==de manière qu'on== vous entende.
+- ~~suite à~~ → ==à la suite de==, ==en réponse à== : ==à la suite de== votre appel.
+- ~~conséquent~~ au sens d'« important » → ==important==, ==considérable== : une somme ==importante== (« conséquent » veut dire « logique, cohérent »).
+- ~~au niveau de~~, quand il ne s'agit pas d'une hauteur → ==en ce qui concerne==, ==pour== : ==en ce qui concerne== les salaires.
+- ~~causer à~~ quelqu'un → ==parler à== quelqu'un.
 
 **Le test** : la tournure peut-elle être remplacée par une forme plus simple et plus précise ? Préférez celle-ci.
 

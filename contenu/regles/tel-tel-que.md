@@ -38,7 +38,7 @@ Niveau : supérieur.
 **Le test** : « sans changement » → **tel quel** ; des exemples → **tel que**.
 
 **Les pièges** :
-- « Je l'ai laissé **tel que** » ✘ → je l'ai laissé **tel quel**.
+- ~~Je l'ai laissé tel que~~ → je l'ai laissé ==tel quel==.
 - En tête de phrase, **tel** s'accorde avec le sujet qui suit : **tel** est mon avis ; **telles** sont les règles.
 
 ## Pour aller plus loin

@@ -37,8 +37,8 @@ Le subjonctif passé se forme avec **avoir** ou **être au subjonctif** + le par
 > Je regrette qu'elle **soit** partie si tôt.
 
 **Le piège** : on écrit souvent l'indicatif par erreur.
-> que tu **as** réussi ✘ → que tu **aies** réussi ✔
-> qu'elle **est** partie ✘ → qu'elle **soit** partie ✔
+> ~~que tu as réussi~~ → que tu ==aies== réussi
+> ~~qu'elle est partie~~ → qu'elle ==soit== partie
 
 ## Pour aller plus loin
 

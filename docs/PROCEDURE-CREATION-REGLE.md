@@ -40,7 +40,7 @@ Sections **`## Fiche`** (le cours) et **`## Pour aller plus loin`** (les cas des
 
 Ajouter aussi une section **`## En bref`** : la règle en 3 ou 4 lignes (les deux formes et le test, avec un exemple qui marche et un qui ne marche pas). Elle est affichée **avant les exercices**, à chaque session, comme dans un cours : d'abord la règle expliquée simplement, puis l'application. Sans cette section, l'application prend le début de la fiche.
 
-Mise en forme : `**gras**`, lignes commençant par `- ` pour les listes, lignes commençant par `> ` pour les exemples. Plan de la fiche :
+Mise en forme : `**gras**`, lignes commençant par `- ` pour les listes, lignes commençant par `> ` pour les exemples. Pour une **forme fautive suivie de sa correction**, ne pas se contenter d'une flèche : écrire `~~pallier à~~ → ==pallier== un problème`. La forme fautive s'affiche en rouge précédée de ✘, la forme correcte surlignée en vert. La flèche seule reste pour les transformations correctes (une petite maison → des petites maisons) et les tests. Plan de la fiche :
 
 1. La règle en deux lignes (une par forme).
 2. **Le test**, avec un exemple qui marche et un qui ne marche pas (✔ / ✘).

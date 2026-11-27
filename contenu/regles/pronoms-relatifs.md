@@ -39,9 +39,9 @@ Niveau : lycée.
 **Le test** : refaites la phrase simple. Je travaille **avec** cette collègue → la collègue **avec qui** je travaille.
 
 **Les pièges** :
-- « la fille **que** je sors avec » ✘ → la fille **avec qui** je sors ;
-- « la raison **que** je suis venu » ✘ → la raison **pour laquelle** je suis venu ;
-- « l'endroit **que** je vais » ✘ → l'endroit **où** je vais.
+- ~~la fille que je sors avec~~ → la fille ==avec qui== je sors ;
+- ~~la raison que je suis venu~~ → la raison ==pour laquelle== je suis venu ;
+- ~~l'endroit que je vais~~ → l'endroit ==où== je vais.
 
 ## Pour aller plus loin
 

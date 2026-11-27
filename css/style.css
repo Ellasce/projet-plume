@@ -443,3 +443,15 @@ main { padding-bottom: 40px; }
 .etat-ok { color: var(--ok); font-weight: 600; }
 .etat-ko { color: var(--ko); font-weight: 600; }
 .progres .fiche-texte { margin-top: 8px; }
+
+/* Fiches : forme fautive (~~ ~~) et forme correcte (== ==) */
+.faux { color: var(--ko); }
+mark.juste {
+  background: var(--ok-fond); color: var(--ok); font-weight: 600;
+  padding: 0 .3em; border-radius: 4px;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+.lecteur {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}

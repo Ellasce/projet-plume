@@ -23,24 +23,24 @@ Niveau : supérieur.
 ## En bref
 
 On évite à l'écrit soigné :
-- **impacter** → **toucher**, avoir des conséquences sur ;
-- **faire sens** → **avoir du sens** ;
-- **en charge de** → **chargé de** ;
-- **supporter** une équipe → **soutenir** ;
-- **réaliser** (= comprendre) → **se rendre compte**.
+- ~~impacter~~ → ==toucher==, ==avoir des conséquences sur== ;
+- ~~faire sens~~ → ==avoir du sens== ;
+- ~~en charge de~~ → ==chargé de== ;
+- ~~supporter une équipe~~ → ==soutenir== une équipe ;
+- ~~réaliser~~ (= comprendre) → ==se rendre compte==.
 
 ## Fiche
 
 Ces expressions sont des **calques de l'anglais** : elles prennent un sens ou une construction anglaise alors qu'un équivalent français existe.
-- **impacter** → **toucher**, **avoir des conséquences sur** ;
-- **faire sens** → **avoir du sens** ;
-- **être en charge de** → **être chargé de** ;
-- **supporter** une équipe → **soutenir** (en français, « supporter » veut dire « endurer ») ;
-- **réaliser** au sens de comprendre → **se rendre compte** ;
-- une **opportunité** au sens de chance → une **occasion** ;
-- **définitivement** au sens de certainement → **certainement**, **assurément** ;
-- **digital** au sens d'électronique → **numérique** ;
-- **adresser** un problème → **traiter**, **aborder** un problème.
+- ~~impacter~~ → ==toucher==, ==avoir des conséquences sur== ;
+- ~~faire sens~~ → ==avoir du sens== ;
+- ~~être en charge de~~ → ==être chargé de== ;
+- ~~supporter une équipe~~ → ==soutenir== une équipe (en français, « supporter » veut dire « endurer ») ;
+- ~~réaliser~~ au sens de comprendre → ==se rendre compte== ;
+- ~~une opportunité~~ au sens de chance → une ==occasion== ;
+- ~~définitivement~~ au sens de certainement → ==certainement==, ==assurément== ;
+- ~~digital~~ au sens d'électronique → ==numérique== ;
+- ~~adresser un problème~~ → ==traiter==, ==aborder== un problème.
 
 **Les pièges** : ces mots restent corrects dans leur **sens français** : **réaliser** un projet (l'accomplir), partir **définitivement** (pour toujours), une empreinte **digitale** (des doigts).
 

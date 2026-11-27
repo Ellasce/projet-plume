@@ -42,9 +42,9 @@ Chaque verbe se construit d'une façon précise. Le pronom en dépend.
 > On se souvient **de** cette histoire.
 
 **Les pièges** :
-- « Je l'ai pardonné » ✘ → je **lui** ai pardonné (pardonner **à** quelqu'un).
-- « Je lui aide » ✘ → je **l'**aide (aider quelqu'un).
-- « Je me rappelle **de** cela » ✘ → je me rappelle cela, je me souviens **de** cela.
+- ~~Je l'ai pardonné~~ → je ==lui== ai pardonné (pardonner **à** quelqu'un).
+- ~~Je lui aide~~ → je ==l'aide== (aider quelqu'un).
+- ~~Je me rappelle de cela~~ → ==je me rappelle cela==, ==je me souviens de cela==.
 
 ## Pour aller plus loin
 
