@@ -946,13 +946,7 @@
 
   function exporterRelectures() {
     var donnees = { version: 1, date: new Date().toISOString(), relectures: relectures() };
-    var blob = new Blob([JSON.stringify(donnees, null, 2)], { type: "application/json" });
-    var a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = "relectures-" + aujourdhui() + ".json";
-    document.body.appendChild(a);
-    a.click();
-    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 0);
+    telechargerJson("relectures-" + aujourdhui() + ".json", donnees);
   }
 
   function relireAction(cible) {
@@ -1740,10 +1734,18 @@
   });
 
   function exporter() {
-    var blob = new Blob([JSON.stringify(etat, null, 2)], { type: "application/json" });
+    telechargerJson("projet-plume-progression-" + aujourdhui() + ".json", etat);
+  }
+
+  // Dans l'application Android, le téléchargement d'un Blob est impossible :
+  // le pont PlumeAndroid ouvre le sélecteur « Enregistrer sous » du système.
+  function telechargerJson(nom, donnees) {
+    var texte = JSON.stringify(donnees, null, 2);
+    if (window.PlumeAndroid) return window.PlumeAndroid.enregistrer(nom, texte);
+    var blob = new Blob([texte], { type: "application/json" });
     var a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
-    a.download = "projet-plume-progression-" + aujourdhui() + ".json";
+    a.download = nom;
     document.body.appendChild(a);
     a.click();
     setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 0);
@@ -1800,8 +1802,9 @@
   window.addEventListener("popstate", router);
   router();
 
-  // Mode hors ligne (uniquement quand le site est servi en http/https).
-  if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
+  // Mode hors ligne (uniquement quand le site est servi en http/https ;
+  // inutile dans l'application Android, qui embarque déjà tout le site).
+  if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol) && !window.PlumeAndroid) {
     navigator.serviceWorker.register("/sw.js").catch(function () { /* sans gravité */ });
   }
 })();

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- La plume de img/icone.svg, centrée dans la zone sûre des icônes adaptatives. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+  android:width="108dp"
+  android:height="108dp"
+  android:viewportWidth="512"
+  android:viewportHeight="512">
+  <group
+    android:pivotX="256"
+    android:pivotY="256"
+    android:scaleX="0.8"
+    android:scaleY="0.8">
+    <path
+      android:fillColor="#F7F5F0"
+      android:pathData="M370 120c-90 10-170 80-200 180l-30 90 20 10 40-70c60-10 120-50 150-110-30 10-60 10-80 5 40-15 80-50 100-105z" />
+    <path
+      android:pathData="M140 400l60-120"
+      android:strokeColor="#F7F5F0"
+      android:strokeLineCap="round"
+      android:strokeWidth="14" />
+  </group>
+</vector>

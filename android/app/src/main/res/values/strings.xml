@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="nom_app">Plume</string>
+  <string name="enregistre">Fichier enregistré.</string>
+  <string name="echec_enregistrement">Impossible d\'enregistrer le fichier.</string>
+  <string name="aucune_appli">Aucune application ne peut ouvrir ce lien.</string>
+</resources>

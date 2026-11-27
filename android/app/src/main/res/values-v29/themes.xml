@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- Thème jour/nuit : la WebView transmet alors prefers-color-scheme au site. -->
+  <style name="Theme.Plume" parent="android:Theme.DeviceDefault.DayNight">
+    <item name="android:windowActionBar">false</item>
+    <item name="android:windowNoTitle">true</item>
+    <item name="android:windowBackground">@color/plume_vert</item>
+    <item name="android:statusBarColor">@color/plume_vert</item>
+    <item name="android:navigationBarColor">@color/plume_vert</item>
+    <item name="android:colorAccent">@color/plume_vert</item>
+  </style>
+</resources>

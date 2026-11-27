@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <style name="Theme.Plume" parent="android:Theme.Material.Light.NoActionBar">
+    <item name="android:windowBackground">@color/plume_vert</item>
+    <item name="android:statusBarColor">@color/plume_vert</item>
+    <item name="android:navigationBarColor">@color/plume_vert</item>
+    <item name="android:colorAccent">@color/plume_vert</item>
+  </style>
+</resources>

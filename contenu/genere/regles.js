@@ -3246,6 +3246,209 @@ window.PLUME_REGLES = [
   "bref": "Ces adverbes se prononcent tous « -amment ». Pour les écrire, retrouvez **l'adjectif** :\n- adjectif en **-ant** → adverbe en **-amment** : courant → couramment ;\n- adjectif en **-ent** → adverbe en **-emment** : prudent → prudemment.\n\nEt toujours **deux m**."
  },
  {
+  "id": "ance-ence",
+  "titre": "Noms en -ance ou -ence, adjectifs en -ant ou -ent",
+  "resume": "Patient → patience, élégant → élégance : le nom suit l'adjectif.",
+  "niveau": "lycee",
+  "fiche": "Le **nom** garde la voyelle de l'**adjectif** de la même famille :\n- **-ant** → **-ance** : élégant → élég**ance**, tolérant → tolér**ance**, abondant → abond**ance**, vaillant → vaill**ance** ;\n- **-ent** → **-ence** : patient → pati**ence**, violent → viol**ence**, prudent → prud**ence**, intelligent → intellig**ence**.\n\n**Le test** : cherchez l'adjectif de la même famille. « Une personne pati**e**nte » → pati**e**nce.\n\nQuand il n'y a pas d'adjectif voisin, il faut retenir le mot : la confi**ance**, la ch**ance**, la naiss**ance**, la vac**ance** ; la sci**ence**, la consci**ence**, l'exist**ence**.\n\n**Pour aller plus loin**\n- Le même lien vaut pour l'adverbe : prud**e**nt → prud**e**nce → prud**e**mment ; élég**a**nt → élég**a**nce → élég**a**mment.\n- Attention aux paires participe / adjectif : différ**a**nt (participe) / différ**e**nt (adjectif) → la différ**e**nce ; néglige**a**nt / néglig**e**nt → la néglig**e**nce.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il fait preuve de {patiance>patience}.",
+    "e": "Adjectif « patient » (-ent) : nom « patience ».",
+    "id": "ance-ence.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle danse avec {élégence>élégance}.",
+    "e": "Adjectif « élégant » (-ant) : nom « élégance ».",
+    "id": "ance-ence.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Cette {violance>violence} est inacceptable.",
+    "e": "Adjectif « violent » (-ent) : nom « violence ».",
+    "id": "ance-ence.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Je te fais {confience>confiance}.",
+    "e": "Mot à retenir : « confiance ».",
+    "id": "ance-ence.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a eu de la {chence>chance}.",
+    "e": "Mot à retenir : « chance ».",
+    "id": "ance-ence.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle étudie les {sciances>sciences}.",
+    "e": "Mot à retenir : « science ».",
+    "id": "ance-ence.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Fais preuve de {tolérence>tolérance}.",
+    "e": "Adjectif « tolérant » (-ant) : nom « tolérance ».",
+    "id": "ance-ence.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "La {différance>différence} est nette.",
+    "e": "Adjectif « différent » (-ent) : nom « différence ».",
+    "id": "ance-ence.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Sa présence a donné de l'assurance à l'équipe.",
+    "e": "Correct : « présent » → présence ; « assurance » s'écrit avec « -ance ».",
+    "id": "ance-ence.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Ce conducteur est très ___.",
+    "o": [
+     "prudent",
+     "prudant"
+    ],
+    "a": 0,
+    "e": "Famille de « prudence » : adjectif en « -ent ».",
+    "id": "ance-ence.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "-ance ou -ence ?",
+    "c": [
+     "-ance",
+     "-ence"
+    ],
+    "items": [
+     [
+      "l'abond…",
+      0
+     ],
+     [
+      "l'urg…",
+      1
+     ],
+     [
+      "la croiss…",
+      0
+     ],
+     [
+      "l'intellig…",
+      1
+     ],
+     [
+      "la vac…",
+      0
+     ],
+     [
+      "la prud…",
+      1
+     ]
+    ],
+    "e": "Abondant, croissant → -ance. Urgent, intelligent, prudent → -ence. Vacance : à retenir.",
+    "id": "ance-ence.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle a vécu une {adolescance>adolescence} heureuse.",
+    "e": "Adjectif « adolescent » (-ent) : nom « adolescence ».",
+    "id": "ance-ence.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il tient à son {indépendence>indépendance}.",
+    "e": "Adjectif « indépendant » (-ant) : nom « indépendance ».",
+    "id": "ance-ence.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ses idées sont {différantes>différentes} des miennes.",
+    "e": "Adjectif (famille de « différence ») : « différentes ».",
+    "id": "ance-ence.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Une compétence s'acquiert avec de la persévérance.",
+    "e": "Correct : « compétent » → compétence ; « persévérant » → persévérance.",
+    "id": "ance-ence.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il faut agir avec ___.",
+    "o": [
+     "cohérence",
+     "cohérance"
+    ],
+    "a": 0,
+    "e": "Adjectif « cohérent » (-ent) : nom « cohérence ».",
+    "id": "ance-ence.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "C'est une infirmière très {compétante>compétente}.",
+    "e": "Famille de « compétence » : adjectif en « -ent », « compétente ».",
+    "id": "ance-ence.17"
+   }
+  ],
+  "bref": "- adjectif en **-ant** → nom en **-ance** : élég**ant** → élég**ance** ;\n- adjectif en **-ent** → nom en **-ence** : pati**ent** → pati**ence** ;\n- mots à retenir : la confi**ance**, la ch**ance**, la sci**ence**."
+ },
+ {
   "id": "anglicismes",
   "titre": "Les anglicismes à éviter",
   "resume": "Impacter, faire sens, en charge de, supporter une équipe : des calques de l'anglais qui ont un équivalent français.",
@@ -13090,6 +13293,209 @@ window.PLUME_REGLES = [
   "bref": "- **est** est le verbe **être** : il est tard, elle est partie.\n- **et** ajoute quelque chose : du pain **et** du beurre.\n\n**Le test** : remplacez par **était**. Si la phrase reste correcte, écrivez **est**. Sinon, écrivez **et**.\n> La porte est ouverte. → La porte était ouverte ✔ → **est**\n> Un chien et un chat. → Un chien était un chat ✘ → **et**"
  },
  {
+  "id": "eur-eure",
+  "titre": "Noms en -eur : la peur, la couleur (sans e)",
+  "resume": "La peur, la fleur, la chaleur s'écrivent sans e ; mais l'heure, le beurre, la meilleure.",
+  "niveau": "college",
+  "fiche": "**Les noms en -eur** s'écrivent **sans e**, qu'ils soient masculins ou féminins :\n> la peur, la fleur, la couleur, la chaleur, la douleur, la valeur, l'odeur, la vapeur\n> le bonheur, le malheur, l'acteur, le moteur\n\n**Exceptions à retenir** : l'**heure**, la **demeure**, le **beurre** (avec deux r).\n\n**Les adjectifs** en -eur prennent un **e** au féminin, comme les autres adjectifs :\n> un meilleur ami → une **meilleure** amie ; un mur intérieur → une cour **intérieure**\n\n**Le test** : est-ce un nom ? → **-eur**, sans e (sauf heure, demeure, beurre). Est-ce un adjectif au féminin ? → **-eure**.\n\n**Pour aller plus loin**\n- Les adjectifs en **-eur** qui comparent : supérieure, inférieure, extérieure, antérieure, majeure, mineure.\n- **Sœur** suit la règle des noms : pas de e final.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Pendant l'orage, j'ai eu très {peure>peur}.",
+    "e": "Nom en « -eur » : pas de e, même au féminin.",
+    "id": "eur-eure.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle adore cette {couleure>couleur}.",
+    "e": "Nom en « -eur » : pas de e, « couleur ».",
+    "id": "eur-eure.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il est quelle {heur>heure} ?",
+    "e": "Exception : « heure » prend un e.",
+    "id": "eur-eure.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "La {fleure>fleur} a fané.",
+    "e": "Nom en « -eur » : pas de e, « fleur ».",
+    "id": "eur-eure.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Mets du {beure>beurre} sur ton pain.",
+    "e": "Exception : « beurre », avec deux r et un e.",
+    "id": "eur-eure.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Quelle {chaleure>chaleur} aujourd'hui !",
+    "e": "Nom en « -eur » : pas de e, « chaleur ».",
+    "id": "eur-eure.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "C'est sa {meilleur>meilleure} amie.",
+    "e": "Adjectif accordé avec « amie », au féminin : « meilleure ».",
+    "id": "eur-eure.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Une drôle d'{odeure>odeur} vient de la cuisine.",
+    "e": "Nom en « -eur » : pas de e, « odeur ».",
+    "id": "eur-eure.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Dans une heure, la douleur aura disparu.",
+    "e": "Correct : « heure » (exception) ; « douleur » (nom en -eur, sans e).",
+    "id": "eur-eure.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "La cour ___ est fermée.",
+    "o": [
+     "intérieure",
+     "intérieur"
+    ],
+    "a": 0,
+    "e": "Adjectif accordé avec « cour », au féminin : « intérieure ».",
+    "id": "eur-eure.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "-eur ou -eure ?",
+    "c": [
+     "-eur",
+     "-eure"
+    ],
+    "items": [
+     [
+      "la vap…",
+      0
+     ],
+     [
+      "l'h… (soixante minutes)",
+      1
+     ],
+     [
+      "la val…",
+      0
+     ],
+     [
+      "une idée meill…",
+      1
+     ],
+     [
+      "la profond…",
+      0
+     ],
+     [
+      "la dem… (une maison)",
+      1
+     ]
+    ],
+    "e": "Noms : « -eur ». Exceptions (heure, demeure) et adjectifs au féminin : « -eure ».",
+    "id": "eur-eure.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il habite une belle {demeur>demeure}.",
+    "e": "Exception : « demeure » prend un e.",
+    "id": "eur-eure.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "C'est une affaire {mineur>mineure}.",
+    "e": "Adjectif accordé avec « affaire », au féminin : « mineure ».",
+    "id": "eur-eure.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "La {lueure>lueur} de la bougie tremble.",
+    "e": "Nom en « -eur » : pas de e, « lueur ».",
+    "id": "eur-eure.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "La rumeur dit que l'acteur a une sœur jumelle.",
+    "e": "Correct : « rumeur », « acteur », « sœur » sont des noms en -eur, sans e.",
+    "id": "eur-eure.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Elle a obtenu une note ___ à la moyenne.",
+    "o": [
+     "supérieure",
+     "supérieur"
+    ],
+    "a": 0,
+    "e": "Adjectif accordé avec « note », au féminin : « supérieure ».",
+    "id": "eur-eure.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il avance avec {lenteure>lenteur}.",
+    "e": "Nom en « -eur » : pas de e, « lenteur ».",
+    "id": "eur-eure.17"
+   }
+  ],
+  "bref": "- les **noms** en **-eur** n'ont **pas de e**, même au féminin : la p**eur**, la coul**eur** ;\n- sauf : l'h**eure**, la dem**eure**, le b**eurre** ;\n- les **adjectifs** prennent un **e** au féminin : une meill**eure** idée."
+ },
+ {
   "id": "feminin",
   "titre": "Le féminin des noms et des adjectifs",
   "resume": "Sportif → sportive, acteur → actrice, complet → complète : les terminaisons du féminin.",
@@ -19684,6 +20090,209 @@ window.PLUME_REGLES = [
   "bref": "- Les noms **féminins** en « é » s'écrivent **-ée** : une ann**ée**, une id**ée**.\n- Sauf ceux en **-té** et **-tié** : la beau**té**, la moi**tié**, l'ami**tié**.\n- Quelques exceptions en -tée : la dic**tée**, la mon**tée**, la por**tée**, la je**tée**."
  },
  {
+  "id": "noms-ie-ue",
+  "titre": "Noms féminins en -ie, -ue, -oue : la sortie, la rue, la joue",
+  "resume": "La sortie, la rue, la roue prennent un e ; le cri, le menu, le bijou n'en ont pas.",
+  "niveau": "college",
+  "fiche": "Quand un nom se termine par le son « **i** », « **u** » ou « **ou** », son **genre** guide l'écriture :\n- un nom **féminin** prend un **e** muet : la sort**ie**, la plu**ie**, la v**ie** ; la r**ue**, la v**ue**, la stat**ue** ; la j**oue**, la r**oue** ;\n- un nom **masculin** n'en prend pas : le cr**i**, le kiw**i** ; le men**u**, le tiss**u** ; le bij**ou**, le gen**ou**.\n\n**Exceptions féminines** (sans e) : la fourm**i**, la souri**s**, la brebi**s**, la nui**t**, la perdri**x** ; la trib**u**, la vert**u** ; la tou**x**.\n\n**Exceptions masculines** (avec -ie) : le paraplu**ie**, l'incend**ie**, le gén**ie**, le sos**ie**.\n\n**Le test** : mettez « la » ou « le » devant. « La » → **e** muet. « Le » → pas de e, sauf les exceptions.\n\n**Pour aller plus loin**\n- Les féminins en **-té** et **-tié** n'ont pas de e : voir « Noms en -ée, -té, -tié ».\n- Beaucoup de noms masculins ont une lettre muette au lieu du e : le tapi**s**, le li**t**, le frui**t** (voir « Lettres muettes »).",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "La {sorti>sortie} est à gauche.",
+    "e": "Nom féminin en « i » : « -ie », « sortie ».",
+    "id": "noms-ie-ue.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il marche dans la {ru>rue}.",
+    "e": "Nom féminin en « u » : « -ue », « rue ».",
+    "id": "noms-ie-ue.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle a la {jou>joue} toute rouge.",
+    "e": "Nom féminin en « ou » : « -oue », « joue ».",
+    "id": "noms-ie-ue.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "La {plui>pluie} tombe depuis ce matin.",
+    "e": "Nom féminin en « i » : « -ie », « pluie ».",
+    "id": "noms-ie-ue.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le vélo a une {rou>roue} crevée.",
+    "e": "Nom féminin en « ou » : « -oue », « roue ».",
+    "id": "noms-ie-ue.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il pousse un {crie>cri} de joie.",
+    "e": "Nom masculin : pas de e, « cri ».",
+    "id": "noms-ie-ue.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il lit le {menue>menu} du restaurant.",
+    "e": "Nom masculin : pas de e, « menu ».",
+    "id": "noms-ie-ue.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Quelle belle {vu>vue} depuis la colline !",
+    "e": "Nom féminin en « u » : « -ue », « vue ».",
+    "id": "noms-ie-ue.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "La fourmi et la souris dorment la nuit.",
+    "e": "Correct : trois féminins sans e à retenir (fourmi, souris, nuit).",
+    "id": "noms-ie-ue.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Le pompier éteint un ___.",
+    "o": [
+     "incendie",
+     "incendi"
+    ],
+    "a": 0,
+    "e": "Exception : « incendie » est masculin mais prend « -ie ».",
+    "id": "noms-ie-ue.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "avec ou sans e ?",
+    "c": [
+     "avec e (-ie, -ue, -oue)",
+     "sans e"
+    ],
+    "items": [
+     [
+      "la tort… (l'animal)",
+      0
+     ],
+     [
+      "le bamb…",
+      1
+     ],
+     [
+      "la mair…",
+      0
+     ],
+     [
+      "le kiw…",
+      1
+     ],
+     [
+      "la stat…",
+      0
+     ],
+     [
+      "le bij…",
+      1
+     ]
+    ],
+    "e": "Féminins (tortue, mairie, statue) : e muet. Masculins (bambou, kiwi, bijou) : pas de e.",
+    "id": "noms-ie-ue.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a oublié son {paraplui>parapluie}.",
+    "e": "Exception : « parapluie » est masculin mais prend « -ie ».",
+    "id": "noms-ie-ue.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "La {brebie>brebis} broute l'herbe.",
+    "e": "Exception : « brebis » est féminin mais se termine par « -is ».",
+    "id": "noms-ie-ue.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Cette {tribue>tribu} vit dans la forêt.",
+    "e": "Exception : « tribu » est féminin mais n'a pas de e.",
+    "id": "noms-ie-ue.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Sa grand-mère avait la toux et un gros souci.",
+    "e": "Correct : « toux » (exception féminine en -oux) ; « souci » (masculin, sans e).",
+    "id": "noms-ie-ue.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Mon frère est un vrai ___ des maths.",
+    "o": [
+     "génie",
+     "géni"
+    ],
+    "a": 0,
+    "e": "Exception : « génie » est masculin mais prend « -ie ».",
+    "id": "noms-ie-ue.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le {kiwie>kiwi} est un fruit vert.",
+    "e": "Nom masculin : pas de e, « kiwi ».",
+    "id": "noms-ie-ue.17"
+   }
+  ],
+  "bref": "- nom **féminin** → **e** muet : la sort**ie**, la r**ue**, la j**oue** ;\n- nom **masculin** → pas de e : le cr**i**, le men**u**, le bij**ou** ;\n- exceptions : la fourm**i**, la souri**s**, la nui**t** ; le paraplu**ie**, l'incend**ie**."
+ },
+ {
   "id": "notre-notre",
   "titre": "notre ou nôtre, votre ou vôtre",
   "resume": "Notre maison (devant un nom) ; la nôtre (avec le, la, les) : l'accent change tout.",
@@ -19894,6 +20503,209 @@ window.PLUME_REGLES = [
    }
   ],
   "bref": "- Devant un **nom** : **notre**, **votre**, sans accent → **notre** maison.\n- Avec **le, la, les** devant : **nôtre**, **vôtre**, avec un accent → c'est **la nôtre**."
+ },
+ {
+  "id": "oir-oire",
+  "titre": "Noms en -oir ou -oire",
+  "resume": "Le couloir, le miroir, mais la victoire, l'histoire, et le laboratoire : -oir ou -oire ?",
+  "niveau": "college",
+  "fiche": "Le **genre du nom** guide l'écriture :\n- un nom **féminin** se termine par **-oire** : la vict**oire**, l'hist**oire**, la mém**oire**, l'arm**oire**, la baign**oire**, la nage**oire** ;\n- un nom **masculin** se termine le plus souvent par **-oir** : le coul**oir**, le mir**oir**, le tir**oir**, le trott**oir**, le mouch**oir**, l'esp**oir**, le s**oir**.\n\n**Les exceptions masculines en -oire** sont à retenir : le laborat**oire**, le territ**oire**, le pourb**oire**, le conservat**oire**, le réfect**oire**, l'audit**oire**, l'iv**oire**, le répert**oire**.\n\n**Les adjectifs** se terminent par **-oire**, même au masculin : un exercice obligat**oire**, un logement provis**oire**. Seul **noir** fait exception.\n\n**Le test** : mettez « le » ou « la » devant le nom. « La » → **-oire**. « Le » → **-oir**, sauf les exceptions.\n\n**Pour aller plus loin**\n- Beaucoup d'exceptions en **-oire** sont des lieux savants en **-atoire** : laborat**oire**, observat**oire**, conservat**oire**.\n- Les noms tirés d'un verbe en **-oir** gardent **-oir** : le dev**oir**, le pouv**oir**, le sav**oir**.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il range ses chaussettes dans le {tiroire>tiroir}.",
+    "e": "Nom masculin (le tiroir) : « -oir ».",
+    "id": "oir-oire.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle nous raconte une {histoir>histoire}.",
+    "e": "Nom féminin (une histoire) : « -oire ».",
+    "id": "oir-oire.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le {couloire>couloir} de l'école est long.",
+    "e": "Nom masculin (le couloir) : « -oir ».",
+    "id": "oir-oire.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Notre équipe a remporté la {victoir>victoire}.",
+    "e": "Nom féminin (la victoire) : « -oire ».",
+    "id": "oir-oire.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il se regarde dans le {miroire>miroir}.",
+    "e": "Nom masculin (le miroir) : « -oir ».",
+    "id": "oir-oire.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Range ton manteau dans l'{armoir>armoire}.",
+    "e": "Nom féminin (une armoire) : « -oire ».",
+    "id": "oir-oire.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il travaille dans un {laboratoir>laboratoire}.",
+    "e": "Exception : « laboratoire » est masculin mais s'écrit « -oire ».",
+    "id": "oir-oire.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Marche bien sur le {trottoire>trottoir}.",
+    "e": "Nom masculin (le trottoir) : « -oir ».",
+    "id": "oir-oire.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ce soir, il a perdu son mouchoir près de la baignoire.",
+    "e": "Correct : « soir », « mouchoir » (masculins, -oir) ; « baignoire » (féminin, -oire).",
+    "id": "oir-oire.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Cet exercice est ___.",
+    "o": [
+     "obligatoire",
+     "obligatoir"
+    ],
+    "a": 0,
+    "e": "Les adjectifs se terminent par « -oire », même au masculin.",
+    "id": "oir-oire.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "-oir ou -oire ?",
+    "c": [
+     "-oir",
+     "-oire"
+    ],
+    "items": [
+     [
+      "le dev…",
+      0
+     ],
+     [
+      "la mém…",
+      1
+     ],
+     [
+      "l'esp… (masculin)",
+      0
+     ],
+     [
+      "la nage…",
+      1
+     ],
+     [
+      "le territ…",
+      1
+     ],
+     [
+      "le mouch…",
+      0
+     ]
+    ],
+    "e": "Masculin : « -oir ». Féminin : « -oire ». Exception : le territoire.",
+    "id": "oir-oire.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a laissé un {pourboir>pourboire} au serveur.",
+    "e": "Exception : « pourboire » est masculin mais s'écrit « -oire ».",
+    "id": "oir-oire.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle joue du piano au {conservatoir>conservatoire}.",
+    "e": "Exception en « -atoire » : « conservatoire ».",
+    "id": "oir-oire.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Cette solution est {provisoir>provisoire}.",
+    "e": "Adjectif : « -oire », même au masculin.",
+    "id": "oir-oire.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le réfectoire et l'auditoire sont pleins ce matin.",
+    "e": "Correct : deux exceptions masculines en « -oire ».",
+    "id": "oir-oire.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il a un ___ de maths pour demain.",
+    "o": [
+     "devoir",
+     "devoire"
+    ],
+    "a": 0,
+    "e": "Nom masculin tiré du verbe « devoir » : « -oir ».",
+    "id": "oir-oire.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Les éléphants ont des défenses en {ivoir>ivoire}.",
+    "e": "Exception : « ivoire » est masculin mais s'écrit « -oire ».",
+    "id": "oir-oire.17"
+   }
+  ],
+  "bref": "- nom **féminin** → **-oire** : la vict**oire**, l'hist**oire** ;\n- nom **masculin** → **-oir** : le coul**oir**, le mir**oir** ;\n- sauf quelques masculins en **-oire** : le laborat**oire**, le territ**oire**, le pourb**oire**."
  },
  {
   "id": "on-ont",
@@ -22384,6 +23196,209 @@ window.PLUME_REGLES = [
    }
   ],
   "bref": "Un **pléonasme** répète une idée déjà contenue dans le mot :\n- monter (en haut), descendre (en bas), sortir (dehors), reculer (en arrière) ;\n- réunir (ensemble), puis (ensuite), comme (par exemple), une panacée (universelle).\n\nLes mots entre parenthèses sont **en trop**."
+ },
+ {
+  "id": "pluriel-etrangers",
+  "titre": "Pluriel des mots étrangers et des noms de famille",
+  "resume": "Des sandwichs, des scénarios, des maximums, mais les Martin : quand mettre un s ?",
+  "niveau": "superieur",
+  "fiche": "**Les mots étrangers** entrés dans la langue suivent la règle française : un **s** au pluriel.\n> des sandwichs, des matchs, des pizzas, des agendas, des scénarios, des médias, des albums\n> des maximums, des minimums, des référendums\n\nLes anciens pluriels de la langue d'origine (des match**es**, des maxim**a**, des scenar**ii**) se rencontrent encore, mais le pluriel français en **s** est recommandé depuis les rectifications de 1990 : c'est lui qu'on retient.\n\n**Les noms de famille** ne prennent pas de s : on écrit les **Martin**, les **Durand**, les **Lefèvre**, même pour parler de toute la famille. Le déterminant (« les ») suffit à marquer le pluriel.\n\n**Le test** : le mot est-il un nom commun, même venu d'une autre langue ? → **s**. Est-ce un nom de famille ? → pas de s.\n\n**Pour aller plus loin**\n- Les mots latins en **-um** suivent la même règle : un forum → des forum**s**, un mémorandum → des mémorandum**s**.\n- Les noms de dynasties prennent un s (les Bourbons), mais c'est une tradition historique, rare dans l'usage courant.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ils ont commandé trois {sandwich>sandwichs}.",
+    "e": "Mot étranger entré dans l'usage : un s au pluriel.",
+    "id": "pluriel-etrangers.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Nous avons regardé deux {match>matchs} hier soir.",
+    "e": "Mot étranger entré dans l'usage : « matchs ».",
+    "id": "pluriel-etrangers.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Les {scénario>scénarios} de ces films sont originaux.",
+    "e": "Pluriel français en s : « scénarios ».",
+    "id": "pluriel-etrangers.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ce soir, nous dînons chez les {Martins>Martin}.",
+    "e": "Nom de famille : invariable.",
+    "id": "pluriel-etrangers.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il note ses rendez-vous dans deux {agenda>agendas}.",
+    "e": "Mot latin entré dans l'usage : un s au pluriel.",
+    "id": "pluriel-etrangers.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Les {média>médias} parlent de cet événement.",
+    "e": "Pluriel français en s : « médias ».",
+    "id": "pluriel-etrangers.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Les {pizza>pizzas} sont prêtes.",
+    "e": "Mot étranger entré dans l'usage : « pizzas ».",
+    "id": "pluriel-etrangers.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Cet été, les températures ont atteint des {maximum>maximums}.",
+    "e": "Pluriel français en s, recommandé : « maximums ».",
+    "id": "pluriel-etrangers.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Les Durand ont acheté deux pianos et trois albums.",
+    "e": "Correct : nom de famille invariable ; « pianos », « albums » prennent un s.",
+    "id": "pluriel-etrangers.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Nous avons invité les ___ à dîner.",
+    "o": [
+     "Lefèvre",
+     "Lefèvres"
+    ],
+    "a": 0,
+    "e": "Nom de famille : invariable, « les Lefèvre ».",
+    "id": "pluriel-etrangers.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "prend un s ou reste invariable ?",
+    "c": [
+     "prend un s",
+     "invariable"
+    ],
+    "items": [
+     [
+      "un sandwich",
+      0
+     ],
+     [
+      "la famille Dupont",
+      1
+     ],
+     [
+      "un scénario",
+      0
+     ],
+     [
+      "la famille Bernard",
+      1
+     ],
+     [
+      "un référendum",
+      0
+     ],
+     [
+      "la famille Leroy",
+      1
+     ]
+    ],
+    "e": "Les noms communs, même étrangers, prennent un s. Les noms de famille restent invariables.",
+    "id": "pluriel-etrangers.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le pays a organisé deux {référendum>référendums}.",
+    "e": "Mot latin en « -um » : pluriel français en s, « référendums ».",
+    "id": "pluriel-etrangers.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Les {minimum>minimums} sociaux ont augmenté.",
+    "e": "Pluriel français en s, recommandé : « minimums ».",
+    "id": "pluriel-etrangers.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Les {mémorandum>mémorandums} sont arrivés ce matin.",
+    "e": "Mot latin en « -um » : « mémorandums ».",
+    "id": "pluriel-etrangers.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Les Moreau ont visité trois musées et deux zoos.",
+    "e": "Correct : nom de famille invariable ; « musées », « zoos » prennent un s.",
+    "id": "pluriel-etrangers.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il collectionne les ___ de jazz.",
+    "o": [
+     "albums",
+     "album"
+    ],
+    "a": 0,
+    "e": "Mot latin entré dans l'usage : un s au pluriel.",
+    "id": "pluriel-etrangers.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Au dessert, elle a pris deux {tiramisu>tiramisus}.",
+    "e": "Mot étranger entré dans l'usage : « tiramisus ».",
+    "id": "pluriel-etrangers.17"
+   }
+  ],
+  "bref": "- **mot étranger** courant → **s** au pluriel : des sandwich**s**, des scénario**s**, des maximum**s** ;\n- **nom de famille** → **invariable** : les **Martin**, les **Durand**."
  },
  {
   "id": "pluriel-noms",
@@ -28294,6 +29309,416 @@ window.PLUME_REGLES = [
   "bref": "- **sitôt** = dès que ; **si tôt** = tellement tôt (≠ si tard).\n- **bientôt** = dans peu de temps ; **bien tôt** = très tôt (≠ bien tard).\n- **Le test** : « si tard », « bien tard » marchent ? → en **deux mots**."
  },
  {
+  "id": "soi-soit-fois",
+  "titre": "soi, soit, soie ; foi, foie, fois",
+  "resume": "Rentrer chez soi, qu'il soit là, une écharpe en soie ; avoir foi en l'avenir, le foie, trois fois.",
+  "niveau": "college",
+  "fiche": "**Soi, soit, soie**\n- **soi** est un pronom, comme « lui-même » ou « elle-même » : rentrer chez **soi**, avoir confiance en **soi**.\n- **soit** vient du verbe **être** : il faut qu'il **soit** là. Il sert aussi à proposer un choix : **soit** le train, **soit** la voiture.\n- **soie** est un tissu fin et brillant : une écharpe en **soie**, un ver à **soie**.\n\n**Foi, foie, fois**\n- **fois** marque le nombre ou la répétition : une **fois** par semaine, deux **fois** plus grand, il était une **fois**.\n- **foi** veut dire confiance ou croyance : avoir **foi** en l'avenir, être de bonne **foi**.\n- **foie** est un organe : le **foie** filtre le sang, une crise de **foie**.\n\n**Le test** : peut-on dire « lui-même » ? → **soi**. Peut-on dire « qu'il soit » ou « ou bien » ? → **soit**. Peut-on compter (une, deux, trois) ? → **fois**. Parle-t-on de confiance ? → **foi**.\n\n**Pour aller plus loin**\n- Expressions figées : cela va de **soi** (c'est évident), ainsi **soit**-il, « **soit** un triangle ABC » (en mathématiques : supposons un triangle).\n- **Ma foi** (= eh bien) s'écrit avec **foi**, comme **de bonne foi** et **sous la foi du serment**.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il faut que tout {soi>soit} prêt ce soir.",
+    "e": "Verbe être au subjonctif (« qu'il soit ») : « soit ».",
+    "id": "soi-soit-fois.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Après le spectacle, chacun rentre chez {soit>soi}.",
+    "e": "Pronom, comme « lui-même » : « chez soi ».",
+    "id": "soi-soit-fois.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle porte une écharpe en {soit>soie}.",
+    "e": "Le tissu s'écrit « soie ».",
+    "id": "soi-soit-fois.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Je te l'ai déjà dit trois {foies>fois} !",
+    "e": "On compte (une, deux, trois) : « fois ».",
+    "id": "soi-soit-fois.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il est de bonne {fois>foi}, il ne ment pas.",
+    "e": "« De bonne foi » : la confiance, la sincérité.",
+    "id": "soi-soit-fois.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le {fois>foie} filtre le sang.",
+    "e": "L'organe s'écrit « foie ».",
+    "id": "soi-soit-fois.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Choisis : {soie>soit} le train, soit la voiture.",
+    "e": "« Soit… soit… » propose un choix (ou bien… ou bien…).",
+    "id": "soi-soit-fois.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a eu une crise de {foi>foie} après le repas.",
+    "e": "« Crise de foie » : l'organe, « foie ».",
+    "id": "soi-soit-fois.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il était une fois un ver à soie qui avait foi en l'avenir.",
+    "e": "Correct : « fois » (le conte), « soie » (le tissu), « foi » (la confiance).",
+    "id": "soi-soit-fois.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Ainsi ___-il !",
+    "o": [
+     "soit",
+     "soi",
+     "soie"
+    ],
+    "a": 0,
+    "e": "Verbe être : « ainsi soit-il ».",
+    "id": "soi-soit-fois.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "fois ou foi ?",
+    "c": [
+     "fois (nombre)",
+     "foi (confiance)"
+    ],
+    "items": [
+     [
+      "une … par semaine",
+      0
+     ],
+     [
+      "avoir … en ses amis",
+      1
+     ],
+     [
+      "il était une …",
+      0
+     ],
+     [
+      "de bonne …",
+      1
+     ],
+     [
+      "deux … plus grand",
+      0
+     ],
+     [
+      "ma …, oui !",
+      1
+     ]
+    ],
+    "e": "On compte : « fois ». On parle de confiance (et dans « ma foi ») : « foi ».",
+    "id": "soi-soit-fois.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Cela va de {soit>soi}, tu es invité.",
+    "e": "Expression figée « cela va de soi » (c'est évident).",
+    "id": "soi-soit-fois.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle a {fois>foi} en ses élèves.",
+    "e": "La confiance : « avoir foi en ».",
+    "id": "soi-soit-fois.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le pâté de {foi>foie} est sur la table.",
+    "e": "L'organe de l'animal : « foie ».",
+    "id": "soi-soit-fois.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Soit tu viens, soit tu restes, mais décide-toi.",
+    "e": "Correct : « soit… soit… » propose un choix.",
+    "id": "soi-soit-fois.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "___ un triangle rectangle ABC.",
+    "o": [
+     "Soit",
+     "Soi",
+     "Soie"
+    ],
+    "a": 0,
+    "e": "En mathématiques, « soit » veut dire « supposons » : verbe être.",
+    "id": "soi-soit-fois.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il faut avoir confiance en {soit>soi}.",
+    "e": "Pronom, comme « en lui-même » : « soi ».",
+    "id": "soi-soit-fois.17"
+   }
+  ],
+  "bref": "- **soi** = lui-même (chez **soi**) ; **soit** = verbe être (qu'il **soit**) ou « ou bien » (**soit**… **soit**…) ; **soie** = le tissu.\n- **fois** = le nombre (trois **fois**) ; **foi** = la confiance (de bonne **foi**) ; **foie** = l'organe (le **foie**)."
+ },
+ {
+  "id": "son-f",
+  "titre": "Le son « f » : f, ff, ph",
+  "resume": "Fleur, effort, photo : écrire le son « f » avec f, ff ou ph.",
+  "niveau": "college",
+  "fiche": "Le son « **f** » s'écrit de trois façons :\n- **f**, le plus souvent : **f**leur, **f**romage, ca**f**é, neu**f** ;\n- **ff**, surtout au début d'un mot qui commence par **a-, e-, o-, su-** : a**ff**aire, e**ff**ort, o**ff**rir, su**ff**ire ;\n- **ph**, dans des mots venus du grec, souvent savants : **ph**oto, **ph**armacie, **ph**rase, élé**ph**ant, al**ph**abet, dau**ph**in.\n\n**Le test** : le mot appartient-il à une famille savante (photo, -graphe, -phone, philo-) ? → **ph**. Sinon, le plus souvent **f**.\n\n**Les familles en ph** : **ph**oto, **ph**otographe ; géogra**ph**e, orthogra**ph**e ; télé**ph**one, micro**ph**one.\n\n**Pour aller plus loin**\n- **ff** se retrouve dans les verbes : sou**ff**ler, o**ff**rir, e**ff**acer, a**ff**irmer.\n- **ph** au milieu ou en fin de mot : or**ph**elin, para**ph**e, géogra**ph**e.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il prend une {foto>photo} du paysage.",
+    "e": "Mot venu du grec : « ph », « photo ».",
+    "id": "son-f.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "L'{éléfant>éléphant} boit au bord du lac.",
+    "e": "« Éléphant » s'écrit avec « ph ».",
+    "id": "son-f.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle a fait un gros {éfort>effort}.",
+    "e": "Mot qui commence par « e- » : deux f, « effort ».",
+    "id": "son-f.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ma tante travaille à la {farmacie>pharmacie}.",
+    "e": "Mot venu du grec : « ph », « pharmacie ».",
+    "id": "son-f.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il m'a {ofert>offert} un livre.",
+    "e": "Verbe « offrir » : deux f.",
+    "id": "son-f.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Récitez l'{alfabet>alphabet}.",
+    "e": "Mot venu du grec (alpha, bêta) : « ph ».",
+    "id": "son-f.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le {daufin>dauphin} saute hors de l'eau.",
+    "e": "« Dauphin » s'écrit avec « ph ».",
+    "id": "son-f.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Relis bien ta {frase>phrase}.",
+    "e": "Mot venu du grec : « ph », « phrase ».",
+    "id": "son-f.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Au téléphone, mon frère m'a dicté l'adresse du photographe.",
+    "e": "Correct : « téléphone » et « photographe » s'écrivent avec « ph ».",
+    "id": "son-f.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il apprend la ___ au lycée.",
+    "o": [
+     "philosophie",
+     "filosofie",
+     "philosofie"
+    ],
+    "a": 0,
+    "e": "Mot venu du grec : « ph » deux fois, « philosophie ».",
+    "id": "son-f.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "f ou ph ?",
+    "c": [
+     "f",
+     "ph"
+    ],
+    "items": [
+     [
+      "…leur",
+      0
+     ],
+     [
+      "…armacien",
+      1
+     ],
+     [
+      "…romage",
+      0
+     ],
+     [
+      "télé…one",
+      1
+     ],
+     [
+      "ca…é",
+      0
+     ],
+     [
+      "…oque (l'animal)",
+      1
+     ]
+    ],
+    "e": "Mots courants : « f ». Mots venus du grec (pharmacie, téléphone, phoque) : « ph ».",
+    "id": "son-f.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le juge étudie cette {afaire>affaire}.",
+    "e": "Mot qui commence par « a- » : deux f, « affaire ».",
+    "id": "son-f.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ce petit {orfelin>orphelin} vit chez sa tante.",
+    "e": "« Orphelin » s'écrit avec « ph ».",
+    "id": "son-f.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle a {souflé>soufflé} les bougies.",
+    "e": "Verbe « souffler » : deux f.",
+    "id": "son-f.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le photographe a dû faire un effort pour suivre le phoque.",
+    "e": "Correct : « photographe », « phoque » (ph) ; « effort » (ff).",
+    "id": "son-f.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Ce mot est mal écrit : vérifie l'___.",
+    "o": [
+     "orthographe",
+     "ortographe",
+     "orthografe"
+    ],
+    "a": 0,
+    "e": "Famille de « -graphe » : « th » et « ph », « orthographe ».",
+    "id": "son-f.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le {géografe>géographe} dessine une carte.",
+    "e": "Famille de « -graphe » : « ph », « géographe ».",
+    "id": "son-f.17"
+   }
+  ],
+  "bref": "- **f**, le plus souvent : **f**leur, ca**f**é ;\n- **ff** après **a-, e-, o-** en début de mot : a**ff**aire, e**ff**ort, o**ff**rir ;\n- **ph** dans des mots venus du grec : **ph**oto, **ph**armacie, élé**ph**ant."
+ },
+ {
   "id": "son-g-j",
   "titre": "Le son « g » et le son « j » : g, gu, ge",
   "resume": "Guitare (gu devant i), pigeon (ge devant o), girafe (g devant i se dit « j »).",
@@ -28495,6 +29920,211 @@ window.PLUME_REGLES = [
    }
   ],
   "bref": "- Son « **g** » devant **e, i** : on écrit **gu** → **gu**itare, **gu**erre.\n- Son « **j** » devant **a, o** : on écrit **ge** → pi**ge**on, na**ge**oire.\n- **g** seul devant **e, i** se dit « j » : **g**irafe ; devant **a, o, u**, « g » : **g**âteau."
+ },
+ {
+  "id": "son-k",
+  "titre": "Le son « k » : c, qu, k, ch, cc",
+  "resume": "Cube, quitter, koala, chorale, occasion : les façons d'écrire le son « k ».",
+  "niveau": "college",
+  "fiche": "Le son « **k** » s'écrit le plus souvent **c** ou **qu** :\n- **c** devant **a, o, u** ou une consonne : **c**adeau, **c**ouleur, **c**ube, **c**rier ;\n- **qu** devant **e, i** (car **c** devant e, i se lit « s ») : **qu**estion, **qu**itter ;\n- en fin de mot : **-c** (sa**c**, par**c**) ou **-que** (ban**que**, musi**que**).\n\nD'autres écritures sont à retenir :\n- **ch** dans des mots venus du grec : **ch**orale, or**ch**estre, é**ch**o, **ch**ronique, te**ch**nique ;\n- **k** dans des mots venus d'autres langues : **k**ilo, **k**oala, **k**iosque ;\n- **cc** : a**cc**ord, o**cc**asion, a**cc**ueil.\n\n**Le test** : regardez la voyelle qui suit. Devant e ou i, il faut **qu** pour garder le son « k ». Pour les mots savants (musique, sciences), pensez à **ch**.\n\n**Pour aller plus loin**\n- **qu** devant a ou o dans quelques mots : **qu**and, **qu**oi, a**qu**arelle, a**qu**arium.\n- **ck** dans des mots anglais : un ti**ck**et, un jo**ck**ey.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le {quoala>koala} dort dans l'arbre.",
+    "e": "Mot venu d'une autre langue : « koala » s'écrit avec un k.",
+    "id": "son-k.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle chante dans une {korale>chorale}.",
+    "e": "Mot venu du grec : « ch », « chorale ».",
+    "id": "son-k.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il écoute de la {musike>musique}.",
+    "e": "En fin de mot, le son « k » s'écrit souvent « -que ».",
+    "id": "son-k.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a acheté un {kilot>kilo} de pommes.",
+    "e": "« Kilo » s'écrit avec un k et sans t.",
+    "id": "son-k.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "L'{orkestre>orchestre} joue une valse.",
+    "e": "Mot venu du grec : « ch », « orchestre ».",
+    "id": "son-k.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle range ses livres dans son {sak>sac}.",
+    "e": "En fin de mot court, le son « k » s'écrit « c » : « sac ».",
+    "id": "son-k.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a raté une belle {ocasion>occasion}.",
+    "e": "« Occasion » s'écrit avec deux c.",
+    "id": "son-k.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Je vais à la {banke>banque}.",
+    "e": "En fin de mot : « -que », « banque ».",
+    "id": "son-k.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le koala écoute la chorale chanter une musique douce.",
+    "e": "Correct : « koala » (k), « chorale » (ch), « musique » (-que).",
+    "id": "son-k.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Dans la grotte, il entend l'___ de sa voix.",
+    "o": [
+     "écho",
+     "éco",
+     "ékho"
+    ],
+    "a": 0,
+    "e": "Mot venu du grec : « ch », « écho ».",
+    "id": "son-k.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "c ou qu ?",
+    "c": [
+     "c",
+     "qu"
+    ],
+    "items": [
+     [
+      "…ouleur",
+      0
+     ],
+     [
+      "…estion",
+      1
+     ],
+     [
+      "…ube",
+      0
+     ],
+     [
+      "…itter",
+      1
+     ],
+     [
+      "…adeau",
+      0
+     ],
+     [
+      "…elque",
+      1
+     ]
+    ],
+    "e": "Devant a, o, u : « c ». Devant e, i : « qu ».",
+    "id": "son-k.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle a peint une {akuarelle>aquarelle}.",
+    "e": "Mot à retenir : « qu » devant a, « aquarelle ».",
+    "id": "son-k.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il souffre d'un rhume {cronique>chronique}.",
+    "e": "Mot venu du grec (chronos, le temps) : « ch », « chronique ».",
+    "id": "son-k.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le {kiosk>kiosque} à journaux est fermé.",
+    "e": "Le mot se termine par « -que » : « kiosque ».",
+    "id": "son-k.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le technicien a remis le chronomètre au chef de chœur.",
+    "e": "Correct : « technicien », « chronomètre », « chœur » s'écrivent avec « ch ».",
+    "id": "son-k.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Le ___ a gagné la course.",
+    "o": [
+     "jockey",
+     "jokey",
+     "jocké"
+    ],
+    "a": 0,
+    "e": "Mot anglais : « ck », « jockey ».",
+    "id": "son-k.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Nous sommes tout à fait d'{acord>accord}.",
+    "e": "« Accord » s'écrit avec deux c.",
+    "id": "son-k.17"
+   }
+  ],
+  "bref": "- **c** devant **a, o, u** : **c**ube, **c**adeau ;\n- **qu** devant **e, i** : **qu**itter, **qu**elque ;\n- **ch** dans des mots savants : **ch**orale, or**ch**estre ; **k** dans des mots étrangers : **k**oala ;\n- **cc** : a**cc**ord, o**cc**asion."
  },
  {
   "id": "son-s",

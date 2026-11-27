@@ -14,11 +14,11 @@ Chaque règle se crée en suivant [la procédure](PROCEDURE-CREATION-REGLE.md). 
 3. L'orthographe d'usage (consonnes doubles, accents, -amment / -emment, majuscules, trait d'union) : la catégorie entièrement absente.
 4. La ponctuation, puis les règles 🟢.
 
-## Déjà réalisées (148 règles, 2603 exercices)
+## Déjà réalisées (156 règles, 2739 exercices)
 
 Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases sont originales, sauf celles qui portent une ligne `Source :` (LanguageTool, Verbiste).
 
-### Collège (67 règles)
+### Collège (73 règles)
 
 | Règle | Identifiant | Exercices (socle + avancés) |
 |---|---|---|
@@ -52,7 +52,9 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | Le féminin des noms et des adjectifs | `feminin` | 11 + 7 |
 | Le pluriel des noms | `pluriel-noms` | 11 + 8 |
 | Le présent des trois groupes | `conj-base-present` | 10 + 5 |
+| Le son « f » : f, ff, ph | `son-f` | 11 + 6 |
 | Le son « g » et le son « j » : g, gu, ge | `son-g-j` | 11 + 6 |
+| Le son « k » : c, qu, k, ch, cc | `son-k` | 11 + 6 |
 | Le son « s » : s, ss, c, ç, sc | `son-s` | 11 + 6 |
 | Le son « é » en fin de verbe : -é, -ée, -er, -ez, -ait, -ais | `e-er-ez-ait` | 11 + 6 |
 | Le trait d'union | `trait-union` | 11 + 8 |
@@ -72,6 +74,9 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | ma ou m'a, ta ou t'a, mon ou m'ont, ton ou t'ont | `ma-m-a` | 11 + 7 |
 | mes, mais, met ou mets | `mes-mais-met` | 11 + 8 |
 | ni ou n'y | `ni-n-y` | 11 + 7 |
+| Noms en -eur : la peur, la couleur (sans e) | `eur-eure` | 11 + 6 |
+| Noms en -oir ou -oire | `oir-oire` | 11 + 6 |
+| Noms féminins en -ie, -ue, -oue : la sortie, la rue, la joue | `noms-ie-ue` | 11 + 6 |
 | on, ont ou on n' | `on-ont` | 11 + 8 |
 | or ou hors, cour, cours ou court, vers, vert ou verre | `or-cour-verre` | 11 + 6 |
 | ou ou où | `ou-ou` | 12 + 8 |
@@ -86,11 +91,12 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | sais, sait, c'est ou s'est | `sais-sait` | 11 + 8 |
 | sans ou s'en | `sans-s-en` | 11 + 8 |
 | si, s'y ou ci | `si-s-y` | 11 + 8 |
+| soi, soit, soie ; foi, foie, fois | `soi-soit-fois` | 11 + 6 |
 | son ou sont | `son-sont` | 12 + 7 |
 | Verbes en -cer, -ger, -eler, -eter, -yer | `verbes-cer-ger` | 11 + 9 |
 | ça ou sa | `ca-sa` | 11 + 7 |
 
-### Lycée (49 règles)
+### Lycée (50 règles)
 
 | Règle | Identifiant | Exercices (socle + avancés) |
 |---|---|---|
@@ -128,6 +134,7 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | Les registres de langue : familier, courant, soutenu | `registres-langue` | 11 + 6 |
 | Millier, dizaine, million et les ordinaux | `millier-ordinaux` | 11 + 6 |
 | même ou mêmes | `meme` | 11 + 6 |
+| Noms en -ance ou -ence, adjectifs en -ant ou -ent | `ance-ence` | 11 + 6 |
 | notre ou nôtre, votre ou vôtre | `notre-notre` | 11 + 7 |
 | Nous criions, nous payions, nous gagnions : verbes en -ier, -yer, -gner, -iller | `ier-yer-gner` | 11 + 6 |
 | Participe passé avec avoir : le COD placé avant | `pp-cod-avant` | 9 + 7 |
@@ -144,7 +151,7 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | voir ou voire | `voir-voire` | 11 + 6 |
 | Écrire les nombres : vingt, cent, mille | `vingt-cent-mille` | 10 + 6 |
 
-### Supérieur (32 règles)
+### Supérieur (33 règles)
 
 | Règle | Identifiant | Exercices (socle + avancés) |
 |---|---|---|
@@ -176,6 +183,7 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | Participe présent ou adjectif verbal | `participe-present-adjectif` | 8 + 8 |
 | Passé simple : il vainquit, il résolut, ils vinrent | `conj-passe-simple` | 8 + 8 |
 | Passé simple ou subjonctif imparfait : il fut, qu'il fût | `subjonctif-imparfait` | 11 + 6 |
+| Pluriel des mots étrangers et des noms de famille | `pluriel-etrangers` | 11 + 6 |
 | Quelque, quelques, quel que | `quelque-quel-que` | 8 + 8 |
 | Tel, tel que, tel quel | `tel-tel-que` | 11 + 6 |
 | Tournures critiquées : malgré que, suite à, de manière à ce que | `tournures-critiquees` | 11 + 6 |
@@ -307,3 +315,19 @@ Conjugaison
 Fonctions du site (ce ne sont pas des règles)
 - [x] Dictées courtes, lues par la synthèse vocale du navigateur → `/dictee` (onglet Réviser)
 - [x] Bilan par thème à la fin du parcours (test de niveau final) → `/bilan` (accueil, sous le parcours)
+
+## 10. Nouvelle série (novembre 2026)
+
+Homophones
+- [x] 🟠 soi / soit / soie, foi / foie / fois — collège → `soi-soit-fois`
+
+Orthographe d'usage
+- [x] 🟠 Le son « k » : c, qu, k, ch, cc — collège → `son-k`
+- [x] 🟠 Le son « f » : f, ff, ph — collège → `son-f`
+- [x] 🟠 Noms en -oir / -oire (le couloir, la victoire, le laboratoire) — collège → `oir-oire`
+- [x] 🟠 Noms en -eur sans e (la peur, la couleur ; mais l'heure, le beurre) — collège → `eur-eure`
+- [x] 🟠 Noms féminins en -ie, -ue, -oue (la sortie, la rue, la joue) — collège → `noms-ie-ue`
+- [x] 🟢 Noms en -ance / -ence, adjectifs en -ant / -ent — lycée → `ance-ence`
+
+Accords
+- [x] 🟢 Pluriel des mots étrangers et des noms de famille (des sandwichs, les Martin) — supérieur → `pluriel-etrangers`
