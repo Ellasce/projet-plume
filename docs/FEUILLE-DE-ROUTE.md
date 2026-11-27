@@ -16,7 +16,7 @@ Chaque règle se crée en suivant [la procédure](PROCEDURE-CREATION-REGLE.md). 
 
 ## Déjà réalisées (156 règles, 2739 exercices)
 
-Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases sont originales, sauf celles qui portent une ligne `Source :` (LanguageTool, Verbiste).
+Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases sont originales ; les conjugaisons sont vérifiées avec Verbiste.
 
 ### Collège (73 règles)
 

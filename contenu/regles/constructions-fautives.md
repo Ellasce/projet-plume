@@ -64,26 +64,20 @@ Ces tournures sont très répandues à l'oral, mais elles sont déconseillées �
 12. C'est à lui [à qui → que] je pense.
    Pourquoi : La préposition « à » est déjà exprimée (à lui) : « c'est à lui que je pense ».
 
-13. Je ne me [rappelle pas de → rappelle pas] ce moment.
-   Pourquoi : On se rappelle quelque chose, sans « de ».
-   Source : LanguageTool (RAPPELER_DE[2]#0)
+13. Tu te [rappelles de → rappelles] notre voyage en Bretagne ?
+    Pourquoi : On se rappelle quelque chose, sans « de ».
 
-14. Il va [au docteur → chez le docteur] tous les mois.
-   Pourquoi : Devant un nom de personne : « chez ».
-   Source : LanguageTool (ALLER_AU_COIFFEUR[2]#0)
+14. Demain, je vais [au dentiste → chez le dentiste].
+    Pourquoi : Devant un nom de personne (le dentiste) : « chez ».
 
-15. Les commerces vont [réouvrir → rouvrir].
-   Pourquoi : Le verbe est « rouvrir » : « réouvrir » n'existe pas.
-   Source : LanguageTool (BARBARISMES_COURANTS[9]#0)
+15. La piscine va [réouvrir → rouvrir] en juin.
+    Pourquoi : Le verbe est « rouvrir » : « réouvrir » n'existe pas.
 
-16. Il est [obnibulé → obnubilé] par son adversaire.
-   Pourquoi : On écrit « obnubilé ».
-   Source : LanguageTool (BARBARISMES_COURANTS[25]#0)
+16. Depuis des semaines, elle est [obnibulée → obnubilée] par cet examen.
+    Pourquoi : On écrit « obnubilé » (b avant n).
 
-17. Elle est miraculeusement sortie [indemme → indemne] de son accident.
-   Pourquoi : On écrit « indemne » (prononcé « in-dem-ne »).
-   Source : LanguageTool (BARBARISMES_COURANTS[16]#0)
+17. Le cycliste est sorti [indemme → indemne] de sa chute.
+    Pourquoi : On écrit « indemne » (prononcé « in-dem-ne »).
 
-18. Il se retrouve face à un véritable [dilemne → dilemme].
-   Pourquoi : On écrit « dilemme », avec deux m.
-   Source : LanguageTool (BARBARISMES_COURANTS[15]#0)
+18. Choisir entre ces deux offres est un vrai [dilemne → dilemme].
+    Pourquoi : On écrit « dilemme », avec deux m.

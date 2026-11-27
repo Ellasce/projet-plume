@@ -41,7 +41,7 @@ change jamais. Un ✔ juste après le numéro = validé ; ✎ = à corriger.
 
 Lignes facultatives, en retrait sous l'exercice :
     Pourquoi : explication affichée après la réponse (obligatoire en pratique)
-    Source : LanguageTool (ID) | Verbiste
+    Source : Verbiste
     Aussi accepté : autre graphie, autre graphie
     Commentaire : remarque de relecture
     Rappel : le point de règle à montrer dans « Revoir la règle » (sinon l'application
@@ -318,8 +318,10 @@ def finir_exercice(ex, regle, err, attentions, nom):
         if re.match(r"^Tatoeba", src):
             # CC BY : chaque phrase imposerait de citer son auteur. Le projet n'en utilise plus.
             err(no, "les phrases de Tatoeba ne sont plus acceptées : écrire une phrase originale")
-        ex["src"] = "verbiste" if src == "Verbiste" else (
-                    re.match(r"^LanguageTool \((.+)\)$", src).group(1) if re.match(r"^LanguageTool \((.+)\)$", src) else src)
+        if re.match(r"^LanguageTool", src):
+            # Licence LGPL (logiciel) mêlée au contenu CC BY-SA : le projet n'en utilise plus.
+            err(no, "les phrases de LanguageTool ne sont plus acceptées : écrire une phrase originale")
+        ex["src"] = "verbiste" if src == "Verbiste" else src
 
 
 def main():

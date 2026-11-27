@@ -44,13 +44,11 @@ Résumé : La plupart sont, c'est moi qui suis, chacun doit…
    Choix : **sommes** / sont
    Pourquoi : « Qui » reprend « nous » : « sommes ».
 
-7. La plupart des spécialistes s'[entende → entendent] sur ce point.
+7. La plupart des voisins [était → étaient] absents samedi.
    Pourquoi : « La plupart des » : verbe au pluriel.
-   Source : LanguageTool (ACCORD_LA_PLUPART_DES[1]#0)
 
-8. La plupart n'[arrive → arrivent] jamais à l'heure.
+8. La plupart [préfère → préfèrent] partir tôt le matin.
    Pourquoi : « La plupart » : verbe au pluriel.
-   Source : LanguageTool (ACCORD_LA_PLUPART[2]#0)
 
 ## Exercices avancés
 

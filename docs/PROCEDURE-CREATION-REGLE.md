@@ -29,7 +29,7 @@ Rédiger l'analyse dans la section **`## Analyse`** du fichier. Elle sert aux re
 5. **Ce qui est hors sujet** (renvoyé à d'autres règles).
 6. **Le niveau** et les prérequis.
 
-**Sources autorisées** pour vérifier : Wiktionnaire, Wikilivres, les messages de règles de Grammalecte (GPL) et de LanguageTool (LGPL), les documents d'Éduscol.
+**Sources autorisées** pour vérifier : Wiktionnaire, Wikilivres, les messages de règles de Grammalecte (GPL), les documents d'Éduscol (pour vérifier une règle, jamais pour copier une phrase).
 **Interdit de copier** : grammaires et dictionnaires publiés, sites et applications d'entraînement, manuels scolaires. On peut s'en servir pour vérifier ses connaissances, jamais comme texte.
 
 En cas de doute sur un point de norme : le signaler dans l'analyse avec `DOUTE :`, ne **pas** en faire d'exercice, et le dire à l'utilisateur.
@@ -106,9 +106,8 @@ Composition visée (sur l'ensemble) : environ 70 % de phrases avec faute, 10 à 
 ### Sources de phrases
 
 1. **Phrases originales**, en priorité : écrites pour le projet, elles sont publiées sous CC BY-SA 4.0 comme le reste du contenu (pas de ligne `Source`). Varier les situations de la vie courante ; ne pas recopier ni paraphraser une phrase trouvée ailleurs.
-2. **LanguageTool** (LGPL) : `outils/lt-candidats.json` contient environ 7 000 phrases fautives (le README explique comment le régénérer). Écrire `Source : LanguageTool (<identifiant>)`.
 
-**Règle absolue : n'utiliser que des contenus dont la réutilisation est certaine et sans condition difficile à respecter.** En cas de doute sur une licence, ne pas utiliser la phrase. Les phrases de **Tatoeba** ne sont plus utilisées : leur licence (CC BY 2.0 FR) impose de citer l'auteur de chaque phrase. La construction refuse toute ligne `Source : Tatoeba`.
+**Règle absolue : n'utiliser que des contenus dont la réutilisation est certaine et sans condition difficile à respecter.** En cas de doute sur une licence, ne pas utiliser la phrase. Les phrases de **Tatoeba** (licence CC BY : citer l'auteur de chaque phrase) et de **LanguageTool** (licence LGPL, mal adaptée au contenu CC BY-SA) ne sont plus utilisées. La construction refuse toute ligne `Source : Tatoeba` ou `Source : LanguageTool`.
 
 ### Trier les phrases candidates (le plus important)
 

@@ -56,13 +56,11 @@ Résumé : Après que + indicatif ; bien que, pour que, je veux que + subjonctif
    - je veux que → Subjonctif
    Pourquoi : Fait réel ou certain → indicatif (après que, pendant que, être certain que). Fait envisagé, voulu ou concédé → subjonctif.
 
-8. Je vous appelle pour que vous me [donnez → donniez] des renseignements.
-   Pourquoi : « Pour que » + subjonctif : « donniez ».
-   Source : LanguageTool (SUBJ_LOCU[5]#0)
+8. Je parle lentement pour que tu me [comprends → comprennes].
+   Pourquoi : « Pour que » + subjonctif : « comprennes ».
 
-9. Je veux que tu [es → sois] prudent.
-   Pourquoi : Après un verbe de volonté (vouloir que) : subjonctif, « sois ».
-   Source : LanguageTool (SUBJ_SUBOR[0]#0)
+9. Il faut que vous [êtes → soyez] à l'heure demain.
+   Pourquoi : « Il faut que » : subjonctif, « soyez ».
 
 ## Exercices avancés
 
@@ -82,18 +80,14 @@ Résumé : Après que + indicatif ; bien que, pour que, je veux que + subjonctif
    Choix : **fut** / fût
    Pourquoi : « Après que » + indicatif : passé antérieur « fut », sans accent. « Fût » est un subjonctif imparfait.
 
-15. Il est arrivé après que je [sois → suis] parti.
-   Pourquoi : « Après que » + indicatif : « je suis parti ».
-   Source : LanguageTool (SUBJ_LOCU[3]#0)
+15. Nous sommes sortis après qu'il [ait → a] cessé de pleuvoir.
+    Pourquoi : « Après que » + indicatif : « il a cessé ».
 
-16. Que vous le [croyez → croyiez] ou non, cela n'a pas d'importance.
-   Pourquoi : « Que… ou non » : subjonctif, « croyiez ».
-   Source : LanguageTool (SUBJ_SUBOR[19]#0)
+16. Qu'il [pleut → pleuve] ou non, nous irons marcher.
+    Pourquoi : « Que… ou non » : subjonctif, « pleuve ».
 
-17. Bien que des cours de langues [soit → soient] dispensés, je préfère m'inscrire au sport.
-   Pourquoi : « Bien que » + subjonctif, accordé avec « des cours » : « soient ».
-   Source : LanguageTool (SUBJ_SUBOR[8]#1)
+17. Bien que les places [soit → soient] chères, ils ont acheté des billets.
+    Pourquoi : « Bien que » + subjonctif, accordé avec « les places » : « soient ».
 
-18. Elle est certaine que vous [soyez → êtes] un espion.
-   Pourquoi : « Être certain que » exprime une certitude : indicatif, « êtes ».
-   Source : LanguageTool (INC_SUBJ[0]#0)
+18. Je suis sûr que tu [aies → as] raison.
+    Pourquoi : « Être sûr que » exprime une certitude : indicatif, « as ».

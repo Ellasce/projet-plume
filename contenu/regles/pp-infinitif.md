@@ -44,13 +44,11 @@ Résumé : La maison qu'il a fait construire ; les musiciens que j'ai entendus j
    Choix : vu / **vus**
    Pourquoi : Ce sont les enfants qui courent : accord.
 
-7. Il les a [faits → fait] fuir.
+7. Elle les a [faits → fait] rire.
    Pourquoi : « Fait » suivi d'un infinitif est toujours invariable.
-   Source : LanguageTool (AVOIR_FAIT_V_INF[0]#0)
 
-8. Vous l'avez [faite → fait] souffrir.
+8. La pluie nous a [faits → fait] rentrer plus tôt.
    Pourquoi : « Fait » suivi d'un infinitif est toujours invariable.
-   Source : LanguageTool (AVOIR_FAIT_V_INF[0]#2)
 
 ## Exercices avancés
 
@@ -69,10 +67,8 @@ Résumé : La maison qu'il a fait construire ; les musiciens que j'ai entendus j
 13. Il a fait tous les efforts qu'il a [dus → dû].
    Pourquoi : Infinitif sous-entendu (qu'il a dû faire) : « dû » reste invariable.
 
-14. Je lui ai donné tous les conseils que j'ai [pus → pu].
-   Pourquoi : Infinitif sous-entendu (que j'ai pu donner) : « pu » reste invariable.
-   Source : LanguageTool (PPA_ACCORD_INFINITIF_IMPLICITE[0]#0)
+14. Il a pris toutes les photos qu'il a [voulues → voulu].
+    Pourquoi : Infinitif sous-entendu (qu'il a voulu prendre) : « voulu » reste invariable.
 
-15. Les exercices que j'ai [réussis → réussi] à faire n'étaient pas très compliqués.
-   Pourquoi : « Que » est le COD de « faire », pas de « réussi » : participe invariable.
-   Source : LanguageTool (PPA_ACCORD_INFINITIF_IMPLICITE[2]#0)
+15. Les morceaux que j'ai [essayés → essayé] de jouer étaient difficiles.
+    Pourquoi : « Que » est le COD de « jouer », pas de « essayé » : participe invariable.

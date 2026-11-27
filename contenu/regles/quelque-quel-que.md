@@ -40,14 +40,12 @@ Résumé : Quels que soient vos choix… mais quelque cent personnes.
    Choix : quelque / **quelques** / quel que
    Pourquoi : Devant un nom pluriel (= plusieurs) : « quelques ».
 
-7. ___ la difficulté, nous irons jusqu'au bout.
+7. ___ la météo, la course aura lieu.
    Choix : Quelque soit / Quel que soit / **Quelle que soit**
-   Pourquoi : Devant « soit » : « quel que » en deux mots, accordé avec « la difficulté ».
-   Source : LanguageTool (QUELQUE_SOIT[1]#0)
+   Pourquoi : Devant « soit » : « quel que » en deux mots, accordé avec « la météo ».
 
-8. Quelles que [soit → soient] ses intentions, il faudra l'écouter.
-   Pourquoi : Le sujet « ses intentions » est au pluriel : « soient ».
-   Source : LanguageTool (ACCORD_QUEL_QUE_SOIT[1]#0)
+8. Quelles que [soit → soient] les difficultés, nous continuerons.
+   Pourquoi : Le sujet « les difficultés » est au pluriel : « soient ».
 
 ## Exercices avancés
 
@@ -66,14 +64,11 @@ Résumé : Quels que soient vos choix… mais quelque cent personnes.
 13. [Quelles → Quels] que soient le prix et la qualité, je le prends.
    Pourquoi : Sujets masculin et féminin (le prix, la qualité) : accord au masculin pluriel, « quels ».
 
-14. Il y a [quelques → quelque] dix ans.
-   Pourquoi : Devant un nombre, « quelque » = environ : invariable.
-   Source : LanguageTool (QUELQUE[0]#1)
+14. Le village compte [quelques → quelque] deux cents habitants.
+    Pourquoi : Devant un nombre, « quelque » = environ : invariable.
 
-15. Il le fera [qu'elle → quelle] que soit sa situation.
-   Pourquoi : « Quel que » accordé avec « sa situation » : « quelle ».
-   Source : LanguageTool (QUELLE_QUE[1]#0)
+15. Nous partirons [qu'elle → quelle] que soit l'heure.
+    Pourquoi : « Quel que » accordé avec « l'heure » (féminin) : « quelle ».
 
-16. [Quelle que soit → Quelles que soient] ses raisons, il doit s'expliquer.
-   Pourquoi : Accord avec « ses raisons », féminin pluriel : « Quelles que soient ».
-   Source : LanguageTool (ACCORD_QUEL_QUE_SOIT[8]#0)
+16. [Quel que soit → Quels que soient] tes choix, je te soutiendrai.
+    Pourquoi : Accord avec « tes choix », masculin pluriel : « Quels que soient ».

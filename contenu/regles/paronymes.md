@@ -47,9 +47,8 @@ Les paronymes sont des mots qui se ressemblent mais n'ont pas le même sens.
 7. Les voleurs sont entrés par [infraction → effraction].
    Pourquoi : Entrer en forçant : « effraction ».
 
-8. Dans la [conjecture → conjoncture] économique actuelle, les Français dépensent moins.
-   Pourquoi : La situation économique d'ensemble : « conjoncture ».
-   Source : LanguageTool (CONJECTURE[0]#0)
+8. Les experts analysent la [conjecture → conjoncture] économique.
+   Pourquoi : La situation économique d'ensemble : « conjoncture ». Une « conjecture » est une supposition.
 
 ## Exercices avancés
 
@@ -71,6 +70,5 @@ Les paronymes sont des mots qui se ressemblent mais n'ont pas le même sens.
 14. La [collusion → collision] entre les deux voitures a fait un blessé.
    Pourquoi : Un choc : « collision ». La collusion est une entente secrète.
 
-15. Ils m'ont [enduit → induit] en erreur.
-   Pourquoi : Tromper quelqu'un : « induire en erreur ». « Enduire » = recouvrir d'un enduit.
-   Source : LanguageTool (BARBARISMES_COURANTS[28]#0)
+15. Ce faux témoignage a [enduit → induit] les juges en erreur.
+    Pourquoi : Tromper quelqu'un : « induire en erreur ». « Enduire » = recouvrir d'un enduit.

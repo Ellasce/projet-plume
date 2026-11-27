@@ -45,13 +45,11 @@ Résumé : Le test : remplacer par « qu'il ».
 7. [Quelle → Quels] films avez-vous vus ?
    Pourquoi : Accord avec « films », masculin pluriel : « quels ».
 
-8. Il pense [quelle → qu'elle] a menti.
-   Pourquoi : « Il pense qu'il a menti » : « qu'elle ».
-   Source : LanguageTool (QUELLE_OU_QU_ELLE[2]#0)
+8. Je crois [quelle → qu'elle] viendra demain.
+   Pourquoi : « Je crois qu'il viendra » : « qu'elle ».
 
-9. [Qu'elles → Quelles] sont tes préoccupations ?
-   Pourquoi : Question portant sur « préoccupations » (féminin pluriel) : « Quelles ».
-   Source : LanguageTool (QUELLES_OU_QU_ELLES[0]#0)
+9. [Qu'elles → Quelles] sont vos couleurs préférées ?
+   Pourquoi : Question portant sur « couleurs » (féminin pluriel) : « Quelles ».
 
 ## Exercices avancés
 
@@ -71,11 +69,9 @@ Résumé : Le test : remplacer par « qu'il ».
    Choix : **quelles** / qu'elles / quels
    Pourquoi : Question indirecte sur « leurs raisons » (féminin pluriel) : « quelles ».
 
-15. Je me demande [qu'elle → quelle] est sa profession.
-   Pourquoi : « Qu'il est sa profession » ne veut rien dire : c'est « quelle », accordé avec « profession ».
-   Source : LanguageTool (QUELLE_OU_QUELLES_GROUPE_NOMINAL[3]#0)
+15. Dis-moi [qu'elle → quelle] est ton adresse.
+    Pourquoi : « Qu'il est ton adresse » ne veut rien dire : c'est « quelle », accordé avec « adresse ».
 
-16. ___ peut bien être la raison de tous ces mensonges ?
-   Choix : Quel / **Quelle** / Qu'elle
-   Pourquoi : Se rapporte à « la raison », féminin singulier : « Quelle ».
-   Source : LanguageTool (CONFUSION_QUEL[4]#1)
+16. ___ surprise de te voir ici !
+    Choix : Quel / **Quelle** / Qu'elle
+    Pourquoi : Exclamation sur « surprise », féminin singulier : « Quelle ».

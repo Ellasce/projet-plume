@@ -57,17 +57,14 @@ Résumé : Je viendrai ou je viendrais ? Passez à « nous ».
    - Quand j'aurai fini, je sortirai. → Futur
    Pourquoi : Nous serons, nous écrirons, nous sortirons → futur. Nous voudrions, nous partirions, nous aimerions → conditionnel.
 
-8. Quand je [serais → serai] grand, je deviendrai président !
-   Pourquoi : « Quand nous serons grands » : futur, « serai ».
-   Source : LanguageTool (CONFUSION_FUTUR_CON[9]#0)
+8. Quand tu [serais → seras] à la gare, appelle-moi.
+   Pourquoi : Fait à venir après « quand » : futur, « quand vous serez » → « tu seras ».
 
-9. Je [mangerai → mangerais] du chocolat si j'aimais ça.
-   Pourquoi : Si + imparfait (si j'aimais) → conditionnel : « nous mangerions ».
-   Source : LanguageTool (CONFUSION_FUTUR_CON[10]#0)
+9. Si j'avais le temps, je [lirai → lirais] davantage.
+   Pourquoi : Si + imparfait (si j'avais) → conditionnel : « nous lirions » → « je lirais ».
 
-10. Ne m'attendez pas, j'[aurais → aurai] du retard.
-   Pourquoi : Fait à venir, certain : futur, « nous aurons » → « j'aurai ».
-   Source : LanguageTool (COND_VS_FUTUR[4]#2)
+10. Demain matin, je [prendrais → prendrai] le premier train.
+    Pourquoi : Fait à venir, certain : futur, « nous prendrons » → « je prendrai ».
 
 ## Exercices avancés
 
@@ -86,10 +83,8 @@ Résumé : Je viendrai ou je viendrais ? Passez à « nous ».
 15. J'[irais → irai] vous voir quand vous serez installés.
    Pourquoi : « Quand vous serez installés » : fait à venir, futur (nous irons) → « j'irai ».
 
-16. Manon pensait que je [viendrai → viendrais].
-   Pourquoi : Dans un récit au passé, l'avenir s'exprime au conditionnel (« futur dans le passé ») : « elle pensait que nous viendrions ».
-   Source : LanguageTool (CONFUSION_FUTUR_CON[16]#0)
+16. Il croyait que je [partirai → partirais] avant lui.
+    Pourquoi : Dans un récit au passé, l'avenir s'exprime au conditionnel (« futur dans le passé ») : « il croyait que nous partirions ».
 
-17. Bonjour, j'[aurai → aurais] aimé savoir si la soupe était chaude.
-   Pourquoi : Souhait poli : conditionnel passé, « nous aurions aimé » → « j'aurais aimé ».
-   Source : LanguageTool (COND_FUTUR_AVOIR_AIMERAI[0]#0)
+17. J'[aurai → aurais] voulu vous prévenir plus tôt.
+    Pourquoi : Regret poli : conditionnel passé, « nous aurions voulu » → « j'aurais voulu ».

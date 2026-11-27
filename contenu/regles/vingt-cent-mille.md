@@ -53,17 +53,14 @@ Résumé : Quatre-vingts mais quatre-vingt-deux ; deux mille sans s.
    - deux MILLION d'habitants → Avec s
    Pourquoi : Vingt et cent prennent un s quand ils sont multipliés et terminent le nombre. Mille est invariable. Million est un nom : il s'accorde.
 
-8. J'ai trois [cent → cents] timbres.
+8. La salle peut accueillir quatre [cent → cents] personnes.
    Pourquoi : « Cent » multiplié et non suivi d'un nombre : « cents ».
-   Source : LanguageTool (CENT[0]#0)
 
-9. J'ai trois [cents → cent] cinquante timbres.
-   Pourquoi : « Cent » est suivi de « cinquante » : pas de s.
-   Source : LanguageTool (CENTS[0]#0)
+9. Ce vélo coûte deux [cents → cent] trente euros.
+   Pourquoi : « Cent » est suivi de « trente » : pas de s.
 
-10. J'ai gagné dix [milles → mille] euros.
-   Pourquoi : « Mille » est invariable.
-   Source : LanguageTool (MILLES[0]#0)
+10. Le stade contient vingt [milles → mille] places.
+    Pourquoi : « Mille » est invariable.
 
 ## Exercices avancés
 
@@ -82,6 +79,5 @@ Résumé : Quatre-vingts mais quatre-vingt-deux ; deux mille sans s.
 15. Quatre [millier → milliers] de spectateurs ont assisté au match.
    Pourquoi : « Millier » est un nom : il prend un s au pluriel.
 
-16. Deux [cent → cents] milliards d'étoiles.
-   Pourquoi : « Milliard » est un nom, pas un nombre : « deux cents milliards » prend un s.
-   Source : LanguageTool (CENT[0]#3)
+16. La ville a reçu trois [cent → cents] millions d'euros.
+    Pourquoi : « Million » est un nom, pas un nombre : « trois cents millions » prend un s.

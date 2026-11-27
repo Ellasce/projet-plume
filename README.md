@@ -14,7 +14,7 @@ Application **gratuite et libre** d'entraînement à l'orthographe, à la gramma
 
 - **sans abonnement ni modules payants** : un seul parcours continu ;
 - **sans compte, sans serveur, sans publicité** : la progression reste sur l'appareil ;
-- **libre** : code sous GPL-3.0-or-later, contenu sous CC BY-SA 4.0 (et LGPL pour les phrases issues de LanguageTool).
+- **libre** : code sous GPL-3.0-or-later, contenu sous CC BY-SA 4.0.
 
 > **Réalisé en grande partie avec une intelligence artificielle** (Claude, d'Anthropic), faute de moyens pour tout écrire à la main. Toute reprise, relecture ou réécriture humaine est bienvenue : c'est le but d'un projet libre.
 
@@ -121,7 +121,6 @@ CLAUDE.md                      consignes pour Claude (renvoie vers la procédure
 outils/construire.py           construit contenu/genere/regles.js à partir des .md (et vérifie leur format)
 outils/verifier_contenu.js     vérifie la cohérence de tout le contenu
 outils/appliquer_relectures.py reporte les décisions de la page Relecture dans les .md
-outils/extraire_languagetool.py    extrait les phrases d'exemple de LanguageTool (→ outils/lt-candidats.json)
 outils/verbiste/               données de Verbiste (vérification des conjugaisons) et licence
 outils/anciens-identifiants.json   correspondance avec les anciennes versions (progression conservée)
 ```
@@ -163,17 +162,12 @@ La liste des règles à créer, par thème et par priorité, est dans [docs/FEUI
 ## Puiser de nouvelles phrases
 
 - **Phrases originales** : la source principale. On n'utilise que des contenus dont la réutilisation est certaine (voir la procédure).
-- **LanguageTool** : télécharger `grammar.xml` depuis le dépôt de LanguageTool (`languagetool-language-modules/fr/src/main/resources/org/languagetool/rules/fr/grammar.xml`), puis :
-  ```bash
-  python -I outils/extraire_languagetool.py chemin/grammar.xml outils/lt-candidats.json
-  ```
-  Beaucoup de ces phrases sont des tests techniques (ambiguës, maladroites) : toujours les relire. On recopie les bonnes dans le fichier de la règle, avec `Source : LanguageTool (<identifiant>)`.
 - **Conjugaison** : on écrit `verbe · personne · temps → réponse` dans le fichier de la règle. La réponse est vérifiée avec Verbiste à la construction.
 
 ## Licences
 
 - Code : **GPL-3.0-or-later**.
 - Contenu rédigé : **CC BY-SA 4.0**.
-- Phrases issues de LanguageTool : **LGPL 2.1+** ; formes vérifiées avec Verbiste : **GPL 2+**. Chaque exercice indique sa source.
+- Formes vérifiées avec Verbiste : **GPL 2+** (mention sous la correction).
 
 Voir [LICENCES.md](LICENCES.md) et [SOURCES.md](SOURCES.md).

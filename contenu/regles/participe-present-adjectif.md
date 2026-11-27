@@ -53,9 +53,8 @@ Résumé : Fatiguant ou fatigant ? Convainquant ou convaincant ?
    - Les candidats remplissant les critères… → Participe présent
    Pourquoi : Le participe présent exprime une action et a souvent un complément ; l'adjectif verbal exprime une qualité et s'accorde.
 
-8. Il a réussi en [convaincant → convainquant] ses collègues.
-   Pourquoi : Action avec complément (convaincre ses collègues) : participe présent « convainquant ».
-   Source : LanguageTool (CONVAINCANT_CONVAINQUANT[0]#0)
+8. Elle a obtenu le poste en [convaincant → convainquant] le jury.
+   Pourquoi : Action avec complément (convaincre le jury) : participe présent « convainquant ».
 
 ## Exercices avancés
 
@@ -74,14 +73,11 @@ Résumé : Fatiguant ou fatigant ? Convainquant ou convaincant ?
 13. Ce sont les membres les plus [influants → influents] du parti.
    Pourquoi : Qualité (très influents) : adjectif « influent », avec e.
 
-14. Le trajet me [fatigant → fatiguant] trop, j'ai décidé de ne pas venir.
-   Pourquoi : Action (le trajet me fatigue) : participe présent « fatiguant ».
-   Source : LanguageTool (CONVAINCANT_CONVAINQUANT[1]#0)
+14. En [fatigant → fatiguant] ses joueurs, l'entraîneur a perdu le match.
+    Pourquoi : Action avec complément (fatiguer ses joueurs) : participe présent « fatiguant ».
 
-15. C'est en [fabricant → fabriquant] que l'on devient fabricant.
-   Pourquoi : Action (en fabriquant) : participe présent avec « qu ». « Fabricant » est le nom.
-   Source : LanguageTool (FABRICANT_FABRIQUANT[4]#0)
+15. En [fabricant → fabriquant] ses meubles, il économise beaucoup.
+    Pourquoi : Action (fabriquer ses meubles) : participe présent avec « qu ». « Fabricant » est le nom.
 
-16. Cela fait trois mois que son poste est [vaquant → vacant].
-   Pourquoi : L'adjectif s'écrit « vacant » (un poste vacant).
-   Source : LanguageTool (CONVAINCANT_CONVAINQUANT[2]#1)
+16. Ce logement est [vaquant → vacant] depuis l'été.
+    Pourquoi : L'adjectif s'écrit « vacant » (un logement vacant).

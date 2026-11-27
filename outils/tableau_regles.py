@@ -34,7 +34,7 @@ def main():
     regles = [lire_regle(f) for f in sorted(glob.glob(os.path.join(RACINE, "contenu", "regles", "*.md")))]
     total_ex = sum(r["ess"] + r["av"] for r in regles)
     lignes = ["## Déjà réalisées (%d règles, %d exercices)" % (len(regles), total_ex), "",
-              "Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases sont originales, sauf celles qui portent une ligne `Source :` (LanguageTool, Verbiste).", ""]
+              "Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases sont originales ; les conjugaisons sont vérifiées avec Verbiste.", ""]
     for cle, nom in NIVEAUX:
         rs = sorted([r for r in regles if r["niveau"] == cle], key=lambda r: r["titre"].lower())
         lignes += ["### %s (%d règles)" % (nom, len(rs)), "", "| Règle | Identifiant | Exercices (socle + avancés) |", "|---|---|---|"]

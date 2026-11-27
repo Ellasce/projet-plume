@@ -13,23 +13,13 @@ Le texte officiel est fourni dans le fichier [`COPYING`](COPYING).
 
 ## Contenu pédagogique (`contenu/regles/*.md`, `contenu/structure.js`, `contenu/genere/regles.js`)
 
-Les fiches de règles, les explications et les exercices rédigés pour le projet (la quasi-totalité des phrases d'exercice) sont placés sous licence **Creative Commons Attribution – Partage dans les mêmes conditions 4.0 International (CC BY-SA 4.0)**.
+Les fiches de règles, les explications et les exercices, tous rédigés pour le projet, sont placés sous licence **Creative Commons Attribution – Partage dans les mêmes conditions 4.0 International (CC BY-SA 4.0)**.
 
 Vous pouvez les copier, les modifier et les redistribuer, y compris commercialement, à condition de citer le Projet Plume et de publier vos modifications sous la même licence.
 
 Texte complet : https://creativecommons.org/licenses/by-sa/4.0/legalcode.fr
 
-**Les exercices repris d'une autre source** l'indiquent par une ligne `Source :` dans le fichier de la règle. L'application l'affiche sous la correction. Ils restent soumis à la licence de leur source :
-
-### Phrases de LanguageTool (`Source : LanguageTool (…)`)
-
-Les phrases d'exemple proviennent des règles françaises de LanguageTool (`grammar.xml`) :
-© Marcin Miłkowski, Agnes Souque, Hugo Voisard, Myriam Lechelt (2006), Dominique Pellé et les contributeurs de LanguageTool (2011-2021).
-
-Elles restent sous la licence d'origine : **GNU Lesser General Public License, version 2.1 ou ultérieure**. Certaines phrases ont été adaptées.
-
-Texte complet : https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
-Source : https://github.com/languagetool-org/languagetool
+Toutes les phrases d'exercice sont écrites pour le projet. Les conjugaisons sont vérifiées avec Verbiste (ligne `Source : Verbiste`, mention affichée sous la correction) :
 
 ### Conjugaisons vérifiées avec Verbiste (`Source : Verbiste`)
 
@@ -40,4 +30,4 @@ Licence : **GNU General Public License, version 2 ou ultérieure** (vérifiée d
 
 ## Pourquoi ces licences ?
 
-Les ressources libres prévues pour la suite sont sous GPL (Grammalecte, Verbiste), LGPL (LanguageTool) et CC BY-SA (Lexique 3, Wikilivres). La GPL-3.0 pour le code et la CC BY-SA 4.0 pour le contenu sont compatibles avec toutes ces sources. La CC BY-SA 4.0 est en outre compatible à sens unique avec la GPL-3.0.
+Les ressources libres utilisées ou envisagées sont sous GPL (Verbiste, Grammalecte) et CC BY-SA (Lexique 3, Wikilivres). La GPL-3.0 pour le code et la CC BY-SA 4.0 pour le contenu sont compatibles avec toutes ces sources. La CC BY-SA 4.0 est en outre compatible à sens unique avec la GPL-3.0.

@@ -75,14 +75,11 @@ Ces participes restent toujours invariables : **parlé, souri, succédé, plu, d
 13. Relis la lettre qu'elle s'est [écrit → écrite].
    Pourquoi : Elle a écrit quoi ? « que » (la lettre), placé avant : accord au féminin, « écrite ».
 
-14. Les catastrophes se sont [succédées → succédé].
-   Pourquoi : Succéder À quelque chose : « se » est COI, « succédé » reste invariable.
-   Source : LanguageTool (SE_SUCCEDER[0]#0)
+14. Les orages se sont [succédés → succédé] toute la nuit.
+    Pourquoi : Succéder À quelque chose : « se » est COI, « succédé » reste invariable.
 
-15. Mes professeurs d'espagnol se sont [révélé → révélés] peu pédagogues.
-   Pourquoi : « Se révéler » : accord avec le sujet « mes professeurs » → « révélés ».
-   Source : LanguageTool (ETRE_VPPA_OU_ADJ[12]#3)
+15. Ces outils se sont [révélé → révélés] très utiles.
+    Pourquoi : « Se révéler » : accord avec le sujet « ces outils » → « révélés ».
 
-16. Une entraide s'est petit à petit [créé → créée].
-   Pourquoi : « Se créer » (sens passif) : accord avec le sujet « une entraide » → « créée ».
-   Source : LanguageTool (ETRE_VPPA_OU_ADJ[4]#2)
+16. Une belle amitié s'est [formé → formée] entre eux.
+    Pourquoi : « Se former » : accord avec le sujet « une belle amitié » → « formée ».

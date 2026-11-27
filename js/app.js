@@ -1376,12 +1376,10 @@
     panneau.querySelector('[data-action="suivant"]').focus();
   }
 
-  // Mention de la source sous la correction (obligation des licences GPL et LGPL).
+  // Mention de la source sous la correction (Verbiste, licence GPL).
   function creditSource(src) {
-    if (!src) return "";
-    var texte;
-    if (src === "verbiste") texte = "Conjugaison : Verbiste, de Pierre Sarrazin (licence GPL).";
-    else texte = "Phrase issue de LanguageTool (licence LGPL).";
+    if (src !== "verbiste") return "";
+    var texte = "Conjugaison : Verbiste, de Pierre Sarrazin (licence GPL).";
     return '<p class="source">' + esc(texte) + "</p>";
   }
 

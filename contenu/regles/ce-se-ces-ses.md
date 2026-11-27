@@ -46,17 +46,14 @@ Résumé : Six mots qui se prononcent presque pareil.
 7. Elle [c'est → s'est] inscrite au concours.
    Pourquoi : « Je me suis inscrite » : « s'est ».
 
-8. Il a décidé de [ce → se] lever tôt.
-   Pourquoi : Devant un verbe pronominal : « se » (décider de me lever).
-   Source : LanguageTool (CE_SE[21]#2)
+8. Elle a promis de [ce → se] coucher plus tôt.
+   Pourquoi : Devant un verbe pronominal : « se » (promis de me coucher).
 
-9. Je trouve [se → ce] produit intéressant.
+9. Range [se → ce] carton dans le garage.
    Pourquoi : Devant un nom : déterminant démonstratif « ce ».
-   Source : LanguageTool (SE_CE[31]#0)
 
-10. Il [c'est → s'est] levé de bonne heure.
-   Pourquoi : « Je me suis levé » : verbe pronominal, « s'est ».
-   Source : LanguageTool (CE_SE[4]#0)
+10. Le chien [c'est → s'est] caché sous la table.
+    Pourquoi : « Je me suis caché » : verbe pronominal, « s'est ».
 
 ## Exercices avancés
 
@@ -82,6 +79,5 @@ Résumé : Six mots qui se prononcent presque pareil.
 17. [C'est → Ces] maisons sont à vendre depuis un an.
    Pourquoi : Devant le nom « maisons » : déterminant démonstratif pluriel « ces ».
 
-18. Elle [c'est → s'est] violemment disputée avec son frère.
-   Pourquoi : « Je me suis disputée » : verbe pronominal, « s'est ».
-   Source : LanguageTool (CE_SE[17]#0)
+18. Mon voisin [c'est → s'est] blessé en jardinant.
+    Pourquoi : « Je me suis blessé » : verbe pronominal, « s'est ».

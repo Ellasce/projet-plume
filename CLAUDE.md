@@ -14,9 +14,9 @@ Quand l'utilisateur envoie simplement un thème (« et / est », « leur / leurs
 
 ## Règles du projet
 
-- **Licences libres uniquement**, réutilisables sans demander d'autorisation : LanguageTool (LGPL), Verbiste (GPL). Les exercices sont des **phrases originales** ; **plus de Tatoeba** (sa licence CC BY impose de citer l'auteur de chaque phrase). En cas de doute sur une licence, ne pas utiliser. Ne rien copier d'ouvrages ou de sites protégés (grammaires, dictionnaires, sites d'entraînement commerciaux, manuels scolaires).
+- **Licences libres uniquement**, réutilisables sans demander d'autorisation : Verbiste (GPL) pour vérifier les conjugaisons. Les exercices sont des **phrases originales** ; **plus de Tatoeba** (sa licence CC BY impose de citer l'auteur de chaque phrase) ni de **LanguageTool** (licence LGPL mal adaptée au contenu CC BY-SA ; la construction refuse ces sources). En cas de doute sur une licence, ne pas utiliser. Ne rien copier d'ouvrages ou de sites protégés (grammaires, dictionnaires, sites d'entraînement commerciaux, manuels scolaires).
 - **Ne nommer aucun site, application ou ouvrage commercial** dans le projet (ni pour s'en inspirer, ni pour s'en démarquer).
-- **Toujours créditer la source** d'une phrase reprise (ligne `Source : LanguageTool (…)` ou `Source : Verbiste`).
+- **Toujours créditer la source** d'une phrase reprise (ligne `Source : Verbiste` pour les conjugaisons).
 - **Peu de « trouve la faute »** : l'utilisateur les trouve moyens. On privilégie le trou, la saisie et le tri.
 - **Une règle = une décision**, avec un socle essentiel de 8 à 12 exercices (pour valider la règle) et des exercices avancés marqués `avance: true` (« Aller plus loin »). Une seule bonne réponse possible par exercice, et pas deux phrases presque identiques dans une même règle (`verifier_contenu.js` le signale).
 - **Les règles s'écrivent dans `contenu/regles/<règle>.md`** (texte lisible, sans code), puis `python -I outils/construire.py`. Ne jamais modifier `contenu/genere/` à la main.

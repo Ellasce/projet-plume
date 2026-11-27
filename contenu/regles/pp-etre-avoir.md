@@ -48,17 +48,14 @@ Résumé : Avec être, on accorde avec le sujet ; avec avoir, jamais avec le suj
 7. La décision a été [pris → prise] à l'unanimité.
    Pourquoi : « A été » : le participe s'accorde avec « la décision » (voix passive).
 
-8. Madame Dupont n'est pas [allé → allée] en ville.
-   Pourquoi : Auxiliaire être : accord avec « Madame Dupont », féminin.
-   Source : LanguageTool (MADAME_EST_PPA[0]#0)
+8. Ma grand-mère est [venu → venue] nous voir.
+   Pourquoi : Auxiliaire être : accord avec « ma grand-mère », féminin.
 
-9. Les élèves ont [terminés → terminé] leurs devoirs.
-   Pourquoi : Auxiliaire avoir et COD placé après (leurs devoirs) : participe invariable.
-   Source : LanguageTool (AUX_AVOIR[9]#0)
+9. Les enfants ont [mangés → mangé] leur goûter.
+   Pourquoi : Auxiliaire avoir et COD placé après (leur goûter) : participe invariable.
 
-10. Hier, la déclaration a été [soumis → soumise].
-   Pourquoi : « A été » : accord avec le sujet « la déclaration » (féminin).
-   Source : LanguageTool (ETRE_VPPA_OU_ADJ[22]#0)
+10. La lettre a été [écrit → écrite] à la main.
+    Pourquoi : « A été » : accord avec le sujet « la lettre » (féminin).
 
 ## Exercices avancés
 
@@ -80,6 +77,5 @@ Résumé : Avec être, on accorde avec le sujet ; avec avoir, jamais avec le suj
 16. Cette expérience m'a [permise → permis] d'être plus sociable.
    Pourquoi : Auxiliaire avoir : « m' » n'est pas un COD (permettre À quelqu'un), donc pas d'accord.
 
-17. Seules les boissons et la nourriture sont [autorisés → autorisées].
-   Pourquoi : Auxiliaire être, sujets « les boissons et la nourriture » (féminins) : « autorisées ».
-   Source : LanguageTool (ETRE_VPPA_OU_ADJ[30]#1)
+17. La salle et la cuisine sont [nettoyés → nettoyées].
+    Pourquoi : Auxiliaire être, sujets « la salle et la cuisine » (féminins) : « nettoyées ».

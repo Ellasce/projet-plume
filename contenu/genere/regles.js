@@ -2121,9 +2121,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "La plupart des spécialistes s'{entende>entendent} sur ce point.",
+    "s": "La plupart des voisins {était>étaient} absents samedi.",
     "e": "« La plupart des » : verbe au pluriel.",
-    "src": "ACCORD_LA_PLUPART_DES[1]#0",
     "id": "accords-sujet-delicats.7"
    },
    {
@@ -2131,9 +2130,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "La plupart n'{arrive>arrivent} jamais à l'heure.",
+    "s": "La plupart {préfère>préfèrent} partir tôt le matin.",
     "e": "« La plupart » : verbe au pluriel.",
-    "src": "ACCORD_LA_PLUPART[2]#0",
     "id": "accords-sujet-delicats.8"
    },
    {
@@ -4797,9 +4795,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Il a décidé de {ce>se} lever tôt.",
-    "e": "Devant un verbe pronominal : « se » (décider de me lever).",
-    "src": "CE_SE[21]#2",
+    "s": "Elle a promis de {ce>se} coucher plus tôt.",
+    "e": "Devant un verbe pronominal : « se » (promis de me coucher).",
     "id": "ce-se-ces-ses.8"
    },
    {
@@ -4807,9 +4804,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Je trouve {se>ce} produit intéressant.",
+    "s": "Range {se>ce} carton dans le garage.",
     "e": "Devant un nom : déterminant démonstratif « ce ».",
-    "src": "SE_CE[31]#0",
     "id": "ce-se-ces-ses.9"
    },
    {
@@ -4817,9 +4813,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Il {c'est>s'est} levé de bonne heure.",
-    "e": "« Je me suis levé » : verbe pronominal, « s'est ».",
-    "src": "CE_SE[4]#0",
+    "s": "Le chien {c'est>s'est} caché sous la table.",
+    "e": "« Je me suis caché » : verbe pronominal, « s'est ».",
     "id": "ce-se-ces-ses.10"
    },
    {
@@ -4896,9 +4891,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Elle {c'est>s'est} violemment disputée avec son frère.",
-    "e": "« Je me suis disputée » : verbe pronominal, « s'est ».",
-    "src": "CE_SE[17]#0",
+    "s": "Mon voisin {c'est>s'est} blessé en jardinant.",
+    "e": "« Je me suis blessé » : verbe pronominal, « s'est ».",
     "id": "ce-se-ces-ses.18"
    }
   ]
@@ -9731,9 +9725,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Je ne me {rappelle pas de>rappelle pas} ce moment.",
+    "s": "Tu te {rappelles de>rappelles} notre voyage en Bretagne ?",
     "e": "On se rappelle quelque chose, sans « de ».",
-    "src": "RAPPELER_DE[2]#0",
     "id": "constructions-fautives.13"
    },
    {
@@ -9741,9 +9734,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Il va {au docteur>chez le docteur} tous les mois.",
-    "e": "Devant un nom de personne : « chez ».",
-    "src": "ALLER_AU_COIFFEUR[2]#0",
+    "s": "Demain, je vais {au dentiste>chez le dentiste}.",
+    "e": "Devant un nom de personne (le dentiste) : « chez ».",
     "id": "constructions-fautives.14"
    },
    {
@@ -9751,9 +9743,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Les commerces vont {réouvrir>rouvrir}.",
+    "s": "La piscine va {réouvrir>rouvrir} en juin.",
     "e": "Le verbe est « rouvrir » : « réouvrir » n'existe pas.",
-    "src": "BARBARISMES_COURANTS[9]#0",
     "id": "constructions-fautives.15"
    },
    {
@@ -9761,9 +9752,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Il est {obnibulé>obnubilé} par son adversaire.",
-    "e": "On écrit « obnubilé ».",
-    "src": "BARBARISMES_COURANTS[25]#0",
+    "s": "Depuis des semaines, elle est {obnibulée>obnubilée} par cet examen.",
+    "e": "On écrit « obnubilé » (b avant n).",
     "id": "constructions-fautives.16"
    },
    {
@@ -9771,9 +9761,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Elle est miraculeusement sortie {indemme>indemne} de son accident.",
+    "s": "Le cycliste est sorti {indemme>indemne} de sa chute.",
     "e": "On écrit « indemne » (prononcé « in-dem-ne »).",
-    "src": "BARBARISMES_COURANTS[16]#0",
     "id": "constructions-fautives.17"
    },
    {
@@ -9781,9 +9770,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Il se retrouve face à un véritable {dilemne>dilemme}.",
+    "s": "Choisir entre ces deux offres est un vrai {dilemne>dilemme}.",
     "e": "On écrit « dilemme », avec deux m.",
-    "src": "BARBARISMES_COURANTS[15]#0",
     "id": "constructions-fautives.18"
    }
   ]
@@ -13818,9 +13806,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Quand je {serais>serai} grand, je deviendrai président !",
-    "e": "« Quand nous serons grands » : futur, « serai ».",
-    "src": "CONFUSION_FUTUR_CON[9]#0",
+    "s": "Quand tu {serais>seras} à la gare, appelle-moi.",
+    "e": "Fait à venir après « quand » : futur, « quand vous serez » → « tu seras ».",
     "id": "futur-conditionnel.8"
    },
    {
@@ -13828,9 +13815,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Je {mangerai>mangerais} du chocolat si j'aimais ça.",
-    "e": "Si + imparfait (si j'aimais) → conditionnel : « nous mangerions ».",
-    "src": "CONFUSION_FUTUR_CON[10]#0",
+    "s": "Si j'avais le temps, je {lirai>lirais} davantage.",
+    "e": "Si + imparfait (si j'avais) → conditionnel : « nous lirions » → « je lirais ».",
     "id": "futur-conditionnel.9"
    },
    {
@@ -13838,9 +13824,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Ne m'attendez pas, j'{aurais>aurai} du retard.",
-    "e": "Fait à venir, certain : futur, « nous aurons » → « j'aurai ».",
-    "src": "COND_VS_FUTUR[4]#2",
+    "s": "Demain matin, je {prendrais>prendrai} le premier train.",
+    "e": "Fait à venir, certain : futur, « nous prendrons » → « je prendrai ».",
     "id": "futur-conditionnel.10"
    },
    {
@@ -13893,9 +13878,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Manon pensait que je {viendrai>viendrais}.",
-    "e": "Dans un récit au passé, l'avenir s'exprime au conditionnel (« futur dans le passé ») : « elle pensait que nous viendrions ».",
-    "src": "CONFUSION_FUTUR_CON[16]#0",
+    "s": "Il croyait que je {partirai>partirais} avant lui.",
+    "e": "Dans un récit au passé, l'avenir s'exprime au conditionnel (« futur dans le passé ») : « il croyait que nous partirions ».",
     "id": "futur-conditionnel.16"
    },
    {
@@ -13903,9 +13887,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Bonjour, j'{aurai>aurais} aimé savoir si la soupe était chaude.",
-    "e": "Souhait poli : conditionnel passé, « nous aurions aimé » → « j'aurais aimé ».",
-    "src": "COND_FUTUR_AVOIR_AIMERAI[0]#0",
+    "s": "J'{aurai>aurais} voulu vous prévenir plus tôt.",
+    "e": "Regret poli : conditionnel passé, « nous aurions voulu » → « j'aurais voulu ».",
     "id": "futur-conditionnel.17"
    }
   ]
@@ -15670,9 +15653,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "J'ai eu du mal à {passé>passer} le cap.",
-    "e": "Après la préposition « à » : infinitif (j'ai eu du mal à prendre).",
-    "src": "A_INFINITIF[5]#1",
+    "s": "Elle a commencé à {rangé>ranger} sa chambre.",
+    "e": "Après la préposition « à » : infinitif (elle a commencé à prendre).",
     "id": "infinitif-participe.9"
    },
    {
@@ -15680,9 +15662,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Il vaut mieux {arrivé>arriver} en avance.",
-    "e": "« Il vaut mieux prendre » : infinitif « arriver ».",
-    "src": "CONFUSION_E_ER[24]#0",
+    "s": "Il faut {fermé>fermer} la porte à clé.",
+    "e": "« Il faut prendre » : infinitif « fermer ».",
     "id": "infinitif-participe.10"
    },
    {
@@ -15690,9 +15671,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Je ne veux pas {changé>changer} d'école.",
-    "e": "Après le verbe « vouloir » : infinitif (je ne veux pas prendre).",
-    "src": "FAIRE_VPPA[1]#0",
+    "s": "Nous ne pouvons pas {restés>rester} plus longtemps.",
+    "e": "Après le verbe « pouvoir » : infinitif (nous ne pouvons pas prendre).",
     "id": "infinitif-participe.11"
    },
    {
@@ -15772,9 +15752,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Il a, par exemple, {abandonner>abandonné}.",
-    "e": "Après l'auxiliaire avoir : participe passé (il a pris) → « abandonné ».",
-    "src": "ETRE_VPPA_OU_ADJ[37]#0",
+    "s": "Elle a enfin {terminer>terminé} son roman.",
+    "e": "Après l'auxiliaire avoir : participe passé (elle a pris) → « terminé ».",
     "id": "infinitif-participe.20"
    },
    {
@@ -15782,9 +15761,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Ton problème a l'air {compliquer>compliqué}.",
-    "e": "« A l'air pris » : participe passé employé comme adjectif, « compliqué ».",
-    "src": "CONFUSION_INF_PPA[1]#0",
+    "s": "Ce gâteau a l'air {réussir>réussi}.",
+    "e": "« A l'air pris » : participe passé employé comme adjectif, « réussi ».",
     "id": "infinitif-participe.21"
    }
   ]
@@ -18308,9 +18286,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Je vous appelle pour que vous me {donnez>donniez} des renseignements.",
-    "e": "« Pour que » + subjonctif : « donniez ».",
-    "src": "SUBJ_LOCU[5]#0",
+    "s": "Je parle lentement pour que tu me {comprends>comprennes}.",
+    "e": "« Pour que » + subjonctif : « comprennes ».",
     "id": "modes-conjonctions.8"
    },
    {
@@ -18318,9 +18295,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Je veux que tu {es>sois} prudent.",
-    "e": "Après un verbe de volonté (vouloir que) : subjonctif, « sois ».",
-    "src": "SUBJ_SUBOR[0]#0",
+    "s": "Il faut que vous {êtes>soyez} à l'heure demain.",
+    "e": "« Il faut que » : subjonctif, « soyez ».",
     "id": "modes-conjonctions.9"
    },
    {
@@ -18378,9 +18354,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Il est arrivé après que je {sois>suis} parti.",
-    "e": "« Après que » + indicatif : « je suis parti ».",
-    "src": "SUBJ_LOCU[3]#0",
+    "s": "Nous sommes sortis après qu'il {ait>a} cessé de pleuvoir.",
+    "e": "« Après que » + indicatif : « il a cessé ».",
     "id": "modes-conjonctions.15"
    },
    {
@@ -18388,9 +18363,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Que vous le {croyez>croyiez} ou non, cela n'a pas d'importance.",
-    "e": "« Que… ou non » : subjonctif, « croyiez ».",
-    "src": "SUBJ_SUBOR[19]#0",
+    "s": "Qu'il {pleut>pleuve} ou non, nous irons marcher.",
+    "e": "« Que… ou non » : subjonctif, « pleuve ».",
     "id": "modes-conjonctions.16"
    },
    {
@@ -18398,9 +18372,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Bien que des cours de langues {soit>soient} dispensés, je préfère m'inscrire au sport.",
-    "e": "« Bien que » + subjonctif, accordé avec « des cours » : « soient ».",
-    "src": "SUBJ_SUBOR[8]#1",
+    "s": "Bien que les places {soit>soient} chères, ils ont acheté des billets.",
+    "e": "« Bien que » + subjonctif, accordé avec « les places » : « soient ».",
     "id": "modes-conjonctions.17"
    },
    {
@@ -18408,9 +18381,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Elle est certaine que vous {soyez>êtes} un espion.",
-    "e": "« Être certain que » exprime une certitude : indicatif, « êtes ».",
-    "src": "INC_SUBJ[0]#0",
+    "s": "Je suis sûr que tu {aies>as} raison.",
+    "e": "« Être sûr que » exprime une certitude : indicatif, « as ».",
     "id": "modes-conjonctions.18"
    }
   ]
@@ -21864,9 +21836,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Dans la {conjecture>conjoncture} économique actuelle, les Français dépensent moins.",
-    "e": "La situation économique d'ensemble : « conjoncture ».",
-    "src": "CONJECTURE[0]#0",
+    "s": "Les experts analysent la {conjecture>conjoncture} économique.",
+    "e": "La situation économique d'ensemble : « conjoncture ». Une « conjecture » est une supposition.",
     "id": "paronymes.8"
    },
    {
@@ -21928,9 +21899,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Ils m'ont {enduit>induit} en erreur.",
+    "s": "Ce faux témoignage a {enduit>induit} les juges en erreur.",
     "e": "Tromper quelqu'un : « induire en erreur ». « Enduire » = recouvrir d'un enduit.",
-    "src": "BARBARISMES_COURANTS[28]#0",
     "id": "paronymes.15"
    }
   ]
@@ -22050,9 +22020,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Il a réussi en {convaincant>convainquant} ses collègues.",
-    "e": "Action avec complément (convaincre ses collègues) : participe présent « convainquant ».",
-    "src": "CONVAINCANT_CONVAINQUANT[0]#0",
+    "s": "Elle a obtenu le poste en {convaincant>convainquant} le jury.",
+    "e": "Action avec complément (convaincre le jury) : participe présent « convainquant ».",
     "id": "participe-present-adjectif.8"
    },
    {
@@ -22105,9 +22074,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Le trajet me {fatigant>fatiguant} trop, j'ai décidé de ne pas venir.",
-    "e": "Action (le trajet me fatigue) : participe présent « fatiguant ».",
-    "src": "CONVAINCANT_CONVAINQUANT[1]#0",
+    "s": "En {fatigant>fatiguant} ses joueurs, l'entraîneur a perdu le match.",
+    "e": "Action avec complément (fatiguer ses joueurs) : participe présent « fatiguant ».",
     "id": "participe-present-adjectif.14"
    },
    {
@@ -22115,9 +22083,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "C'est en {fabricant>fabriquant} que l'on devient fabricant.",
-    "e": "Action (en fabriquant) : participe présent avec « qu ». « Fabricant » est le nom.",
-    "src": "FABRICANT_FABRIQUANT[4]#0",
+    "s": "En {fabricant>fabriquant} ses meubles, il économise beaucoup.",
+    "e": "Action (fabriquer ses meubles) : participe présent avec « qu ». « Fabricant » est le nom.",
     "id": "participe-present-adjectif.15"
    },
    {
@@ -22125,9 +22092,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Cela fait trois mois que son poste est {vaquant>vacant}.",
-    "e": "L'adjectif s'écrit « vacant » (un poste vacant).",
-    "src": "CONVAINCANT_CONVAINQUANT[2]#1",
+    "s": "Ce logement est {vaquant>vacant} depuis l'été.",
+    "e": "L'adjectif s'écrit « vacant » (un logement vacant).",
     "id": "participe-present-adjectif.16"
    }
   ]
@@ -24366,15 +24332,14 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "choix",
-    "s": "Quelles chemises as-tu ___ ?",
+    "s": "Quelles fleurs as-tu ___ ?",
     "o": [
-     "acheté",
-     "achetés",
-     "achetées"
+     "cueilli",
+     "cueillis",
+     "cueillies"
     ],
     "a": 2,
-    "e": "Acheté quoi ? « quelles chemises », placé avant : féminin pluriel.",
-    "src": "ACCORD_COD_QUELLE[1]#0",
+    "e": "Cueilli quoi ? « quelles fleurs », placé avant : féminin pluriel.",
     "id": "pp-cod-avant.8"
    },
    {
@@ -24382,9 +24347,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "J'aime la montre qu'il a {mis>mise} ce matin.",
-    "e": "Mis quoi ? « qu' » = la montre, placé avant : « mise ».",
-    "src": "D_N_QUE_R_AVOIR_PPA[0]#1",
+    "s": "Rends-moi la clé que je t'ai {prêté>prêtée}.",
+    "e": "Prêté quoi ? « que » = la clé, placé avant : « prêtée ».",
     "id": "pp-cod-avant.9"
    },
    {
@@ -24428,9 +24392,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Quelles sont ces filles dont tu m'as souvent {parlées>parlé} ?",
+    "s": "Voici les amies dont je t'ai {parlées>parlé}.",
     "e": "« Dont » n'est pas un COD (parler DE quelqu'un) : « parlé » reste invariable.",
-    "src": "AUX_AVOIR[29]#0",
     "id": "pp-cod-avant.14"
    },
    {
@@ -24438,9 +24401,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Je la leur ai {donné>donnée}.",
-    "e": "Donné quoi ? « la », placé avant : « donnée ». « Leur » est un COI.",
-    "src": "AUX_AVOIR[35]#0",
+    "s": "Cette photo, je la leur ai {envoyé>envoyée}.",
+    "e": "Envoyé quoi ? « la » (la photo), placé avant : « envoyée ». « Leur » est un COI.",
     "id": "pp-cod-avant.15"
    },
    {
@@ -24448,9 +24410,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Combien de tasses de café as-tu {acheté>achetées} ?",
-    "e": "Acheté quoi ? « combien de tasses », placé avant : « achetées ».",
-    "src": "ACCORD_COD_QUELLE[6]#0",
+    "s": "Combien de pages as-tu {lu>lues} ce soir ?",
+    "e": "Lu quoi ? « combien de pages », placé avant : « lues ».",
     "id": "pp-cod-avant.16"
    }
   ]
@@ -24745,9 +24706,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Madame Dupont n'est pas {allé>allée} en ville.",
-    "e": "Auxiliaire être : accord avec « Madame Dupont », féminin.",
-    "src": "MADAME_EST_PPA[0]#0",
+    "s": "Ma grand-mère est {venu>venue} nous voir.",
+    "e": "Auxiliaire être : accord avec « ma grand-mère », féminin.",
     "id": "pp-etre-avoir.8"
    },
    {
@@ -24755,9 +24715,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Les élèves ont {terminés>terminé} leurs devoirs.",
-    "e": "Auxiliaire avoir et COD placé après (leurs devoirs) : participe invariable.",
-    "src": "AUX_AVOIR[9]#0",
+    "s": "Les enfants ont {mangés>mangé} leur goûter.",
+    "e": "Auxiliaire avoir et COD placé après (leur goûter) : participe invariable.",
     "id": "pp-etre-avoir.9"
    },
    {
@@ -24765,9 +24724,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Hier, la déclaration a été {soumis>soumise}.",
-    "e": "« A été » : accord avec le sujet « la déclaration » (féminin).",
-    "src": "ETRE_VPPA_OU_ADJ[22]#0",
+    "s": "La lettre a été {écrit>écrite} à la main.",
+    "e": "« A été » : accord avec le sujet « la lettre » (féminin).",
     "id": "pp-etre-avoir.10"
    },
    {
@@ -24829,9 +24787,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Seules les boissons et la nourriture sont {autorisés>autorisées}.",
-    "e": "Auxiliaire être, sujets « les boissons et la nourriture » (féminins) : « autorisées ».",
-    "src": "ETRE_VPPA_OU_ADJ[30]#1",
+    "s": "La salle et la cuisine sont {nettoyés>nettoyées}.",
+    "e": "Auxiliaire être, sujets « la salle et la cuisine » (féminins) : « nettoyées ».",
     "id": "pp-etre-avoir.17"
    }
   ]
@@ -24912,9 +24869,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Il les a {faits>fait} fuir.",
+    "s": "Elle les a {faits>fait} rire.",
     "e": "« Fait » suivi d'un infinitif est toujours invariable.",
-    "src": "AVOIR_FAIT_V_INF[0]#0",
     "id": "pp-infinitif.7"
    },
    {
@@ -24922,9 +24878,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Vous l'avez {faite>fait} souffrir.",
+    "s": "La pluie nous a {faits>fait} rentrer plus tôt.",
     "e": "« Fait » suivi d'un infinitif est toujours invariable.",
-    "src": "AVOIR_FAIT_V_INF[0]#2",
     "id": "pp-infinitif.8"
    },
    {
@@ -24977,9 +24932,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Je lui ai donné tous les conseils que j'ai {pus>pu}.",
-    "e": "Infinitif sous-entendu (que j'ai pu donner) : « pu » reste invariable.",
-    "src": "PPA_ACCORD_INFINITIF_IMPLICITE[0]#0",
+    "s": "Il a pris toutes les photos qu'il a {voulues>voulu}.",
+    "e": "Infinitif sous-entendu (qu'il a voulu prendre) : « voulu » reste invariable.",
     "id": "pp-infinitif.14"
    },
    {
@@ -24987,9 +24941,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Les exercices que j'ai {réussis>réussi} à faire n'étaient pas très compliqués.",
-    "e": "« Que » est le COD de « faire », pas de « réussi » : participe invariable.",
-    "src": "PPA_ACCORD_INFINITIF_IMPLICITE[2]#0",
+    "s": "Les morceaux que j'ai {essayés>essayé} de jouer étaient difficiles.",
+    "e": "« Que » est le COD de « jouer », pas de « essayé » : participe invariable.",
     "id": "pp-infinitif.15"
    }
   ]
@@ -25163,9 +25116,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Les catastrophes se sont {succédées>succédé}.",
+    "s": "Les orages se sont {succédés>succédé} toute la nuit.",
     "e": "Succéder À quelque chose : « se » est COI, « succédé » reste invariable.",
-    "src": "SE_SUCCEDER[0]#0",
     "id": "pp-pronominaux.14"
    },
    {
@@ -25173,9 +25125,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Mes professeurs d'espagnol se sont {révélé>révélés} peu pédagogues.",
-    "e": "« Se révéler » : accord avec le sujet « mes professeurs » → « révélés ».",
-    "src": "ETRE_VPPA_OU_ADJ[12]#3",
+    "s": "Ces outils se sont {révélé>révélés} très utiles.",
+    "e": "« Se révéler » : accord avec le sujet « ces outils » → « révélés ».",
     "id": "pp-pronominaux.15"
    },
    {
@@ -25183,9 +25134,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Une entraide s'est petit à petit {créé>créée}.",
-    "e": "« Se créer » (sens passif) : accord avec le sujet « une entraide » → « créée ».",
-    "src": "ETRE_VPPA_OU_ADJ[4]#2",
+    "s": "Une belle amitié s'est {formé>formée} entre eux.",
+    "e": "« Se former » : accord avec le sujet « une belle amitié » → « formée ».",
     "id": "pp-pronominaux.16"
    }
   ]
@@ -27202,9 +27152,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Il pense {quelle>qu'elle} a menti.",
-    "e": "« Il pense qu'il a menti » : « qu'elle ».",
-    "src": "QUELLE_OU_QU_ELLE[2]#0",
+    "s": "Je crois {quelle>qu'elle} viendra demain.",
+    "e": "« Je crois qu'il viendra » : « qu'elle ».",
     "id": "quel-quelle-qu-elle.8"
    },
    {
@@ -27212,9 +27161,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "{Qu'elles>Quelles} sont tes préoccupations ?",
-    "e": "Question portant sur « préoccupations » (féminin pluriel) : « Quelles ».",
-    "src": "QUELLES_OU_QU_ELLES[0]#0",
+    "s": "{Qu'elles>Quelles} sont vos couleurs préférées ?",
+    "e": "Question portant sur « couleurs » (féminin pluriel) : « Quelles ».",
     "id": "quel-quelle-qu-elle.9"
    },
    {
@@ -27273,9 +27221,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Je me demande {qu'elle>quelle} est sa profession.",
-    "e": "« Qu'il est sa profession » ne veut rien dire : c'est « quelle », accordé avec « profession ».",
-    "src": "QUELLE_OU_QUELLES_GROUPE_NOMINAL[3]#0",
+    "s": "Dis-moi {qu'elle>quelle} est ton adresse.",
+    "e": "« Qu'il est ton adresse » ne veut rien dire : c'est « quelle », accordé avec « adresse ».",
     "id": "quel-quelle-qu-elle.15"
    },
    {
@@ -27283,15 +27230,14 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "choix",
-    "s": "___ peut bien être la raison de tous ces mensonges ?",
+    "s": "___ surprise de te voir ici !",
     "o": [
      "Quel",
      "Quelle",
      "Qu'elle"
     ],
     "a": 1,
-    "e": "Se rapporte à « la raison », féminin singulier : « Quelle ».",
-    "src": "CONFUSION_QUEL[4]#1",
+    "e": "Exclamation sur « surprise », féminin singulier : « Quelle ».",
     "id": "quel-quelle-qu-elle.16"
    }
   ]
@@ -27605,15 +27551,14 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "choix",
-    "s": "___ la difficulté, nous irons jusqu'au bout.",
+    "s": "___ la météo, la course aura lieu.",
     "o": [
      "Quelque soit",
      "Quel que soit",
      "Quelle que soit"
     ],
     "a": 2,
-    "e": "Devant « soit » : « quel que » en deux mots, accordé avec « la difficulté ».",
-    "src": "QUELQUE_SOIT[1]#0",
+    "e": "Devant « soit » : « quel que » en deux mots, accordé avec « la météo ».",
     "id": "quelque-quel-que.7"
    },
    {
@@ -27621,9 +27566,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Quelles que {soit>soient} ses intentions, il faudra l'écouter.",
-    "e": "Le sujet « ses intentions » est au pluriel : « soient ».",
-    "src": "ACCORD_QUEL_QUE_SOIT[1]#0",
+    "s": "Quelles que {soit>soient} les difficultés, nous continuerons.",
+    "e": "Le sujet « les difficultés » est au pluriel : « soient ».",
     "id": "quelque-quel-que.8"
    },
    {
@@ -27676,9 +27620,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Il y a {quelques>quelque} dix ans.",
+    "s": "Le village compte {quelques>quelque} deux cents habitants.",
     "e": "Devant un nombre, « quelque » = environ : invariable.",
-    "src": "QUELQUE[0]#1",
     "id": "quelque-quel-que.14"
    },
    {
@@ -27686,9 +27629,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Il le fera {qu'elle>quelle} que soit sa situation.",
-    "e": "« Quel que » accordé avec « sa situation » : « quelle ».",
-    "src": "QUELLE_QUE[1]#0",
+    "s": "Nous partirons {qu'elle>quelle} que soit l'heure.",
+    "e": "« Quel que » accordé avec « l'heure » (féminin) : « quelle ».",
     "id": "quelque-quel-que.15"
    },
    {
@@ -27696,9 +27638,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "{Quelle que soit>Quelles que soient} ses raisons, il doit s'expliquer.",
-    "e": "Accord avec « ses raisons », féminin pluriel : « Quelles que soient ».",
-    "src": "ACCORD_QUEL_QUE_SOIT[8]#0",
+    "s": "{Quel que soit>Quels que soient} tes choix, je te soutiendrai.",
+    "e": "Accord avec « tes choix », masculin pluriel : « Quels que soient ».",
     "id": "quelque-quel-que.16"
    }
   ]
@@ -32228,9 +32169,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Il marche {tout>tous} les matins.",
-    "e": "Déterminant devant « les matins » (masculin pluriel) : « tous ».",
-    "src": "AGREEMENT_TOUT_LE[0]#6",
+    "s": "Nous allons à la piscine {tout>tous} les jeudis.",
+    "e": "Déterminant devant « les jeudis » (masculin pluriel) : « tous ».",
     "id": "tout.8"
    },
    {
@@ -32238,9 +32178,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "J'ai été très occupé {tout>toute} la matinée.",
-    "e": "Déterminant devant « la matinée » (féminin singulier) : « toute ».",
-    "src": "AGREEMENT_TOUT_LE[3]#4",
+    "s": "Il a plu {tout>toute} la journée.",
+    "e": "Déterminant devant « la journée » (féminin singulier) : « toute ».",
     "id": "tout.9"
    },
    {
@@ -32248,9 +32187,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Elle porte une veste {tout>toute} neuve.",
-    "e": "Adverbe devant un adjectif féminin commençant par une consonne : « toute neuve ».",
-    "src": "ACCORD_TOUT_ADJECTIF[0]#0",
+    "s": "Sa robe est {tout>toute} mouillée.",
+    "e": "Adverbe devant un adjectif féminin commençant par une consonne : « toute mouillée ».",
     "id": "tout.10"
    },
    {
@@ -32303,9 +32241,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Ah, mais ça, mon cher, c'est une {toute>tout} autre affaire.",
+    "s": "Cette solution est d'une {toute>tout} autre nature.",
     "e": "« Tout autre » = complètement différente : adverbe, invariable.",
-    "src": "TOUS_TOUT[4]#0",
     "id": "tout.16"
    },
    {
@@ -32313,9 +32250,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Il fera {tous>tout} pour sauver son frère.",
+    "s": "Elle a {tous>tout} compris dès le début.",
     "e": "Pronom signifiant « toute chose » : « tout ».",
-    "src": "TOUS_TOUT[16]#0",
     "id": "tout.17"
    }
   ]
@@ -33619,9 +33555,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "J'ai trois {cent>cents} timbres.",
+    "s": "La salle peut accueillir quatre {cent>cents} personnes.",
     "e": "« Cent » multiplié et non suivi d'un nombre : « cents ».",
-    "src": "CENT[0]#0",
     "id": "vingt-cent-mille.8"
    },
    {
@@ -33629,9 +33564,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "J'ai trois {cents>cent} cinquante timbres.",
-    "e": "« Cent » est suivi de « cinquante » : pas de s.",
-    "src": "CENTS[0]#0",
+    "s": "Ce vélo coûte deux {cents>cent} trente euros.",
+    "e": "« Cent » est suivi de « trente » : pas de s.",
     "id": "vingt-cent-mille.9"
    },
    {
@@ -33639,9 +33573,8 @@ window.PLUME_REGLES = [
     "avance": false,
     "statut": "a-relire",
     "t": "faute",
-    "s": "J'ai gagné dix {milles>mille} euros.",
+    "s": "Le stade contient vingt {milles>mille} places.",
     "e": "« Mille » est invariable.",
-    "src": "MILLES[0]#0",
     "id": "vingt-cent-mille.10"
    },
    {
@@ -33694,9 +33627,8 @@ window.PLUME_REGLES = [
     "avance": true,
     "statut": "a-relire",
     "t": "faute",
-    "s": "Deux {cent>cents} milliards d'étoiles.",
-    "e": "« Milliard » est un nom, pas un nombre : « deux cents milliards » prend un s.",
-    "src": "CENT[0]#3",
+    "s": "La ville a reçu trois {cent>cents} millions d'euros.",
+    "e": "« Million » est un nom, pas un nombre : « trois cents millions » prend un s.",
     "id": "vingt-cent-mille.16"
    }
   ]

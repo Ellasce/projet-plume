@@ -59,17 +59,14 @@ Les verbes en **-er** se prononcent pareil à l'infinitif (**-er**), au particip
    - Une porte ferm… à clé. → -é (participe)
    Pourquoi : On entend « prendre » → -er ; on entend « pris » → -é.
 
-9. J'ai eu du mal à [passé → passer] le cap.
-   Pourquoi : Après la préposition « à » : infinitif (j'ai eu du mal à prendre).
-   Source : LanguageTool (A_INFINITIF[5]#1)
+9. Elle a commencé à [rangé → ranger] sa chambre.
+   Pourquoi : Après la préposition « à » : infinitif (elle a commencé à prendre).
 
-10. Il vaut mieux [arrivé → arriver] en avance.
-   Pourquoi : « Il vaut mieux prendre » : infinitif « arriver ».
-   Source : LanguageTool (CONFUSION_E_ER[24]#0)
+10. Il faut [fermé → fermer] la porte à clé.
+    Pourquoi : « Il faut prendre » : infinitif « fermer ».
 
-11. Je ne veux pas [changé → changer] d'école.
-   Pourquoi : Après le verbe « vouloir » : infinitif (je ne veux pas prendre).
-   Source : LanguageTool (FAIRE_VPPA[1]#0)
+11. Nous ne pouvons pas [restés → rester] plus longtemps.
+    Pourquoi : Après le verbe « pouvoir » : infinitif (nous ne pouvons pas prendre).
 
 ## Exercices avancés
 
@@ -97,10 +94,8 @@ Les verbes en **-er** se prononcent pareil à l'infinitif (**-er**), au particip
 19. Léo s'est fait [grondé → gronder] par son père.
    Pourquoi : Après « se faire », on emploie l'infinitif : « s'est fait prendre » → « gronder ».
 
-20. Il a, par exemple, [abandonner → abandonné].
-   Pourquoi : Après l'auxiliaire avoir : participe passé (il a pris) → « abandonné ».
-   Source : LanguageTool (ETRE_VPPA_OU_ADJ[37]#0)
+20. Elle a enfin [terminer → terminé] son roman.
+    Pourquoi : Après l'auxiliaire avoir : participe passé (elle a pris) → « terminé ».
 
-21. Ton problème a l'air [compliquer → compliqué].
-   Pourquoi : « A l'air pris » : participe passé employé comme adjectif, « compliqué ».
-   Source : LanguageTool (CONFUSION_INF_PPA[1]#0)
+21. Ce gâteau a l'air [réussir → réussi].
+    Pourquoi : « A l'air pris » : participe passé employé comme adjectif, « réussi ».

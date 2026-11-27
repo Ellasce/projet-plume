@@ -49,14 +49,12 @@ Le COD placé avant est souvent un pronom : **que**, **l'**, **la**, **les**, **
 7. Les efforts qu'il a [fait → faits] ont payé.
    Pourquoi : Fait quoi ? « qu' » = les efforts, placé avant : « faits ».
 
-8. Quelles chemises as-tu ___ ?
-   Choix : acheté / achetés / **achetées**
-   Pourquoi : Acheté quoi ? « quelles chemises », placé avant : féminin pluriel.
-   Source : LanguageTool (ACCORD_COD_QUELLE[1]#0)
+8. Quelles fleurs as-tu ___ ?
+   Choix : cueilli / cueillis / **cueillies**
+   Pourquoi : Cueilli quoi ? « quelles fleurs », placé avant : féminin pluriel.
 
-9. J'aime la montre qu'il a [mis → mise] ce matin.
-   Pourquoi : Mis quoi ? « qu' » = la montre, placé avant : « mise ».
-   Source : LanguageTool (D_N_QUE_R_AVOIR_PPA[0]#1)
+9. Rends-moi la clé que je t'ai [prêté → prêtée].
+   Pourquoi : Prêté quoi ? « que » = la clé, placé avant : « prêtée ».
 
 ## Exercices avancés
 
@@ -72,14 +70,11 @@ Le COD placé avant est souvent un pronom : **que**, **l'**, **la**, **les**, **
 13. Avec la chaleur qu'il a [faite → fait], les fleurs ont fané.
    Pourquoi : Verbe impersonnel (il fait chaud) : le participe reste invariable.
 
-14. Quelles sont ces filles dont tu m'as souvent [parlées → parlé] ?
-   Pourquoi : « Dont » n'est pas un COD (parler DE quelqu'un) : « parlé » reste invariable.
-   Source : LanguageTool (AUX_AVOIR[29]#0)
+14. Voici les amies dont je t'ai [parlées → parlé].
+    Pourquoi : « Dont » n'est pas un COD (parler DE quelqu'un) : « parlé » reste invariable.
 
-15. Je la leur ai [donné → donnée].
-   Pourquoi : Donné quoi ? « la », placé avant : « donnée ». « Leur » est un COI.
-   Source : LanguageTool (AUX_AVOIR[35]#0)
+15. Cette photo, je la leur ai [envoyé → envoyée].
+    Pourquoi : Envoyé quoi ? « la » (la photo), placé avant : « envoyée ». « Leur » est un COI.
 
-16. Combien de tasses de café as-tu [acheté → achetées] ?
-   Pourquoi : Acheté quoi ? « combien de tasses », placé avant : « achetées ».
-   Source : LanguageTool (ACCORD_COD_QUELLE[6]#0)
+16. Combien de pages as-tu [lu → lues] ce soir ?
+    Pourquoi : Lu quoi ? « combien de pages », placé avant : « lues ».

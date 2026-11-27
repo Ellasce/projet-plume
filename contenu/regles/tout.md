@@ -54,17 +54,14 @@ Devant une voyelle ou un h muet, il reste invariable : elles sont tout heureuses
    - Elles sont tout heureuses. → Adverbe (= très)
    Pourquoi : L'adverbe signifie « très, entièrement » ; il ne s'accorde que devant un adjectif féminin commençant par une consonne ou un h aspiré (toute petite).
 
-8. Il marche [tout → tous] les matins.
-   Pourquoi : Déterminant devant « les matins » (masculin pluriel) : « tous ».
-   Source : LanguageTool (AGREEMENT_TOUT_LE[0]#6)
+8. Nous allons à la piscine [tout → tous] les jeudis.
+   Pourquoi : Déterminant devant « les jeudis » (masculin pluriel) : « tous ».
 
-9. J'ai été très occupé [tout → toute] la matinée.
-   Pourquoi : Déterminant devant « la matinée » (féminin singulier) : « toute ».
-   Source : LanguageTool (AGREEMENT_TOUT_LE[3]#4)
+9. Il a plu [tout → toute] la journée.
+   Pourquoi : Déterminant devant « la journée » (féminin singulier) : « toute ».
 
-10. Elle porte une veste [tout → toute] neuve.
-   Pourquoi : Adverbe devant un adjectif féminin commençant par une consonne : « toute neuve ».
-   Source : LanguageTool (ACCORD_TOUT_ADJECTIF[0]#0)
+10. Sa robe est [tout → toute] mouillée.
+    Pourquoi : Adverbe devant un adjectif féminin commençant par une consonne : « toute mouillée ».
 
 ## Exercices avancés
 
@@ -83,10 +80,8 @@ Devant une voyelle ou un h muet, il reste invariable : elles sont tout heureuses
 15. Les touristes arrivaient de [tout → tous] côtés.
    Pourquoi : « De tous côtés » : déterminant accordé avec « côtés ».
 
-16. Ah, mais ça, mon cher, c'est une [toute → tout] autre affaire.
-   Pourquoi : « Tout autre » = complètement différente : adverbe, invariable.
-   Source : LanguageTool (TOUS_TOUT[4]#0)
+16. Cette solution est d'une [toute → tout] autre nature.
+    Pourquoi : « Tout autre » = complètement différente : adverbe, invariable.
 
-17. Il fera [tous → tout] pour sauver son frère.
-   Pourquoi : Pronom signifiant « toute chose » : « tout ».
-   Source : LanguageTool (TOUS_TOUT[16]#0)
+17. Elle a [tous → tout] compris dès le début.
+    Pourquoi : Pronom signifiant « toute chose » : « tout ».
