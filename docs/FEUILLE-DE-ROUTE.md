@@ -14,11 +14,11 @@ Chaque règle se crée en suivant [la procédure](PROCEDURE-CREATION-REGLE.md). 
 3. L'orthographe d'usage (consonnes doubles, accents, -amment / -emment, majuscules, trait d'union) : la catégorie entièrement absente.
 4. La ponctuation, puis les règles 🟢.
 
-## Déjà réalisées (156 règles, 2739 exercices)
+## Déjà réalisées (167 règles, 2926 exercices)
 
 Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases sont originales ; les conjugaisons sont vérifiées avec Verbiste.
 
-### Collège (73 règles)
+### Collège (83 règles)
 
 | Règle | Identifiant | Exercices (socle + avancés) |
 |---|---|---|
@@ -35,6 +35,7 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | COD et COI | `cod-coi` | 11 + 8 |
 | Conjuguer les verbes pronominaux | `pronominaux-conj` | 11 + 6 |
 | dans ou d'en, tant ou temps, quelquefois ou quelques fois | `dans-tant` | 11 + 6 |
+| des, dès, dés | `des-des-des` | 11 + 6 |
 | Doubler ou non la consonne | `consonnes-doubles` | 11 + 8 |
 | du ou dû, sur ou sûr, mur ou mûr | `du-du` | 11 + 8 |
 | et ou est | `et-est` | 11 + 8 |
@@ -52,10 +53,14 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | Le féminin des noms et des adjectifs | `feminin` | 11 + 7 |
 | Le pluriel des noms | `pluriel-noms` | 11 + 8 |
 | Le présent des trois groupes | `conj-base-present` | 10 + 5 |
+| Le son « an » : an, en, am, em | `son-an` | 11 + 6 |
 | Le son « f » : f, ff, ph | `son-f` | 11 + 6 |
 | Le son « g » et le son « j » : g, gu, ge | `son-g-j` | 11 + 6 |
+| Le son « in » : in, ain, ein, un | `son-in` | 11 + 6 |
 | Le son « k » : c, qu, k, ch, cc | `son-k` | 11 + 6 |
+| Le son « o » : o, au, eau | `son-o` | 11 + 6 |
 | Le son « s » : s, ss, c, ç, sc | `son-s` | 11 + 6 |
+| Le son « è » : è, ê, ai, ei, et | `son-e` | 11 + 6 |
 | Le son « é » en fin de verbe : -é, -ée, -er, -ez, -ait, -ais | `e-er-ez-ait` | 11 + 6 |
 | Le trait d'union | `trait-union` | 11 + 8 |
 | Le tréma : naïf, maïs, Noël | `trema` | 11 + 6 |
@@ -64,6 +69,7 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | Les classes de mots : nom, verbe, adjectif, adverbe… | `classes-mots` | 11 + 6 |
 | Les lettres muettes en fin de mot | `lettres-muettes` | 11 + 6 |
 | Les majuscules | `majuscules` | 11 + 8 |
+| Les mots de liaison : car, donc, mais, pourtant, ensuite | `mots-liaison` | 11 + 6 |
 | Les mots en -tion, -sion, -ssion | `tion-sion` | 11 + 6 |
 | Les mots invariables courants | `mots-invariables` | 11 + 6 |
 | Les noms en -é, -ée, -té, -tié | `noms-ee-te` | 11 + 6 |
@@ -72,6 +78,7 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | leur ou leurs | `leur-leurs` | 12 + 8 |
 | m devant m, b, p | `m-devant-mbp` | 11 + 6 |
 | ma ou m'a, ta ou t'a, mon ou m'ont, ton ou t'ont | `ma-m-a` | 11 + 7 |
+| mal, mâle, malle | `mal-male-malle` | 11 + 6 |
 | mes, mais, met ou mets | `mes-mais-met` | 11 + 8 |
 | ni ou n'y | `ni-n-y` | 11 + 7 |
 | Noms en -eur : la peur, la couleur (sans e) | `eur-eure` | 11 + 6 |
@@ -84,9 +91,11 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | Participe passé : pris, fini, dit, mis | `pp-terminaison` | 11 + 8 |
 | Participe passé avec être ou avoir | `pp-etre-avoir` | 10 + 7 |
 | Passé composé : être ou avoir ? | `pc-auxiliaire` | 11 + 8 |
+| Passé composé ou imparfait | `pc-imparfait` | 11 + 6 |
 | peu, peut ou peux | `peu-peut` | 12 + 8 |
 | Plus-que-parfait et futur antérieur | `pqp-futur-anterieur` | 11 + 6 |
 | près ou prêt | `pres-pret` | 11 + 8 |
+| père, paire, pair, perd | `pere-paire-pair` | 11 + 6 |
 | quand, quant ou qu'en | `quand-quant` | 12 + 8 |
 | sais, sait, c'est ou s'est | `sais-sait` | 11 + 8 |
 | sans ou s'en | `sans-s-en` | 11 + 8 |
@@ -94,9 +103,10 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | soi, soit, soie ; foi, foie, fois | `soi-soit-fois` | 11 + 6 |
 | son ou sont | `son-sont` | 12 + 7 |
 | Verbes en -cer, -ger, -eler, -eter, -yer | `verbes-cer-ger` | 11 + 9 |
+| vin, vain, vingt | `vin-vain-vingt` | 11 + 6 |
 | ça ou sa | `ca-sa` | 11 + 7 |
 
-### Lycée (50 règles)
+### Lycée (51 règles)
 
 | Règle | Identifiant | Exercices (socle + avancés) |
 |---|---|---|
@@ -119,6 +129,7 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | La construction des verbes : à, de ou rien ? | `constructions-verbes` | 11 + 8 |
 | La virgule | `virgule` | 11 + 8 |
 | La voix passive | `passif` | 11 + 6 |
+| Le complément du nom : singulier ou pluriel ? | `complement-nom` | 11 + 6 |
 | Le conditionnel passé : j'aurais dû | `conditionnel-passe` | 11 + 8 |
 | Le participe passé employé seul | `pp-seul` | 11 + 6 |
 | Le pluriel des noms composés | `noms-composes` | 11 + 6 |
@@ -331,3 +342,28 @@ Orthographe d'usage
 
 Accords
 - [x] 🟢 Pluriel des mots étrangers et des noms de famille (des sandwichs, les Martin) — supérieur → `pluriel-etrangers`
+
+## 11. Nouvelle série (décembre 2026)
+
+Homophones
+- [x] 🟠 des / dès / dés — collège → `des-des-des`
+- [x] 🟠 mal / mâle / malle — collège → `mal-male-malle`
+- [x] 🟠 vin / vain / vingt (et vainc, vint) — collège → `vin-vain-vingt`
+- [x] 🟠 père / paire / pair / perd — collège → `pere-paire-pair`
+
+Orthographe d'usage
+- [x] 🟠 Le son « an » : an, en, am, em — collège → `son-an`
+- [x] 🟠 Le son « in » : in, ain, ein, un — collège → `son-in`
+- [x] 🟠 Le son « o » : o, au, eau — collège → `son-o`
+- [x] 🟠 Le son « è » : è, ê, ai, ei, et — collège → `son-e`
+
+Accords
+- [x] 🟢 Le complément du nom : singulier ou pluriel (une confiture de fraises, du sirop de menthe) — lycée → `complement-nom`
+
+Conjugaison
+- [x] 🟠 Passé composé ou imparfait — collège → `pc-imparfait`
+
+Bien écrire
+- [x] 🟢 Les mots de liaison : car, donc, mais, pourtant, ensuite — collège → `mots-liaison`
+
+Déjà couverts par des règles existantes : le h muet et le h aspiré (`elision`), la conjugaison des verbes en -oir (`conj-present`).

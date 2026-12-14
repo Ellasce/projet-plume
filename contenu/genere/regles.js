@@ -6281,6 +6281,223 @@ window.PLUME_REGLES = [
   "bref": "- Le **COD** se rattache au verbe **sans préposition** : je lis **un livre** (je lis quoi ?).\n- Le **COI** se rattache avec **à** ou **de** : je parle **à mon voisin** (je parle à qui ?).\n\nPour les pronoms : COD → **le, la, les** ; COI avec « à » → **lui, leur**.\n> J'aide ma sœur → je **l'**aide. Je téléphone à ma sœur → je **lui** téléphone."
  },
  {
+  "id": "complement-nom",
+  "titre": "Le complément du nom : singulier ou pluriel ?",
+  "resume": "Une confiture de fraises, du sirop de menthe, des pots de confiture : le sens décide du nombre.",
+  "niveau": "lycee",
+  "fiche": "Le nom complément se met au **pluriel** ou au **singulier** selon le **sens** :\n- **pluriel** s'il désigne **plusieurs éléments** qu'on peut compter : une confiture de **fraises** (il faut plusieurs fraises), un bouquet de **fleurs**, un troupeau de **moutons** ;\n- **singulier** s'il désigne une **matière**, une espèce ou une idée : du sirop de **menthe**, une statue de **bronze**, une glace à la **vanille**.\n\n**Le test** : je me demande « combien ? ». ✔ Un collier de **perles** : plusieurs perles. ✔ Une robe de **soie** : de la soie, on ne la compte pas.\n\n**Le piège** : le premier nom peut être au pluriel sans changer le complément : des pots de **confiture**, des chiens de **chasse**. ✘ ~~des pots de confitures~~ → des pots de ==confiture==.\n\n**Pour aller plus loin**\n- **aux** veut dire « à les » : le complément est au pluriel (une tarte aux **pommes**).\n- Dans les noms composés figés, le complément reste au singulier : des pommes de **terre**, des moulins à **vent**, des chemises de **nuit**.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ma grand-mère prépare une confiture de {fraise>fraises}.",
+    "e": "Il faut plusieurs fraises : pluriel.",
+    "id": "complement-nom.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il boit un verre de sirop de {menthes>menthe}.",
+    "e": "Le goût, la matière : singulier.",
+    "id": "complement-nom.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le berger garde un troupeau de {mouton>moutons}.",
+    "e": "Un troupeau compte plusieurs moutons : pluriel.",
+    "id": "complement-nom.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle porte une robe de {soies>soie}.",
+    "e": "La matière : singulier.",
+    "id": "complement-nom.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il m'offre un bouquet de {fleur>fleurs}.",
+    "e": "Plusieurs fleurs : pluriel.",
+    "id": "complement-nom.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Nous mangeons une compote de ___ au goûter.",
+    "o": [
+     "pommes",
+     "pomme",
+     "pommé"
+    ],
+    "a": 0,
+    "e": "Il faut plusieurs pommes : pluriel.",
+    "id": "complement-nom.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Ce sont des chiens de ___ très obéissants.",
+    "o": [
+     "chasse",
+     "chasses",
+     "chassé"
+    ],
+    "a": 0,
+    "e": "L'activité (la chasse), qu'on ne compte pas : singulier, même si « chiens » est au pluriel.",
+    "id": "complement-nom.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a acheté trois pots de {confitures>confiture}.",
+    "e": "La matière : singulier, même si « pots » est au pluriel.",
+    "id": "complement-nom.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ma sœur collectionne les boîtes d'allumettes et les sacs de billes.",
+    "e": "Correct : une boîte contient plusieurs allumettes, un sac plusieurs billes.",
+    "id": "complement-nom.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Elle porte un collier de ___.",
+    "o": [
+     "perles",
+     "perle",
+     "perlé"
+    ],
+    "a": 0,
+    "e": "Un collier compte plusieurs perles : pluriel.",
+    "id": "complement-nom.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "le complément est-il au singulier ou au pluriel ?",
+    "c": [
+     "Singulier",
+     "Pluriel"
+    ],
+    "items": [
+     [
+      "une glace à la (vanille)",
+      0
+     ],
+     [
+      "un tas de (feuille)",
+      1
+     ],
+     [
+      "un verre d'(eau)",
+      0
+     ],
+     [
+      "un paquet de (bonbon)",
+      1
+     ],
+     [
+      "une statue de (bronze)",
+      0
+     ],
+     [
+      "une boîte d'(allumette)",
+      1
+     ]
+    ],
+    "e": "Une matière ou un goût : singulier. Des éléments qu'on peut compter : pluriel.",
+    "id": "complement-nom.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ces vieux moulins à {vents>vent} tournent encore.",
+    "e": "Nom composé figé : « moulin à vent », complément au singulier.",
+    "id": "complement-nom.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a épluché des pommes de {terres>terre}.",
+    "e": "Nom composé figé : « pomme de terre », complément au singulier.",
+    "id": "complement-nom.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Le pâtissier prépare une tarte aux ___.",
+    "o": [
+     "pommes",
+     "pomme",
+     "pommé"
+    ],
+    "a": 0,
+    "e": "« Aux » = « à les » : pluriel.",
+    "id": "complement-nom.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle a mis ses chemises de {nuits>nuit} dans la valise.",
+    "e": "Nom composé : « chemise de nuit », complément au singulier.",
+    "id": "complement-nom.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le pâtissier a fait des tartes aux fraises et des gâteaux au chocolat.",
+    "e": "Correct : « aux fraises » (à les fraises, pluriel) ; « au chocolat » (la matière, singulier).",
+    "id": "complement-nom.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le musée expose des statues de {marbres>marbre}.",
+    "e": "La matière : singulier, même si « statues » est au pluriel.",
+    "id": "complement-nom.17"
+   }
+  ],
+  "bref": "- **Pluriel** si on peut compter les éléments : une confiture de **fraises**, un troupeau de **moutons** ;\n- **singulier** pour une matière ou une idée : du sirop de **menthe**, une robe de **soie** ;\n- le pluriel du premier nom ne change rien : des pots de **confiture**."
+ },
+ {
   "id": "concordance-temps",
   "titre": "La concordance des temps",
   "resume": "« Il a dit qu'il viendrait » : quand le verbe principal est au passé, la subordonnée suit.",
@@ -11044,6 +11261,223 @@ window.PLUME_REGLES = [
    }
   ],
   "bref": "- **Avant** le nom, avec un trait d'union, **demi** et **nu** ne changent pas : une **demi**-heure, **nu**-pieds.\n- **Après** le nom, ils s'accordent : deux heures et **demie**, les pieds **nus**.\n\n> une demi-journée → trois jours et demi → deux heures et demie"
+ },
+ {
+  "id": "des-des-des",
+  "titre": "des, dès, dés",
+  "resume": "Des pommes, dès demain, lancer les dés : trois mots qui se prononcent pareil.",
+  "niveau": "college",
+  "fiche": "- **des** est un **article** : **des** pommes, **des** amis. Il remplace aussi « de les » : le bruit **des** voitures (= de les voitures).\n- **dès** veut dire **à partir de**, **depuis** : **dès** demain, **dès** six heures, **dès** que tu arrives.\n- **dés** est le pluriel de **dé** : lancer les **dés**, couper du jambon en **dés**, un **dé** à coudre.\n\n**Le test** : peut-on dire « à partir de » ? → **dès**. ✔ **Dès** demain (= à partir de demain). ✘ ~~dès pommes~~ → ==des== pommes.\nParle-t-on du petit cube ou de l'objet de couture ? → **dé**, **dés**.\n\n**Pour aller plus loin**\n- Locutions avec **dès** : **dès** que, **dès** lors (à partir de ce moment), **dès** à présent.\n- L'expression « les **dés** sont jetés » veut dire que la décision est prise.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Je partirai {des>dès} demain matin.",
+    "e": "« À partir de demain » : « dès ».",
+    "id": "des-des-des.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a acheté {dès>des} pommes au marché.",
+    "e": "Article devant un nom au pluriel : « des ».",
+    "id": "des-des-des.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Lance les {des>dés} pour avancer ton pion.",
+    "e": "Le cube du jeu : « dés ».",
+    "id": "des-des-des.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Appelle-moi {des>dès} que tu arrives.",
+    "e": "Locution « dès que » (= au moment où).",
+    "id": "des-des-des.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le bruit {dès>des} voitures me réveille.",
+    "e": "« De les voitures » : « des ».",
+    "id": "des-des-des.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Ce jeu de société se joue avec deux ___.",
+    "o": [
+     "dés",
+     "dès",
+     "des"
+    ],
+    "a": 0,
+    "e": "Le cube du jeu : « dés ».",
+    "id": "des-des-des.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "___ son arrivée, il a ouvert les fenêtres.",
+    "o": [
+     "Dès",
+     "Des",
+     "Dés"
+    ],
+    "a": 0,
+    "e": "« À partir de son arrivée » : « dès ».",
+    "id": "des-des-des.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Coupe le fromage en petits {des>dés}.",
+    "e": "Des petits cubes : « dés ».",
+    "id": "des-des-des.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Dès le lever du soleil, les enfants jouent aux dés.",
+    "e": "Correct : « dès » (à partir de) et « dés » (le jeu).",
+    "id": "des-des-des.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Elle a cueilli ___ fleurs dans le jardin.",
+    "o": [
+     "des",
+     "dès",
+     "dés"
+    ],
+    "a": 0,
+    "e": "Article devant un nom au pluriel : « des ».",
+    "id": "des-des-des.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "dès ou des ?",
+    "c": [
+     "dès",
+     "des"
+    ],
+    "items": [
+     [
+      "… demain",
+      0
+     ],
+     [
+      "… amis",
+      1
+     ],
+     [
+      "… que possible",
+      0
+     ],
+     [
+      "la couleur … murs",
+      1
+     ],
+     [
+      "… six heures",
+      0
+     ],
+     [
+      "… voisins gentils",
+      1
+     ]
+    ],
+    "e": "« Dès » = à partir de ; « des » = article devant un nom au pluriel.",
+    "id": "des-des-des.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "{Des>Dès} l'âge de six ans, il jouait du piano.",
+    "e": "« À partir de l'âge de six ans » : « dès ».",
+    "id": "des-des-des.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "{Dès>Des} nuages cachent la lune.",
+    "e": "Article devant un nom au pluriel : « des ».",
+    "id": "des-des-des.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "La couturière met son {dès>dé} au bout du doigt.",
+    "e": "L'objet de couture, au singulier : « dé ».",
+    "id": "des-des-des.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il est rentré {dés>dès} la fin du match.",
+    "e": "« À partir de la fin du match » : « dès ».",
+    "id": "des-des-des.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Dès lors, il a rangé les dés dans la boîte des jeux.",
+    "e": "Correct : « dès lors » (à partir de ce moment), « les dés » (le jeu), « des jeux » (de les jeux).",
+    "id": "des-des-des.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Les ___ sont jetés : on ne peut plus reculer.",
+    "o": [
+     "dés",
+     "dès",
+     "des"
+    ],
+    "a": 0,
+    "e": "Expression figée avec le cube du jeu : « les dés sont jetés ».",
+    "id": "des-des-des.17"
+   }
+  ],
+  "bref": "- **des** : article, devant un nom au pluriel : **des** pommes, le bruit **des** voitures ;\n- **dès** = « à partir de » : **dès** demain, **dès** que tu arrives ;\n- **dés** : le petit cube du jeu : lancer les **dés**."
  },
  {
   "id": "deux-points",
@@ -17516,6 +17950,229 @@ window.PLUME_REGLES = [
   "bref": "- **Majuscule** : début de phrase, noms de personnes, de villes, de pays, et **habitants** : les **F**rançais, une **P**arisienne.\n- **Minuscule** : **langues** et **adjectifs** (le **f**rançais, un vin **f**rançais), **jours** et **mois** (**l**undi, **j**anvier).\n\n**Le test** : s'il s'agit de **personnes**, majuscule ; d'une **langue** ou d'un **adjectif**, minuscule."
  },
  {
+  "id": "mal-male-malle",
+  "titre": "mal, mâle, malle",
+  "resume": "Avoir mal, le lion mâle, une vieille malle : trois mots qui se prononcent pareil.",
+  "niveau": "college",
+  "fiche": "- **mal** est le contraire de **bien** : écrire **mal**, c'est **mal** fait. C'est aussi la douleur : avoir **mal** à la tête, se faire **mal**.\n- **mâle** est le contraire de **femelle** : le lion **mâle**, le **mâle** et la femelle. Il s'accorde : des chiens **mâles**.\n- **malle** est un grand coffre : une **malle** de voyage, une vieille **malle** au grenier.\n\n**Le test** :\n- peut-on dire « bien » à la place, ou parle-t-on de douleur ? → **mal** ;\n- peut-on dire « femelle » à la place ? → **mâle** ;\n- peut-on dire « coffre » à la place ? → **malle**.\n✔ Le lion **mâle** (la lionne est la femelle). ✘ ~~J'ai mâle à la tête~~ → J'ai ==mal== à la tête.\n\n**Pour aller plus loin**\n- Expressions avec **mal** : se donner du **mal**, avoir du **mal** à, pas **mal**.\n- Chez les abeilles, le **mâle** s'appelle le faux bourdon.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "J'ai {mâle>mal} à la tête depuis ce matin.",
+    "e": "La douleur : « mal ».",
+    "id": "mal-male-malle.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le lion {mal>mâle} a une grande crinière.",
+    "e": "Le contraire de « femelle » : « mâle ».",
+    "id": "mal-male-malle.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a rangé ses vieux habits dans une {mal>malle}.",
+    "e": "Le grand coffre : « malle ».",
+    "id": "mal-male-malle.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ce travail est {malle>mal} fait.",
+    "e": "Le contraire de « bien » : « mal ».",
+    "id": "mal-male-malle.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Le paon ___ fait la roue devant la femelle.",
+    "o": [
+     "mâle",
+     "mal",
+     "malle"
+    ],
+    "a": 0,
+    "e": "Le contraire de « femelle » : « mâle ».",
+    "id": "mal-male-malle.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Grand-mère garde ses photos dans une ___ au grenier.",
+    "o": [
+     "malle",
+     "mal",
+     "mâle"
+    ],
+    "a": 0,
+    "e": "Le grand coffre : « malle ».",
+    "id": "mal-male-malle.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ne fais pas de {mâle>mal} à ton frère.",
+    "e": "Faire du mal (de la peine, de la douleur) : « mal ».",
+    "id": "mal-male-malle.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le canard {mal>mâle} a des plumes vertes.",
+    "e": "Le contraire de « femelle » : « mâle ».",
+    "id": "mal-male-malle.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le chat mâle dort sur la vieille malle du grenier.",
+    "e": "Correct : « mâle » (le contraire de femelle) ; « malle » (le coffre).",
+    "id": "mal-male-malle.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Elle dort ___ à cause du bruit.",
+    "o": [
+     "mal",
+     "mâle",
+     "malle"
+    ],
+    "a": 0,
+    "e": "Le contraire de « bien » : « mal ».",
+    "id": "mal-male-malle.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "mal ou mâle ?",
+    "c": [
+     "mal",
+     "mâle"
+    ],
+    "items": [
+     [
+      "avoir … au ventre",
+      0
+     ],
+     [
+      "un cerf …",
+      1
+     ],
+     [
+      "écrire …",
+      0
+     ],
+     [
+      "le … et la femelle",
+      1
+     ],
+     [
+      "se faire …",
+      0
+     ],
+     [
+      "un renard …",
+      1
+     ]
+    ],
+    "e": "« Mal » = douleur ou contraire de bien ; « mâle » = contraire de femelle.",
+    "id": "mal-male-malle.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il s'est donné du {malle>mal} pour finir à temps.",
+    "e": "Expression « se donner du mal » (faire des efforts).",
+    "id": "mal-male-malle.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Les chiens {mals>mâles} aboyaient plus fort que les femelles.",
+    "e": "Le contraire de « femelles », au pluriel : « mâles ».",
+    "id": "mal-male-malle.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le pirate cache son trésor dans une {mâle>malle}.",
+    "e": "Le grand coffre : « malle ».",
+    "id": "mal-male-malle.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Cette histoire a ___ fini.",
+    "o": [
+     "mal",
+     "mâle",
+     "malle"
+    ],
+    "a": 0,
+    "e": "Le contraire de « bien » : « mal ».",
+    "id": "mal-male-malle.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a eu du mal à porter la malle jusqu'au train.",
+    "e": "Correct : « avoir du mal à » ; « malle » (le coffre).",
+    "id": "mal-male-malle.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Chez les abeilles, le ___ s'appelle le faux bourdon.",
+    "o": [
+     "mâle",
+     "mal",
+     "malle"
+    ],
+    "a": 0,
+    "e": "Le contraire de « femelle » : « mâle ».",
+    "id": "mal-male-malle.17"
+   }
+  ],
+  "bref": "- **mal** : la douleur ou le contraire de « bien » : j'ai **mal**, c'est **mal** fait ;\n- **mâle** : le contraire de « femelle » : le lion **mâle** ;\n- **malle** : le grand coffre : une **malle** au grenier."
+ },
+ {
   "id": "meme",
   "titre": "même ou mêmes",
   "resume": "Les mêmes livres (pareils, accord) ; même les enfants (= aussi, invariable).",
@@ -18813,6 +19470,253 @@ window.PLUME_REGLES = [
    }
   ],
   "bref": "Ces mots ne changent **jamais**. Il faut retenir leur orthographe :\n- **avec un s** : plusieur**s**, autrefoi**s**, quelquefoi**s**, dehor**s**, depui**s**, alor**s** ;\n- **sans s** : beaucou**p**, souven**t**, ensembl**e**, maintenan**t** ;\n- **avec une apostrophe** : **d'**abord, aujour**d'**hui."
+ },
+ {
+  "id": "mots-liaison",
+  "titre": "Les mots de liaison : car, donc, mais, pourtant, ensuite",
+  "resume": "Il est resté au lit car il avait de la fièvre ; il pleuvait, donc nous avons pris un parapluie.",
+  "niveau": "college",
+  "fiche": "Un **mot de liaison** relie deux idées et dit **quel lien** les unit :\n- la **cause** (pourquoi ?) : **car**, **parce que**, **en effet** : il est resté au lit, **car** il avait de la fièvre ;\n- la **conséquence** (et alors ?) : **donc**, **c'est pourquoi**, **par conséquent** : il pleuvait, **donc** nous avons pris un parapluie ;\n- l'**opposition** (et pourtant ?) : **mais**, **pourtant**, **cependant** : il a révisé ; **pourtant**, il a échoué ;\n- l'**ordre** : **d'abord**, **ensuite**, **puis**, **enfin**.\n\n**Le test** : je pose la question entre les deux idées. « Pourquoi ? » → cause. « Et alors ? » → conséquence. « Et pourtant ? » → opposition.\n\n**Les pièges d'orthographe** : ✘ ~~il est fatigué, dont il dort~~ → il est fatigué, ==donc== il dort ; ✘ ~~en faite~~ → ==en effet==.\n\n**Pour aller plus loin**\n- **grâce à** annonce une cause heureuse ; **à cause de**, une cause malheureuse : il a gagné **grâce à** son entraînement.\n- **Cependant** et **pourtant** s'écrivent en un seul mot.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il est resté au lit, ___ il avait de la fièvre.",
+    "o": [
+     "car",
+     "c'est pourquoi",
+     "pourtant"
+    ],
+    "a": 0,
+    "e": "« Pourquoi est-il resté au lit ? » : la cause, « car ».",
+    "id": "mots-liaison.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il pleuvait, ___ nous avons pris nos parapluies.",
+    "o": [
+     "donc",
+     "car",
+     "pourtant"
+    ],
+    "a": 0,
+    "e": "« Et alors ? » : la conséquence, « donc ».",
+    "id": "mots-liaison.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il a beaucoup révisé ; ___, il a raté l'examen.",
+    "o": [
+     "pourtant",
+     "donc",
+     "en effet"
+    ],
+    "a": 0,
+    "e": "Le résultat est contraire à ce qu'on attend : l'opposition, « pourtant ».",
+    "id": "mots-liaison.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il était fatigué, {dont>donc} il s'est couché tôt.",
+    "e": "La conséquence : « donc » ; « dont » est un pronom relatif.",
+    "id": "mots-liaison.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle est partie tôt, {quart>car} son train partait à sept heures.",
+    "e": "La cause : « car » ; un « quart » est une partie.",
+    "id": "mots-liaison.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "D'abord, épluche les pommes ; ___, coupe-les en morceaux.",
+    "o": [
+     "ensuite",
+     "car",
+     "pourtant"
+    ],
+    "a": 0,
+    "e": "L'ordre des étapes : « ensuite ».",
+    "id": "mots-liaison.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Lave-toi les mains, {puits>puis} mets la table.",
+    "e": "L'ordre : « puis » ; un « puits » sert à puiser de l'eau.",
+    "id": "mots-liaison.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "J'aime le thé, ___ je préfère le café.",
+    "o": [
+     "mais",
+     "car",
+     "donc"
+    ],
+    "a": 0,
+    "e": "Deux idées qui s'opposent : « mais ».",
+    "id": "mots-liaison.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il neigeait ; pourtant, nous sommes sortis, car le soleil brillait.",
+    "e": "Correct : « pourtant » (opposition) ; « car » (cause).",
+    "id": "mots-liaison.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Tu as bien travaillé ; ___, tu peux aller jouer.",
+    "o": [
+     "par conséquent",
+     "pourtant",
+     "car"
+    ],
+    "a": 0,
+    "e": "« Et alors ? » : la conséquence, « par conséquent ».",
+    "id": "mots-liaison.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "ce mot annonce-t-il une cause ou une conséquence ?",
+    "c": [
+     "Cause",
+     "Conséquence"
+    ],
+    "items": [
+     [
+      "car",
+      0
+     ],
+     [
+      "donc",
+      1
+     ],
+     [
+      "parce que",
+      0
+     ],
+     [
+      "c'est pourquoi",
+      1
+     ],
+     [
+      "en effet",
+      0
+     ],
+     [
+      "par conséquent",
+      1
+     ]
+    ],
+    "e": "Cause (pourquoi ?) : car, parce que, en effet. Conséquence (et alors ?) : donc, c'est pourquoi, par conséquent.",
+    "id": "mots-liaison.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il est malade ; {en faite>en effet}, il tousse depuis hier.",
+    "e": "La locution s'écrit « en effet ».",
+    "id": "mots-liaison.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Le magasin était fermé ; ___, nous sommes rentrés.",
+    "o": [
+     "par conséquent",
+     "en effet",
+     "car"
+    ],
+    "a": 0,
+    "e": "« Et alors ? » : la conséquence, « par conséquent ».",
+    "id": "mots-liaison.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il avait promis de venir ; {cependent>cependant}, il n'est pas venu.",
+    "e": "« Cependant » s'écrit avec « -ant ».",
+    "id": "mots-liaison.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Elle n'a pas froid ; ___, elle porte un manteau.",
+    "o": [
+     "pourtant",
+     "donc",
+     "car"
+    ],
+    "a": 0,
+    "e": "Le fait est contraire à ce qu'on attend : l'opposition, « pourtant ».",
+    "id": "mots-liaison.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ensuite, il a rangé sa chambre, puis il est sorti.",
+    "e": "Correct : « ensuite » en un mot ; « puis » (l'ordre).",
+    "id": "mots-liaison.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il a gagné la course ___ son entraînement.",
+    "o": [
+     "grâce à",
+     "à cause de",
+     "malgré"
+    ],
+    "a": 0,
+    "e": "Une cause heureuse : « grâce à ».",
+    "id": "mots-liaison.17"
+   }
+  ],
+  "bref": "- **cause** : car, parce que, en effet ; **conséquence** : donc, c'est pourquoi, par conséquent ;\n- **opposition** : mais, pourtant, cependant ; **ordre** : d'abord, ensuite, puis, enfin ;\n- attention aux homophones : **car** (pas « quart »), **donc** (pas « dont »), **puis** (pas « puits »)."
  },
  {
   "id": "negation-ne",
@@ -22724,6 +23628,440 @@ window.PLUME_REGLES = [
    }
   ],
   "bref": "- La plupart des verbes se conjuguent avec **avoir** : j'**ai** mangé.\n- Quelques verbes de mouvement ou de changement d'état prennent **être** : je **suis** allé, il **est** tombé, elle **est** née.\n- Les verbes **pronominaux** prennent toujours **être** : je **me suis** trompé."
+ },
+ {
+  "id": "pc-imparfait",
+  "titre": "Passé composé ou imparfait",
+  "resume": "Il pleuvait (le décor) quand le téléphone a sonné (l'événement).",
+  "niveau": "college",
+  "fiche": "**L'imparfait** décrit ce qui dure ou se répète :\n- le **décor**, la description : la maison **était** grande ;\n- une action **en cours** : pendant que je **lisais**… ;\n- une **habitude** : chaque matin, il **prenait** le bus.\n\n**Le passé composé** raconte les **événements** : une action terminée, soudaine, ou des actions qui se suivent : tout à coup, la lumière **s'est éteinte** ; nous **avons dîné** puis nous **sommes sortis**.\n\n**Le test** : est-ce le décor, une habitude (imparfait) ou un événement (passé composé) ?\n✔ Nous **dînions** (en cours) quand le téléphone **a sonné** (événement).\n✘ ~~Chaque été, nous sommes partis à la mer~~ → Chaque été, nous ==partions== à la mer.\n\n**Les mots repères** : soudain, tout à coup, un jour → passé composé ; autrefois, chaque jour, d'habitude → imparfait.\n\n**Pour aller plus loin**\n- Une action **en cours** est souvent interrompue par un événement : elle **lisait** quand on **a frappé**.\n- La **cause** se met à l'imparfait : comme il **faisait** froid, j'**ai mis** mon manteau.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Soudain, le chien {aboyait>a aboyé}.",
+    "e": "« Soudain » : un événement, passé composé.",
+    "id": "pc-imparfait.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Quand j'étais petit, je {suis allé>allais} à l'école à pied tous les jours.",
+    "e": "« Tous les jours » : une habitude, imparfait.",
+    "id": "pc-imparfait.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il {a fait>faisait} beau et les oiseaux chantaient.",
+    "e": "Le décor (comme « chantaient ») : imparfait.",
+    "id": "pc-imparfait.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Hier soir, nous {regardions>avons regardé} un film, puis nous sommes allés dormir.",
+    "e": "Des actions qui se suivent : passé composé.",
+    "id": "pc-imparfait.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Chaque été, nous {sommes partis>partions} à la montagne.",
+    "e": "« Chaque été » : une habitude, imparfait.",
+    "id": "pc-imparfait.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Tout à coup, la lumière {s'éteignait>s'est éteinte}.",
+    "e": "« Tout à coup » : un événement, passé composé.",
+    "id": "pc-imparfait.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Pendant que tu {as lu>lisais}, ton frère dessinait.",
+    "e": "« Pendant que » : une action en cours, imparfait.",
+    "id": "pc-imparfait.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "La maison {a été>était} grande et lumineuse.",
+    "e": "Une description : imparfait.",
+    "id": "pc-imparfait.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Nous dînions tranquillement quand le téléphone a sonné.",
+    "e": "Correct : l'action en cours à l'imparfait, l'événement au passé composé.",
+    "id": "pc-imparfait.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Un jour, mon grand-père ___ un trésor dans le jardin.",
+    "o": [
+     "a trouvé",
+     "trouvait",
+     "trouvera"
+    ],
+    "a": 0,
+    "e": "« Un jour » : un événement, passé composé.",
+    "id": "pc-imparfait.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "quel temps annonce ce mot repère ?",
+    "c": [
+     "Imparfait",
+     "Passé composé"
+    ],
+    "items": [
+     [
+      "autrefois",
+      0
+     ],
+     [
+      "tout à coup",
+      1
+     ],
+     [
+      "chaque matin",
+      0
+     ],
+     [
+      "soudain",
+      1
+     ],
+     [
+      "d'habitude",
+      0
+     ],
+     [
+      "ce jour-là",
+      1
+     ]
+    ],
+    "e": "Habitude ou durée : imparfait. Moment précis, événement soudain : passé composé.",
+    "id": "pc-imparfait.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Comme il {a fait>faisait} froid, j'ai mis mon manteau.",
+    "e": "La cause, la circonstance : imparfait.",
+    "id": "pc-imparfait.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il {traversait>a traversé} la rue, puis il a acheté du pain.",
+    "e": "Des actions qui se suivent : passé composé.",
+    "id": "pc-imparfait.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle {a lu>lisait} tranquillement quand on a frappé à la porte.",
+    "e": "Une action en cours, interrompue par un événement : imparfait.",
+    "id": "pc-imparfait.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Ce jour-là, nous ___ la mer pour la première fois.",
+    "o": [
+     "avons vu",
+     "voyions",
+     "verrons"
+    ],
+    "a": 0,
+    "e": "« Ce jour-là, pour la première fois » : un événement, passé composé.",
+    "id": "pc-imparfait.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il neigeait depuis deux jours quand les secours sont arrivés.",
+    "e": "Correct : la durée à l'imparfait, l'événement au passé composé.",
+    "id": "pc-imparfait.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Autrefois, les enfants ___ à la plume.",
+    "o": [
+     "écrivaient",
+     "ont écrit",
+     "écriront"
+    ],
+    "a": 0,
+    "e": "« Autrefois » : une habitude, imparfait.",
+    "id": "pc-imparfait.17"
+   }
+  ],
+  "bref": "Pour raconter au passé :\n- **imparfait** pour le **décor** et les **habitudes** : il **faisait** beau ; chaque été, nous **partions** à la mer ;\n- **passé composé** pour les **événements** : soudain, le chien **a aboyé**."
+ },
+ {
+  "id": "pere-paire-pair",
+  "titre": "père, paire, pair, perd",
+  "resume": "Mon père, une paire de gants, un nombre pair, il perd ses clés : des mots qui se prononcent pareil.",
+  "niveau": "college",
+  "fiche": "- **père** est le papa : mon **père**, le grand-**père**.\n- **paire** désigne deux choses qui vont ensemble : une **paire** de chaussures, une **paire** de lunettes.\n- **pair** se dit d'un nombre qui se divise par deux : 2, 4 et 6 sont des nombres **pairs**.\n- **perd** vient du verbe **perdre** : il **perd** ses clés ; je **perds**, tu **perds**.\n\n**Le test** :\n- peut-on dire « papa » ? → **père** ;\n- peut-on dire « deux » ou « un lot de deux » ? → **paire** ;\n- peut-on dire « il perdait » ? → **perd**.\n✔ Une **paire** de gants (deux gants). ✘ ~~il paire ses clés~~ → il ==perd== ses clés.\n\n**Pour aller plus loin**\n- Expressions avec **pair** : un cuisinier hors **pair** (sans égal) ; la fatigue va de **pair** avec le stress (elles vont ensemble) ; travailler au **pair** dans une famille.\n- Le verbe change selon la personne : je **perds**, tu **perds**, il **perd**.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Mon {paire>père} travaille à l'hôpital.",
+    "e": "Le papa : « père ».",
+    "id": "pere-paire-pair.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "J'ai acheté une {père>paire} de gants.",
+    "e": "Deux gants qui vont ensemble : « paire ».",
+    "id": "pere-paire-pair.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il {paire>perd} toujours ses clés.",
+    "e": "Verbe « perdre » (il perdait) : « il perd ».",
+    "id": "pere-paire-pair.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Quatre est un nombre {père>pair}.",
+    "e": "Un nombre qui se divise par deux : « pair ».",
+    "id": "pere-paire-pair.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Tu ___ souvent ton stylo.",
+    "o": [
+     "perds",
+     "perd",
+     "pairs"
+    ],
+    "a": 0,
+    "e": "Verbe « perdre » avec « tu » : « tu perds ».",
+    "id": "pere-paire-pair.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ce {pair>père} promène son enfant au parc.",
+    "e": "Le papa : « père ».",
+    "id": "pere-paire-pair.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il me faut une ___ de ciseaux.",
+    "o": [
+     "paire",
+     "père",
+     "pair"
+    ],
+    "a": 0,
+    "e": "Un objet à deux lames : « une paire de ciseaux ».",
+    "id": "pere-paire-pair.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le chien de mon grand-{paire>père} est très vieux.",
+    "e": "Le grand-papa : « grand-père ».",
+    "id": "pere-paire-pair.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Mon père perd souvent une chaussette de chaque paire.",
+    "e": "Correct : « père » (le papa) ; « perd » (verbe perdre) ; « paire » (deux chaussettes).",
+    "id": "pere-paire-pair.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Choisis un nombre ___ : deux, quatre ou six.",
+    "o": [
+     "pair",
+     "paire",
+     "père"
+    ],
+    "a": 0,
+    "e": "Un nombre qui se divise par deux : « pair ».",
+    "id": "pere-paire-pair.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "père ou paire ?",
+    "c": [
+     "père",
+     "paire"
+    ],
+    "items": [
+     [
+      "une … de lunettes",
+      1
+     ],
+     [
+      "le … de Léa",
+      0
+     ],
+     [
+      "une … de bottes",
+      1
+     ],
+     [
+      "mon grand-…",
+      0
+     ],
+     [
+      "une … de chaussettes",
+      1
+     ],
+     [
+      "le … et la mère",
+      0
+     ]
+    ],
+    "e": "« Père » = le papa ; « paire » = deux choses qui vont ensemble.",
+    "id": "pere-paire-pair.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "C'est un cuisinier hors {paire>pair}.",
+    "e": "Locution « hors pair » : sans égal.",
+    "id": "pere-paire-pair.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Je {perd>perds} toujours aux cartes.",
+    "e": "Verbe « perdre » avec « je » : « je perds ».",
+    "id": "pere-paire-pair.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "La fatigue va de {paire>pair} avec le stress.",
+    "e": "Locution « aller de pair » : aller ensemble.",
+    "id": "pere-paire-pair.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Les ___ de ces deux enfants sont amis.",
+    "o": [
+     "pères",
+     "paires",
+     "pairs"
+    ],
+    "a": 0,
+    "e": "Les papas : « pères ».",
+    "id": "pere-paire-pair.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Quand il perd ses lunettes, mon père en met une autre paire.",
+    "e": "Correct : « perd » (verbe perdre) ; « père » (le papa) ; « paire » (de lunettes).",
+    "id": "pere-paire-pair.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Elle travaille ___ dans une famille anglaise.",
+    "o": [
+     "au pair",
+     "au paire",
+     "au père"
+    ],
+    "a": 0,
+    "e": "Locution « au pair » : logé et nourri en échange d'un travail.",
+    "id": "pere-paire-pair.17"
+   }
+  ],
+  "bref": "- **père** : le papa ; **paire** : deux choses qui vont ensemble (une **paire** de gants) ;\n- **pair** : un nombre **pair** (2, 4, 6) ;\n- **perd** : verbe perdre (il **perd**, je **perds**)."
  },
  {
   "id": "peu-peut",
@@ -29455,6 +30793,416 @@ window.PLUME_REGLES = [
   "bref": "- **soi** = lui-même (chez **soi**) ; **soit** = verbe être (qu'il **soit**) ou « ou bien » (**soit**… **soit**…) ; **soie** = le tissu.\n- **fois** = le nombre (trois **fois**) ; **foi** = la confiance (de bonne **foi**) ; **foie** = l'organe (le **foie**)."
  },
  {
+  "id": "son-an",
+  "titre": "Le son « an » : an, en, am, em",
+  "resume": "Dimanche, le vent, une chambre, la tempête : écrire le son « an » avec an, en, am ou em.",
+  "niveau": "college",
+  "fiche": "Le son « **an** » s'écrit **an** (mam**an**, dim**an**che, or**an**ge) ou **en** (le v**en**t, souv**en**t, att**en**dre). Pour choisir, on cherche un mot de la même famille ou on mémorise le mot.\n\nDevant **m, b, p**, le n devient **m** : ch**am**bre, c**am**per, t**em**pête, **em**porter.\n\n**Les repères sûrs** :\n- le participe présent et le gérondif finissent toujours par **-ant** : en chant**ant**, en mange**ant** ;\n- le préfixe **en-** ou **em-** au début d'un verbe : **en**lever, **en**fermer, **em**porter ;\n- les adverbes en **-ment** : lent**ement**, douc**ement**.\n\n**Le test** : je cherche un mot de la même famille. ✔ v**en**t → v**en**teux ; ✘ ~~vant~~ → ==vent==.\n\n**Pour aller plus loin**\n- On écrit **em** devant m, b, p même au milieu du mot : r**em**plir, **em**brasser.\n- Certains mots mélangent les deux graphies : **en**f**an**t, **en**dim**an**ché, **en** ch**an**t**an**t.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Nous allons au marché le {dimenche>dimanche}.",
+    "e": "« Dimanche » s'écrit avec « an ».",
+    "id": "son-an.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le {vant>vent} souffle très fort ce soir.",
+    "e": "Famille de « venteux » : « en », « vent ».",
+    "id": "son-an.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "La tortue avance {lantement>lentement}.",
+    "e": "Adverbe en « -ment » formé sur « lent » : « en ».",
+    "id": "son-an.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il marche en {chentant>chantant}.",
+    "e": "Gérondif : il finit toujours par « -ant ».",
+    "id": "son-an.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Range ta {chembre>chambre} avant de sortir.",
+    "e": "Devant « b », on écrit « am » : « chambre ».",
+    "id": "son-an.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a {anlevé>enlevé} son manteau.",
+    "e": "Préfixe « en- » : « enlever ».",
+    "id": "son-an.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Les {anfants>enfants} jouent dans la cour.",
+    "e": "« Enfant » commence par « en ».",
+    "id": "son-an.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "La {tampête>tempête} a cassé des branches.",
+    "e": "Devant « p », on écrit « em » : « tempête ».",
+    "id": "son-an.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Mon oncle a emporté une grande tente pour camper.",
+    "e": "Correct : « emporté » et « camper » (m devant p), « grande » (an), « tente » (en).",
+    "id": "son-an.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il a mal aux ___ après avoir mangé ce bonbon.",
+    "o": [
+     "dents",
+     "dants",
+     "dans"
+    ],
+    "a": 0,
+    "e": "« Dent » s'écrit avec « en » ; « dans » est une préposition.",
+    "id": "son-an.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "an ou en ?",
+    "c": [
+     "an",
+     "en"
+    ],
+    "items": [
+     [
+      "m…ger",
+      0
+     ],
+     [
+      "t…dre (doux)",
+      1
+     ],
+     [
+      "or…ge (le fruit)",
+      0
+     ],
+     [
+      "att…dre",
+      1
+     ],
+     [
+      "vac…ces",
+      0
+     ],
+     [
+      "souv…t",
+      1
+     ]
+    ],
+    "e": "Mots à mémoriser : « manger, orange, vacances » ; « tendre, attendre, souvent ».",
+    "id": "son-an.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le {serpant>serpent} glisse dans l'herbe.",
+    "e": "« Serpent » s'écrit avec « en ».",
+    "id": "son-an.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Les élèves travaillent {ansemble>ensemble}.",
+    "e": "« Ensemble » commence par « en ».",
+    "id": "son-an.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il faut ___ la bouteille avant de partir.",
+    "o": [
+     "remplir",
+     "ramplir",
+     "renplir"
+    ],
+    "a": 0,
+    "e": "Devant « p », on écrit « em » : « remplir ».",
+    "id": "son-an.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le jardin est plein de {plentes>plantes}.",
+    "e": "« Plante » s'écrit avec « an ».",
+    "id": "son-an.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "En entrant, il a senti une odeur de viande grillée.",
+    "e": "Correct : « en entrant » (préfixe « en- », gérondif en « -ant »), « senti » (en), « viande » (an).",
+    "id": "son-an.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a {rancontré>rencontré} son ami au marché.",
+    "e": "« Rencontrer » s'écrit avec « en ».",
+    "id": "son-an.17"
+   }
+  ],
+  "bref": "- Le son « an » s'écrit **an** ou **en** : dim**an**che, le v**en**t ;\n- devant **m, b, p**, on écrit **am** ou **em** : ch**am**bre, t**em**pête ;\n- le participe présent finit toujours par **-ant** : en chant**ant** ;\n- le préfixe **en-** (ou **em-**) : **en**lever, **em**porter."
+ },
+ {
+  "id": "son-e",
+  "titre": "Le son « è » : è, ê, ai, ei, et",
+  "resume": "Mon père, la fête, le lait, la neige, un jouet : écrire le son « è ».",
+  "niveau": "college",
+  "fiche": "Le son « **è** » s'écrit de plusieurs façons :\n- **ai** : m**ai**son, l**ai**t, f**ai**re, **ai**mer, m**ai** ;\n- **ei** : n**ei**ge, r**ei**ne, bal**ei**ne, s**ei**ze, p**ei**ne ;\n- **et**, à la fin des noms masculins : jou**et**, poul**et**, bonn**et**, bouqu**et** ;\n- **è** : p**è**re, m**è**re, cr**è**me ; **ê** : f**ê**te, t**ê**te, for**ê**t.\n\n**Le test** : pour la fin d'un nom masculin, je pense à **-et** et je cherche un mot de la même famille. ✔ jou**et** → jou**er** ; ✘ ~~bonnai~~ → ==bonnet==.\n\n**Le piège** : devant deux consonnes, le **e** se prononce « è » sans accent : p**e**lle, t**e**rre, b**e**lle.\n\n**Pour aller plus loin**\n- Le féminin aide pour les mots en **-et** : secr**et** → secr**è**te, compl**et** → compl**è**te.\n- Le **ê** rappelle souvent un ancien **s** : for**ê**t → for**es**tier, arr**ê**t.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le chat boit du {lèt>lait}.",
+    "e": "« Lait » s'écrit avec « ai ».",
+    "id": "son-e.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il {nège>neige} depuis ce matin.",
+    "e": "« Neige » s'écrit avec « ei ».",
+    "id": "son-e.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Mon {frair>frère} a dix ans.",
+    "e": "Devant une syllabe finale muette : « è », « frère ».",
+    "id": "son-e.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "L'enfant joue avec son nouveau {jouai>jouet}.",
+    "e": "Fin d'un nom masculin, famille de « jouer » : « -et ».",
+    "id": "son-e.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ils ont préparé une grande {faite>fête}.",
+    "e": "« Fête » s'écrit avec « ê ».",
+    "id": "son-e.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "La {rène>reine} salue la foule.",
+    "e": "« Reine » s'écrit avec « ei ».",
+    "id": "son-e.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Nous habitons une {mèson>maison} près du parc.",
+    "e": "« Maison » s'écrit avec « ai ».",
+    "id": "son-e.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il porte un {bonnai>bonnet} rouge.",
+    "e": "Fin d'un nom masculin : « -et », « bonnet ».",
+    "id": "son-e.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ma mère prépare un poulet et une crème au lait.",
+    "e": "Correct : « mère », « crème » (è) ; « poulet » (et) ; « lait » (ai).",
+    "id": "son-e.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Le mois de ___ arrive après avril.",
+    "o": [
+     "mai",
+     "mè",
+     "met"
+    ],
+    "a": 0,
+    "e": "Le mois s'écrit « mai ».",
+    "id": "son-e.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "ai ou ei ?",
+    "c": [
+     "ai",
+     "ei"
+    ],
+    "items": [
+     [
+      "fr…se",
+      0
+     ],
+     [
+      "m…gre",
+      0
+     ],
+     [
+      "bal…ne",
+      1
+     ],
+     [
+      "s…ze",
+      1
+     ],
+     [
+      "p…ne (le chagrin)",
+      1
+     ],
+     [
+      "…mer",
+      0
+     ]
+    ],
+    "e": "« Ai » est le plus fréquent ; « ei » se trouve dans quelques mots à retenir (baleine, seize, peine).",
+    "id": "son-e.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "La {forait>forêt} est sombre la nuit.",
+    "e": "« Forêt » s'écrit avec « ê » (famille de « forestier »).",
+    "id": "son-e.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Garde bien ce {secrai>secret} !",
+    "e": "Fin d'un nom masculin, féminin « secrète » : « -et ».",
+    "id": "son-e.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Elle a acheté un ___ de fleurs.",
+    "o": [
+     "bouquet",
+     "bouquai",
+     "bouquè"
+    ],
+    "a": 0,
+    "e": "Fin d'un nom masculin : « -et », « bouquet ».",
+    "id": "son-e.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il prend une {pèlle>pelle} pour creuser.",
+    "e": "Devant deux consonnes (« ll »), le « e » n'a pas d'accent.",
+    "id": "son-e.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Cette baleine est restée seize jours dans la baie.",
+    "e": "Correct : « baleine », « seize » (ei) ; « baie » (ai) ; « cette » (pas d'accent devant « tt »).",
+    "id": "son-e.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le bus s'est {arraité>arrêté} devant l'école.",
+    "e": "Famille de « arrêt » : « ê ».",
+    "id": "son-e.17"
+   }
+  ],
+  "bref": "- **ai**, très fréquent : m**ai**son, l**ai**t ;\n- **ei**, dans quelques mots : n**ei**ge, r**ei**ne, bal**ei**ne ;\n- **et** à la fin de beaucoup de noms masculins : jou**et**, poul**et** ;\n- **è** ou **ê** : p**è**re, f**ê**te."
+ },
+ {
   "id": "son-f",
   "titre": "Le son « f » : f, ff, ph",
   "resume": "Fleur, effort, photo : écrire le son « f » avec f, ff ou ph.",
@@ -29863,6 +31611,211 @@ window.PLUME_REGLES = [
   "bref": "- Son « **g** » devant **e, i** : on écrit **gu** → **gu**itare, **gu**erre.\n- Son « **j** » devant **a, o** : on écrit **ge** → pi**ge**on, na**ge**oire.\n- **g** seul devant **e, i** se dit « j » : **g**irafe ; devant **a, o, u**, « g » : **g**âteau."
  },
  {
+  "id": "son-in",
+  "titre": "Le son « in » : in, ain, ein, un",
+  "resume": "Le jardin, la main, plein, lundi : écrire le son « in » avec in, ain, ein ou un.",
+  "niveau": "college",
+  "fiche": "Le son « **in** » s'écrit de plusieurs façons :\n- **in**, le plus souvent : lap**in**, jard**in**, mat**in**, cous**in** ; **im** devant m, b, p : t**im**bre, **im**possible, s**im**ple ;\n- **ain** : m**ain**, p**ain**, tr**ain**, dem**ain** ;\n- **ein** : pl**ein**, s**ein**, p**ein**dre, c**ein**ture ;\n- **un** ou **um** : **un**, l**un**di, br**un**, parf**um**.\n\n**Le test** : je cherche un mot de la même famille, ou le féminin.\n- On entend **a** ? → **ain** : m**ain** → m**a**nuel, p**ain** → p**a**nier, s**ain** → s**a**nté.\n- On entend **e** ? → **ein** : pl**ein** → pl**ei**ne, p**ein**dre → p**ei**nture.\n- ✔ mat**in** → mat**in**al ; ✘ ~~plin~~ → ==plein== (pleine).\n\n**Pour aller plus loin**\n- **aim** dans f**aim** (famille de « f**a**mine ») et ess**aim**.\n- Les verbes en **-eindre** gardent le **e** : p**ein**dre, il p**ein**t ; att**ein**dre, il a att**ein**t.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il s'est fait mal à la {min>main}.",
+    "e": "Famille de « manuel » : « ain », « main ».",
+    "id": "son-in.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le {lapain>lapin} mange une carotte.",
+    "e": "Le plus souvent « in » : « lapin ».",
+    "id": "son-in.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle achète du {pin>pain} chez le boulanger.",
+    "e": "Famille de « panier » : « ain » ; le « pin » est un arbre.",
+    "id": "son-in.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Colle un {tinbre>timbre} sur l'enveloppe.",
+    "e": "Devant « b », on écrit « im » : « timbre ».",
+    "id": "son-in.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le seau est {plin>plein} d'eau.",
+    "e": "Féminin « pleine » : « ein ».",
+    "id": "son-in.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Mon oncle {paint>peint} la porte en bleu.",
+    "e": "Verbe « peindre » : « ein », « il peint ».",
+    "id": "son-in.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Nous reprenons l'école {lindi>lundi}.",
+    "e": "« Lundi » s'écrit avec « un ».",
+    "id": "son-in.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ce {parfin>parfum} sent la rose.",
+    "e": "« Parfum » s'écrit avec « um ».",
+    "id": "son-in.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Demain matin, le train partira à cinq heures.",
+    "e": "Correct : « demain », « train » (ain) ; « matin », « cinq » (in).",
+    "id": "son-in.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "C'est ___ de soulever ce rocher.",
+    "o": [
+     "impossible",
+     "inpossible",
+     "aimpossible"
+    ],
+    "a": 0,
+    "e": "Devant « p », on écrit « im » : « impossible ».",
+    "id": "son-in.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "in ou ain ?",
+    "c": [
+     "in",
+     "ain"
+    ],
+    "items": [
+     [
+      "jard…",
+      0
+     ],
+     [
+      "mat…",
+      0
+     ],
+     [
+      "s…ge",
+      0
+     ],
+     [
+      "dem…",
+      1
+     ],
+     [
+      "écriv…",
+      1
+     ],
+     [
+      "m…tenant (famille de main)",
+      1
+     ]
+    ],
+    "e": "« In » le plus souvent ; « ain » dans « demain », « écrivain » et la famille de « main ».",
+    "id": "son-in.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le {chemain>chemin} monte vers la forêt.",
+    "e": "Le plus souvent « in » : « chemin ».",
+    "id": "son-in.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Après le sport, le chien a très {fin>faim}.",
+    "e": "Famille de « famine » : « aim ».",
+    "id": "son-in.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le {requain>requin} nage près du bateau.",
+    "e": "« Requin » s'écrit avec « in ».",
+    "id": "son-in.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il a les cheveux ___ et les yeux verts.",
+    "o": [
+     "bruns",
+     "brins",
+     "brains"
+    ],
+    "a": 0,
+    "e": "La couleur s'écrit « brun » (féminin « brune ») ; un « brin » est un petit morceau.",
+    "id": "son-in.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le peintre a trempé son pinceau dans un bain d'eau tiède.",
+    "e": "Correct : « peintre » (famille de « peinture »), « pinceau » (in), « bain » (famille de « baignoire »).",
+    "id": "son-in.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Les alpinistes ont {atteind>atteint} le sommet.",
+    "e": "Verbe « atteindre » : « ein » ; le participe passé est « atteint ».",
+    "id": "son-in.17"
+   }
+  ],
+  "bref": "- **in**, le plus souvent : lap**in**, jard**in** ; **im** devant m, b, p : t**im**bre ;\n- **ain** si la famille a un **a** : m**ain** → m**a**nuel ;\n- **ein** si la famille a un **e** : pl**ein** → pl**e**ine ;\n- **un** dans quelques mots : l**un**di, br**un**, parf**um**."
+ },
+ {
   "id": "son-k",
   "titre": "Le son « k » : c, qu, k, ch, cc",
   "resume": "Cube, quitter, koala, chorale, occasion : les façons d'écrire le son « k ».",
@@ -30066,6 +32019,211 @@ window.PLUME_REGLES = [
    }
   ],
   "bref": "- **c** devant **a, o, u** : **c**ube, **c**adeau ;\n- **qu** devant **e, i** : **qu**itter, **qu**elque ;\n- **ch** dans des mots savants : **ch**orale, or**ch**estre ; **k** dans des mots étrangers : **k**oala ;\n- **cc** : a**cc**ord, o**cc**asion."
+ },
+ {
+  "id": "son-o",
+  "titre": "Le son « o » : o, au, eau",
+  "resume": "Le vélo, jaune, le bateau : écrire le son « o » avec o, au ou eau.",
+  "niveau": "college",
+  "fiche": "Le son « **o** » s'écrit le plus souvent :\n- **o** : vél**o**, m**o**to, d**o**s, r**o**bot ;\n- **au** : **au**tre, j**au**ne, ch**au**d, **au**tomne, ch**au**ssure ;\n- **eau** : bat**eau**, chap**eau**, ois**eau**, gât**eau**, b**eau**, nouv**eau**.\n\n**Le test** : où est le son dans le mot ?\n- **À la fin** d'un nom masculin, pensez à **eau** : ✔ un bat**eau**, un rid**eau**.\n- **Au début ou au milieu**, jamais **eau** dans les mots courants : ✘ ~~cheaussure~~ → ==chaussure==.\n\n**Le pluriel** : les noms en **-eau** prennent un **x** : des bat**eaux**, des chap**eaux**.\n\n**Pour aller plus loin**\n- **au** peut aussi finir un mot, suivi d'une lettre muette : ch**au**d, crap**au**d, ét**au**.\n- Les dérivés gardent le **eau** : b**eau** → b**eau**té.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le {bato>bateau} entre dans le port.",
+    "e": "Fin d'un nom masculin : « eau », « bateau ».",
+    "id": "son-o.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il fait très {chod>chaud} aujourd'hui.",
+    "e": "« Chaud » s'écrit avec « au » (féminin « chaude »).",
+    "id": "son-o.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Mon frère fait de la {mauto>moto}.",
+    "e": "Le plus souvent « o » : « moto ».",
+    "id": "son-o.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle porte un {chapo>chapeau} de paille.",
+    "e": "Fin d'un nom masculin : « eau », « chapeau ».",
+    "id": "son-o.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le citron est {jone>jaune}.",
+    "e": "« Jaune » s'écrit avec « au ».",
+    "id": "son-o.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Un {oiso>oiseau} chante sur la branche.",
+    "e": "Fin d'un nom masculin : « eau », « oiseau ».",
+    "id": "son-o.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Prends l'{otre>autre} chemin, il est plus court.",
+    "e": "« Autre » commence par « au ».",
+    "id": "son-o.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Elle va à l'école à {vélau>vélo}.",
+    "e": "Le plus souvent « o » : « vélo ».",
+    "id": "son-o.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le nouveau vélo de ma sœur est jaune et beau.",
+    "e": "Correct : « nouveau », « beau » (eau) ; « vélo » (o) ; « jaune » (au).",
+    "id": "son-o.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il a mal au ___ après le déménagement.",
+    "o": [
+     "dos",
+     "dau",
+     "deau"
+    ],
+    "a": 0,
+    "e": "« Dos » s'écrit avec « o ».",
+    "id": "son-o.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "au ou eau ?",
+    "c": [
+     "au",
+     "eau"
+    ],
+    "items": [
+     [
+      "ch…ssure",
+      0
+     ],
+     [
+      "rid…",
+      1
+     ],
+     [
+      "…tomne",
+      0
+     ],
+     [
+      "cout…",
+      1
+     ],
+     [
+      "ép…le",
+      0
+     ],
+     [
+      "mart…",
+      1
+     ]
+    ],
+    "e": "« Eau » se trouve à la fin des noms (rideau, couteau, marteau) ; au début ou au milieu, on écrit « au ».",
+    "id": "son-o.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le {crapo>crapaud} saute dans la mare.",
+    "e": "« Crapaud » s'écrit avec « au » et un « d » muet.",
+    "id": "son-o.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a fermé le {rido>rideau} de sa chambre.",
+    "e": "Fin d'un nom masculin : « eau », « rideau ».",
+    "id": "son-o.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Nous avons visité un vieux ___ fort.",
+    "o": [
+     "château",
+     "châtau",
+     "châto"
+    ],
+    "a": 0,
+    "e": "Fin d'un nom masculin : « eau », « château ».",
+    "id": "son-o.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a cueilli des {roseau>roseaux} au bord de l'étang.",
+    "e": "Nom en « -eau » au pluriel : « -eaux ».",
+    "id": "son-o.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Autrefois, on transportait l'eau dans des tonneaux.",
+    "e": "Correct : « autrefois » (au), « tonneaux » (pluriel en « -eaux »).",
+    "id": "son-o.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Lave ton {pinso>pinceau} après la peinture.",
+    "e": "Fin d'un nom masculin : « eau », « pinceau ».",
+    "id": "son-o.17"
+   }
+  ],
+  "bref": "- **o**, le plus souvent : vél**o**, d**o**s ;\n- **au** au début ou au milieu d'un mot : **au**tre, j**au**ne, ch**au**ssure ;\n- **eau** à la fin d'un nom masculin : bat**eau**, chap**eau** (pluriel **-eaux**)."
  },
  {
   "id": "son-s",
@@ -33439,6 +35597,229 @@ window.PLUME_REGLES = [
    }
   ],
   "bref": "Certains verbes n'ont **pas toutes leurs formes** :\n- **falloir**, **pleuvoir** : seulement avec **il** → il **faut**, il **pleuvait** ;\n- **gésir** : il **gît**, ci-**gît**, ils **gisent** ;\n- **frire** : nous **faisons frire** (et non « nous frions »)."
+ },
+ {
+  "id": "vin-vain-vingt",
+  "titre": "vin, vain, vingt",
+  "resume": "Un verre de vin, chercher en vain, vingt ans : des mots qui se prononcent pareil.",
+  "niveau": "college",
+  "fiche": "- **vin** est la boisson faite avec du raisin : du **vin** rouge, un verre de **vin**.\n- **vain** veut dire **inutile** : un effort **vain**, des espoirs **vains**. **En vain** veut dire « pour rien » : il a cherché **en vain**.\n- **vingt** est le nombre **20** : **vingt** ans, **vingt** euros.\n\n**Le test** :\n- peut-on écrire « 20 » ? → **vingt** ;\n- peut-on dire « inutile » ou « pour rien » ? → **vain** ;\n- parle-t-on de la boisson ? → **vin**.\n✔ Il a **vingt** ans (= 20 ans). ✘ ~~en vin~~ → en ==vain==.\n\n**Pour aller plus loin**\n- **il vainc** : verbe **vaincre** au présent (sans t) : notre équipe **vainc** ses adversaires.\n- **il vint** : verbe **venir** au passé simple : le lendemain, il **vint** nous voir.",
+  "exercices": [
+   {
+    "num": 1,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Mon cousin a {vin>vingt} ans aujourd'hui.",
+    "e": "Le nombre 20 : « vingt ».",
+    "id": "vin-vain-vingt.1"
+   },
+   {
+    "num": 2,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le raisin sert à faire du {vingt>vin}.",
+    "e": "La boisson : « vin ».",
+    "id": "vin-vain-vingt.2"
+   },
+   {
+    "num": 3,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a cherché ses clés en {vin>vain}.",
+    "e": "« Pour rien » : « en vain ».",
+    "id": "vin-vain-vingt.3"
+   },
+   {
+    "num": 4,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Il y a ___ élèves dans la classe.",
+    "o": [
+     "vingt",
+     "vin",
+     "vain"
+    ],
+    "a": 0,
+    "e": "Le nombre 20 : « vingt ».",
+    "id": "vin-vain-vingt.4"
+   },
+   {
+    "num": 5,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Il a renversé une bouteille de {vain>vin} rouge.",
+    "e": "La boisson : « vin ».",
+    "id": "vin-vain-vingt.5"
+   },
+   {
+    "num": 6,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Tous nos efforts ont été {vins>vains}.",
+    "e": "« Inutiles » : « vains », au pluriel.",
+    "id": "vin-vain-vingt.6"
+   },
+   {
+    "num": 7,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Elle a crié, mais en ___ : personne ne l'a entendue.",
+    "o": [
+     "vain",
+     "vin",
+     "vingt"
+    ],
+    "a": 0,
+    "e": "« Pour rien » : « en vain ».",
+    "id": "vin-vain-vingt.7"
+   },
+   {
+    "num": 8,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le train part à {vin>vingt} heures.",
+    "e": "20 heures : « vingt ».",
+    "id": "vin-vain-vingt.8"
+   },
+   {
+    "num": 9,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Mon grand-père garde vingt bouteilles de vin dans sa cave.",
+    "e": "Correct : « vingt » (20) ; « vin » (la boisson).",
+    "id": "vin-vain-vingt.9"
+   },
+   {
+    "num": 10,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Les vignerons récoltent le raisin pour faire le ___.",
+    "o": [
+     "vin",
+     "vain",
+     "vingt"
+    ],
+    "a": 0,
+    "e": "La boisson : « vin ».",
+    "id": "vin-vain-vingt.10"
+   },
+   {
+    "num": 11,
+    "avance": false,
+    "statut": "a-relire",
+    "t": "tri",
+    "consigne": "vin ou vingt ?",
+    "c": [
+     "vin",
+     "vingt"
+    ],
+    "items": [
+     [
+      "… ans",
+      1
+     ],
+     [
+      "un verre de …",
+      0
+     ],
+     [
+      "… euros",
+      1
+     ],
+     [
+      "le … blanc",
+      0
+     ],
+     [
+      "… heures",
+      1
+     ],
+     [
+      "une bouteille de …",
+      0
+     ]
+    ],
+    "e": "« Vingt » = le nombre 20 ; « vin » = la boisson.",
+    "id": "vin-vain-vingt.11"
+   },
+   {
+    "num": 12,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "À chaque match, notre champion {vint>vainc} ses adversaires.",
+    "e": "Verbe « vaincre » au présent : « il vainc ».",
+    "id": "vin-vain-vingt.12"
+   },
+   {
+    "num": 13,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Le lendemain, il {vainc>vint} nous rendre visite.",
+    "e": "Verbe « venir » au passé simple : « il vint ».",
+    "id": "vin-vain-vingt.13"
+   },
+   {
+    "num": 14,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Ce n'est pas un ___ mot : il tient toujours ses promesses.",
+    "o": [
+     "vain",
+     "vin",
+     "vingt"
+    ],
+    "a": 0,
+    "e": "Une parole inutile, sans effet : « un vain mot ».",
+    "id": "vin-vain-vingt.14"
+   },
+   {
+    "num": 15,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ils ont bu deux verres de {vain>vin} au repas.",
+    "e": "La boisson : « vin ».",
+    "id": "vin-vain-vingt.15"
+   },
+   {
+    "num": 16,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "faute",
+    "s": "Ma tante a cherché en vain la bouteille de vin.",
+    "e": "Correct : « en vain » (pour rien) ; « vin » (la boisson).",
+    "id": "vin-vain-vingt.16"
+   },
+   {
+    "num": 17,
+    "avance": true,
+    "statut": "a-relire",
+    "t": "choix",
+    "s": "Chaque fois, notre équipe ___ ses adversaires.",
+    "o": [
+     "vainc",
+     "vint",
+     "vain"
+    ],
+    "a": 0,
+    "e": "Verbe « vaincre » au présent : « elle vainc ».",
+    "id": "vin-vain-vingt.17"
+   }
+  ],
+  "bref": "- **vin** : la boisson : un verre de **vin** ;\n- **vain** = inutile : un effort **vain**, chercher en **vain** ;\n- **vingt** : le nombre 20 : **vingt** ans."
  },
  {
   "id": "vingt-cent-mille",
