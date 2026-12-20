@@ -42,16 +42,6 @@ Puis ouvrir http://localhost:8000. (Selon le système, la commande peut s'appele
 
 Une erreur dans une règle, un exercice à proposer, une relecture ? Voir **[CONTRIBUTING.md](CONTRIBUTING.md)**. Pas besoin de savoir programmer : les règles sont de simples fichiers texte.
 
-## Site en ligne
-
-**https://plumedediderot.fr** (Cloudflare Pages, offre gratuite ; nom de domaine chez OVH).
-
-Pour republier après une modification :
-```bash
-python -I outils/publier.py
-```
-Le script reconstruit l'application, prépare le dossier `publication/` (uniquement les fichiers du site, sans les outils) et l'envoie sur Cloudflare Pages (projet `projet-plume`). Sur un nouvel ordinateur, il faut d'abord se connecter avec `npx wrangler login`.
-
 ## Référencement
 
 - **Adresses propres** : `/regles/a-a`, `/cours/accords`… (les anciens liens en `#/…` sont redirigés).
