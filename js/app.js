@@ -967,6 +967,84 @@
     afficher('<article class="fiche page-projet">' + PAGES.projet.html + "</article>", "projet");
   }
 
+  function vuePage(cle, onglet) {
+    afficher('<article class="fiche">' + PAGES[cle].html + "</article>", onglet);
+  }
+
+  /* --- Contact : le formulaire envoie le message au site (/api/message) --- */
+  function vueContact() {
+    afficher('<article class="fiche page-contact">' + PAGES.contact.html + "</article>", "projet");
+    var params = new URLSearchParams(location.search);
+    var f = app.querySelector("form.contact");
+    if (params.get("sujet") && f.sujet.querySelector('option[value="' + params.get("sujet").replace(/[^a-z]/g, "") + '"]')) f.sujet.value = params.get("sujet");
+    if (params.get("exercice")) {
+      f.page.value = params.get("exercice").slice(0, 120);
+      f.texte.value = "À propos de l'exercice " + f.page.value + " : ";
+    }
+  }
+
+  function envoyerMessage(f) {
+    var retour = f.querySelector(".contact-retour");
+    var bouton = f.querySelector('button[type="submit"]');
+    if (f.texte.value.trim().length < 5) { retour.textContent = "Écrivez d'abord votre message."; f.texte.focus(); return; }
+    if (f.contact.value && !f.contact.checkValidity()) { retour.textContent = "L'adresse courriel ne semble pas valide."; f.contact.focus(); return; }
+    bouton.disabled = true;
+    retour.className = "contact-retour";
+    retour.textContent = "Envoi en cours…";
+    var donnees = { sujet: f.sujet.value, texte: f.texte.value, contact: f.contact.value, site: f.site.value, page: f.page.value };
+    fetch("/api/message", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(donnees) })
+      .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
+      .then(function (r) {
+        if (!r.ok) throw new Error(r.message || "");
+        f.reset();
+        retour.className = "contact-retour ok";
+        retour.textContent = "Merci ! Votre message a bien été envoyé.";
+      })
+      .catch(function (e) {
+        retour.className = "contact-retour ko";
+        retour.textContent = (e && e.message ? e.message + " " : "Le message n'a pas pu être envoyé. ")
+          + "Vous pouvez aussi écrire à projet-plume@proton.me.";
+      })
+      .then(function () { bouton.disabled = false; });
+  }
+
+  /* --- Le site en chiffres : totaux anonymes lus sur /api/chiffres --- */
+  function vueChiffres() {
+    afficher('<article class="fiche page-chiffres">' + PAGES.chiffres.html + "</article>", "projet");
+    var zone = app.querySelector(".chiffres");
+    zone.innerHTML = '<p class="note">Chargement…</p>';
+    var nombre = function (n) { return Number(n || 0).toLocaleString("fr-FR"); };
+    fetch("/api/chiffres").then(function (r) { if (!r.ok) throw new Error(); return r.json(); }).then(function (d) {
+      var carte = function (titre, t) {
+        return '<div class="chiffre"><span class="chiffre-titre">' + titre + '</span><strong>' + nombre(t.reponses) + "</strong> exercices faits"
+          + '<span class="note">' + nombre(t.series) + " série" + (t.series > 1 ? "s" : "") + " d'exercices</span></div>";
+      };
+      // 30 jours complets (les jours sans exercice valent 0), pour une échelle de temps régulière.
+      var parJour = {};
+      d.jours.forEach(function (j) { parJour[j.jour] = j.reponses; });
+      d.jours = [];
+      for (var k = 29; k >= 0; k--) {
+        var jour = new Date(Date.now() - k * 86400000).toLocaleDateString("sv-SE", { timeZone: "Europe/Paris" });
+        d.jours.push({ jour: jour, reponses: parJour[jour] || 0 });
+      }
+      var max = Math.max.apply(null, [1].concat(d.jours.map(function (j) { return j.reponses; })));
+      var regles = d.regles.filter(function (r) { return REGLE_PAR_ID[r.id]; });
+      zone.innerHTML = '<div class="chiffres-cartes">' + carte("Aujourd'hui", d.aujourdhui) + carte("7 derniers jours", d.semaine)
+        + carte("30 derniers jours", d.mois) + carte("Depuis le début", d.total) + "</div>"
+        + (d.total.reponses ? "<h2>Exercices faits par jour (30 derniers jours)</h2>"
+          + '<div class="histogramme" role="img" aria-label="Nombre d\'exercices faits chaque jour">' + d.jours.map(function (j) {
+            return '<span title="' + esc(j.jour) + " : " + nombre(j.reponses) + '" style="height:' + (j.reponses ? Math.max(3, Math.round(j.reponses / max * 100)) : 0) + '%"></span>';
+          }).join("") + "</div>" : "")
+        + (regles.length ? "<h2>Les règles les plus travaillées (30 derniers jours)</h2><ol class=\"chiffres-regles\">" + regles.map(function (r) {
+            return '<li><a href="/regle/' + esc(r.id) + '">' + esc(REGLE_PAR_ID[r.id].titre) + "</a> : " + nombre(r.reponses) + " réponses, "
+              + Math.round(100 * r.justes / Math.max(1, r.reponses)) + " % de bonnes réponses</li>";
+          }).join("") + "</ol>" : "")
+        + (d.depuis ? '<p class="note">Comptage commencé le ' + esc(new Date(d.depuis + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" })) + ".</p>" : "");
+    }).catch(function () {
+      zone.innerHTML = '<p class="note">Les chiffres ne sont pas disponibles pour le moment (hors ligne ?).</p>';
+    });
+  }
+
   /* ---------- Sessions d'exercices ---------- */
   var session = null;
 
@@ -1314,6 +1392,10 @@
     var exo = q.exo;
     session.total++;
     if (juste) session.justes++;
+    // Compteur anonyme : nombre de réponses (et de bonnes réponses) par règle pendant la série.
+    var c = session.compteur || (session.compteur = {});
+    var cr = c[exo.regle.id] || (c[exo.regle.id] = [0, 0]);
+    cr[0]++; if (juste) cr[1]++;
 
     if (session.mode === "test" || session.mode === "bilan") {
       session.resultatsTest[exo.regle.id] = juste;
@@ -1370,7 +1452,8 @@
       + '<p class="explication">' + esc(exo.e) + "</p>"
       + creditSource(exo.src)
       + '<p class="num-exo">Règle « ' + esc(exo.regle.titre) + " » · exercice " + exo.num
-      + ' <span class="num-fichier">(contenu/regles/' + esc(exo.regle.id) + ".md)</span></p>"
+      + ' <span class="num-fichier">(contenu/regles/' + esc(exo.regle.id) + ".md)</span>"
+      + ' · <a href="/contact?sujet=erreur&amp;exercice=' + encodeURIComponent(exo.regle.id + "." + exo.num) + '">Signaler une erreur</a></p>'
       + blocRappel(exo)
       + '<button class="bouton principal" data-action="suivant">Continuer</button>';
     panneau.querySelector('[data-action="suivant"]').focus();
@@ -1525,8 +1608,23 @@
     return choisies.sort(function (a, b) { return REGLES.indexOf(a) - REGLES.indexOf(b); });
   }
 
+  /* Compteur anonyme d'utilisation : à la fin d'une série (ou quand on la quitte), le site envoie
+     seulement le type de série et, pour chaque règle, le nombre de réponses et de bonnes réponses.
+     Ni cookie, ni identifiant : impossible de savoir qui a fait quoi. Hors ligne, rien n'est envoyé. */
+  function envoyerCompteur(s, fini) {
+    if (!s || s.compteEnvoye || !s.compteur || !s.total || !/^https:/.test(location.protocol)) return;
+    s.compteEnvoye = true;
+    var corps = JSON.stringify({ mode: s.mode, fini: !!fini, regles: s.compteur });
+    try {
+      if (navigator.sendBeacon) navigator.sendBeacon("/api/stat", new Blob([corps], { type: "application/json" }));
+      else fetch("/api/stat", { method: "POST", body: corps, headers: { "Content-Type": "application/json" }, keepalive: true });
+    } catch (e) { /* sans gravité */ }
+  }
+  window.addEventListener("pagehide", function () { envoyerCompteur(session, false); });
+
   function vueBilan() {
     var s = session;
+    envoyerCompteur(s, true);
     var titres = { test: "Résultat du test", bilan: "Bilan du parcours", dictee: "Dictée terminée" };
     var html = '<section class="bilan"><h1>' + (titres[s.mode] || "Session terminée") + "</h1>"
       + '<p class="score">' + s.justes + " / " + s.total + (s.mode === "dictee" ? " phrases sans faute" : " bonnes réponses") + "</p>";
@@ -1611,6 +1709,7 @@
   /* ---------- Événements ---------- */
   app.addEventListener("submit", function (ev) {
     ev.preventDefault();
+    if (ev.target.getAttribute("data-action") === "envoyer-message") return envoyerMessage(ev.target);
     if (session && !session.repondu && ev.target.getAttribute("data-action") === "valider-saisie") validerSaisie();
     if (session && !session.repondu && ev.target.getAttribute("data-action") === "valider-dictee") validerDictee();
   });
@@ -1771,6 +1870,7 @@
   function router() {
     var chemin = decodeURIComponent(location.pathname).replace(/\.html$/, "");
     var parts = chemin.split("/").filter(Boolean);
+    envoyerCompteur(session, false);
     session = null;
     if (lectureVocale()) window.speechSynthesis.cancel();
     switch (parts[0]) {
@@ -1780,6 +1880,8 @@
       case "reviser": return vueReviser();
       case "progres": return vueProgres();
       case "projet": case "apropos": return vueProjet();
+      case "contact": return parts[1] === "merci" ? vuePage("merci", "projet") : parts[1] === "erreur" ? vuePage("erreurEnvoi", "projet") : vueContact();
+      case "chiffres": return vueChiffres();
       case "relecture": return vueRelecture(parts[1]);
       case "session":
         if (parts[1] === "categorie" || parts[1] === "sous") return demarrerSession(parts[1], parts[2]);

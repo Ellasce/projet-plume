@@ -1,0 +1,11 @@
+# Projet Plume — configuration Cloudflare Pages (lue par « npx wrangler pages deploy »)
+# Le site est construit dans publication/ ; les petits programmes côté serveur sont dans functions/.
+name = "projet-plume"
+pages_build_output_dir = "publication"
+compatibility_date = "2026-12-01"
+
+# Base de données D1 : compteur anonyme d'exercices et messages de la page Contact (outils/schema.sql).
+[[d1_databases]]
+binding = "DB"
+database_name = "plume"
+database_id = "b69ec830-960a-4666-afbd-4c3e429d45f3"

@@ -137,6 +137,14 @@ REGLES.forEach((r) => {
 // --- Pages de présentation ---
 page({ chemin: "/projet", titre: PAGES.projet.titre + " — le savoir libre, pour tous", description: PAGES.projet.description,
   contenu: '<article class="fiche page-projet">' + PAGES.projet.html + "</article>" });
+page({ chemin: "/contact", titre: PAGES.contact.titre + " — La Plume de Diderot", description: PAGES.contact.description,
+  contenu: '<article class="fiche page-contact">' + PAGES.contact.html + "</article>" });
+page({ chemin: "/contact/merci", titre: PAGES.merci.titre + " — La Plume de Diderot", description: PAGES.merci.description, indexable: false,
+  contenu: '<article class="fiche">' + PAGES.merci.html + "</article>" });
+page({ chemin: "/contact/erreur", titre: PAGES.erreurEnvoi.titre + " — La Plume de Diderot", description: PAGES.erreurEnvoi.description, indexable: false,
+  contenu: '<article class="fiche">' + PAGES.erreurEnvoi.html + "</article>" });
+page({ chemin: "/chiffres", titre: PAGES.chiffres.titre + " — La Plume de Diderot", description: PAGES.chiffres.description,
+  contenu: '<article class="fiche page-chiffres">' + PAGES.chiffres.html + "</article>" });
 page({ chemin: "/progres", titre: PAGES.progression.titre + " — La Plume de Diderot", description: PAGES.progression.description, indexable: false,
   contenu: '<section class="progres"><h1>Ma progression</h1>' + PAGES.progression.html + "</section>" });
 
@@ -157,7 +165,7 @@ ecrire("robots.txt", ["User-agent: *", "Disallow: /session/", "Disallow: /relect
 // l'application affiche ensuite la bonne vue. Toute autre adresse inconnue reçoit 404.html.
 const VUES_APPLI = ["/session/*", "/regle/:id/plus-loin", "/reviser", "/relecture", "/relecture/*", "/revisions",
   "/erreurs", "/test", "/dictee", "/bilan", "/apropos"];
-ecrire("_redirects", VUES_APPLI.map((v) => v + " /index.html 200").join("\n") + "\n");
+ecrire("_redirects", VUES_APPLI.map((v) => v + " / 200").join("\n") + "\n");
 
 // Page « introuvable » : le gabarit sans les scripts de l'application (sinon elle afficherait l'accueil).
 ecrire("404.html", gabarit

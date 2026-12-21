@@ -31,7 +31,7 @@ window.PLUME_PAGES = {
 <ul>
 <li><strong>Libre</strong> : le code du site et les cours sont publiés sous licences libres. Chacun peut les lire, les copier, les corriger et les réutiliser, y compris dans une classe ou une association.</li>
 <li><strong>Gratuit</strong> : tout est ouvert. Il n'y a ni abonnement, ni module payant, ni publicité.</li>
-<li><strong>Sans collecte de données</strong> : il n'y a pas de compte, pas de traceur, pas de statistiques de visite. Le site ne sait rien de vous.</li>
+<li><strong>Sans collecte de données personnelles</strong> : il n'y a pas de compte, pas de cookie, pas de traceur. Le site compte seulement, de façon anonyme, le nombre d'exercices faits (sans cookie ni identifiant), pour savoir quelles règles sont utiles : voir <a href="/chiffres">le site en chiffres</a>.</li>
 </ul>
 
 <h2>Pourquoi « Diderot » ?</h2>
@@ -47,11 +47,14 @@ window.PLUME_PAGES = {
 </ul>
 
 <h2>Vos données</h2>
-<p>Votre progression est enregistrée <strong>uniquement dans votre navigateur</strong>, sur votre appareil. Elle n'est jamais envoyée sur Internet. La page <a href="/progres">Ma progression</a> explique comment la conserver et la transférer d'un appareil à l'autre.</p>
+<p>Votre progression est enregistrée <strong>uniquement dans votre navigateur</strong>, sur votre appareil. Elle n'est jamais envoyée sur Internet. À la fin d'une série d'exercices, le site envoie seulement un total anonyme (par exemple « règle a / à : 11 réponses, dont 9 justes »), sans rien qui permette de savoir qui l'a fait. La page <a href="/progres">Ma progression</a> explique comment la conserver et la transférer d'un appareil à l'autre.</p>
 
 <h2>Comment ce projet a été fait</h2>
 <p>Le Projet Plume a été réalisé, faute de mieux, <strong>en grande partie avec une intelligence artificielle</strong> (Claude, d'Anthropic) : sans équipe ni moyens pour tout écrire à la main, c'était la seule façon de le faire exister. Les règles et les exercices sont vérifiés et relus, mais des erreurs peuvent rester.</p>
 <p><strong>Si quelqu'un souhaite reprendre le projet et tout refaire à la main, c'est bienvenu.</strong> Le code et les contenus sont libres : ils sont faits pour être copiés, corrigés et améliorés.</p>
+
+<h2>Nous écrire</h2>
+<p>Une erreur dans un exercice, une idée, un avis ? Tous les retours sont les bienvenus : passez par la page <a href="/contact">Contact</a> ou écrivez à <a href="mailto:projet-plume@proton.me">projet-plume@proton.me</a>.</p>
 
 <h2>Licences</h2>
 <ul>
@@ -91,5 +94,59 @@ window.PLUME_PAGES = {
 <li><strong>Installez le site comme une application</strong> (menu du navigateur, « Installer » ou « Ajouter à l'écran d'accueil ») : les données d'une application installée sont mieux protégées.</li>
 </ul>
 </div>`
+  },
+  contact: {
+    titre: "Contact",
+    description: "Une erreur, une idée, un avis sur La Plume de Diderot ? Écrivez-nous depuis le site ou par courriel.",
+    html: `<h1>Contact</h1>
+<div class="fiche-texte">
+<p>Une <strong>erreur</strong> dans un exercice, une règle mal expliquée, une <strong>idée</strong>, un <strong>avis</strong> sur le site ? Écrivez-nous : chaque message est lu, et les retours servent à améliorer le site.</p>
+</div>
+<form class="contact" method="post" action="/api/message" data-action="envoyer-message">
+<label for="contact-sujet">Sujet</label>
+<select id="contact-sujet" name="sujet">
+<option value="avis">Un avis sur le site</option>
+<option value="erreur">Une erreur dans un exercice ou une règle</option>
+<option value="idee">Une idée, une suggestion</option>
+<option value="autre">Autre chose</option>
+</select>
+<label for="contact-texte">Votre message</label>
+<textarea id="contact-texte" name="texte" rows="7" minlength="5" maxlength="5000" required></textarea>
+<label for="contact-adresse">Votre adresse courriel <span class="note">(facultatif : seulement si vous souhaitez une réponse)</span></label>
+<input id="contact-adresse" type="email" name="contact" maxlength="200" autocomplete="email">
+<div class="piege" aria-hidden="true"><label for="contact-site">Ne pas remplir ce champ</label><input id="contact-site" name="site" tabindex="-1" autocomplete="off"></div>
+<input type="hidden" name="page" value="">
+<p><button class="bouton principal" type="submit">Envoyer le message</button></p>
+<p class="contact-retour" role="status"></p>
+</form>
+<div class="fiche-texte">
+<h2>Par courriel</h2>
+<p>Vous pouvez aussi écrire directement à <a href="mailto:projet-plume@proton.me">projet-plume@proton.me</a>.</p>
+<h2>Vos données</h2>
+<p>Le message, et votre adresse si vous la donnez, sont conservés chez l'hébergeur du site (Cloudflare), uniquement pour vous lire et vous répondre. Votre adresse IP n'est pas enregistrée. Pour faire effacer un message, il suffit de le demander par courriel.</p>
+</div>`
+  },
+  merci: {
+    titre: "Message envoyé",
+    description: "Votre message a bien été envoyé.",
+    html: `<h1>Merci !</h1>
+<div class="fiche-texte"><p>Votre message a bien été envoyé. Si vous avez laissé votre adresse, nous vous répondrons.</p>
+<p><a class="bouton principal" href="/">Retour à l'accueil</a></p></div>`
+  },
+  erreurEnvoi: {
+    titre: "Message non envoyé",
+    description: "Le message n'a pas pu être envoyé.",
+    html: `<h1>Le message n'a pas pu être envoyé</h1>
+<div class="fiche-texte"><p>Il est peut-être vide, ou trop de messages arrivent en ce moment. Réessayez plus tard, ou écrivez directement à <a href="mailto:projet-plume@proton.me">projet-plume@proton.me</a>.</p>
+<p><a class="bouton principal" href="/contact">Revenir au formulaire</a></p></div>`
+  },
+  chiffres: {
+    titre: "Le site en chiffres",
+    description: "Combien d'exercices sont faits sur La Plume de Diderot : des totaux anonymes, mis à jour en continu.",
+    html: `<h1>Le site en chiffres</h1>
+<div class="fiche-texte">
+<p>Combien d'exercices sont faits sur le site ? Ces totaux sont <strong>anonymes</strong> : à la fin d'une série, le site envoie seulement le nombre de réponses par règle, sans cookie ni identifiant. Personne ne peut savoir qui a fait quoi.</p>
+</div>
+<div class="chiffres" aria-live="polite"><p class="note">Les chiffres s'affichent avec JavaScript activé.</p></div>`
   }
 };

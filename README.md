@@ -101,11 +101,14 @@ contenu/regles/*.md            ★ UNE RÈGLE PAR FICHIER TEXTE : fiche + exerci
 contenu/structure.js           organisation : thèmes, sous-thèmes, parcours conseillé, règles liées
 contenu/genere/regles.js       fichier construit pour l'application (ne pas modifier à la main)
 gabarit.html, css/, js/        l'application (gabarit des pages, styles, code)
-contenu/pages.js               textes des pages Accueil, Projet et Progression
+contenu/pages.js               textes des pages Accueil, Projet, Progression, Contact et Chiffres
 outils/generer_site.js         écrit les pages statiques, le sitemap et robots.txt dans publication/
 outils/servir.py               serveur local pour tester publication/
 outils/captures.js             captures d'écran du README (docs/captures/)
 sw.js, manifest.webmanifest    mode hors ligne et installation comme application
+functions/api/                 petits programmes côté serveur (Cloudflare) : compteur anonyme d'exercices, chiffres publics, messages de la page Contact
+outils/schema.sql              tables de la base D1 (totaux anonymes par jour et par règle, messages)
+outils/stats.py                lire les chiffres d'utilisation et les messages reçus
 docs/PROCEDURE-CREATION-REGLE.md   procédure de création et de relecture (document de référence)
 CLAUDE.md                      consignes pour Claude (renvoie vers la procédure)
 outils/construire.py           construit contenu/genere/regles.js à partir des .md (et vérifie leur format)
@@ -132,16 +135,6 @@ Le format des fichiers est expliqué dans [la procédure](docs/PROCEDURE-CREATIO
 ```
 
 Règle d'or : **chaque phrase ne doit avoir qu'une seule bonne réponse**, sans ambiguïté.
-
-## Relire et valider les exercices
-
-La page **Relecture** (adresse `…/relecture`, hors des menus) affiche chaque exercice avec sa réponse, son explication et sa source, avec les boutons **✔ Valider** et **✎ À corriger** et une zone de commentaire. Les décisions sont gardées dans le navigateur. On les exporte en fichier, puis :
-
-```bash
-python -I outils/appliquer_relectures.py relectures-….json
-```
-
-Dans les fichiers, un exercice validé porte un ✔ après son numéro, un exercice à corriger porte un ✎ et un commentaire. Pour que le site ne montre que les exercices validés, passer `SEULEMENT_VALIDES` à `true` en haut de `js/app.js`.
 
 ## Créer une nouvelle règle ou un nouveau thème
 
