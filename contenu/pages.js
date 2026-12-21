@@ -31,7 +31,7 @@ window.PLUME_PAGES = {
 <ul>
 <li><strong>Libre</strong> : le code du site et les cours sont publiés sous licences libres. Chacun peut les lire, les copier, les corriger et les réutiliser, y compris dans une classe ou une association.</li>
 <li><strong>Gratuit</strong> : tout est ouvert. Il n'y a ni abonnement, ni module payant, ni publicité.</li>
-<li><strong>Sans collecte de données personnelles</strong> : il n'y a pas de compte, pas de cookie, pas de traceur. Le site compte seulement, de façon anonyme, le nombre d'exercices faits (sans cookie ni identifiant), pour savoir quelles règles sont utiles : voir <a href="/chiffres">le site en chiffres</a>.</li>
+<li><strong>Sans collecte de données personnelles</strong> : il n'y a pas de compte, pas de cookie, pas de traceur. Le site compte seulement, de façon anonyme, le nombre de visites (avec l'outil de mesure de son hébergeur, Cloudflare, sans cookie) et le nombre d'exercices faits (sans identifiant), pour savoir quelles règles sont utiles : voir <a href="/chiffres">le site en chiffres</a>.</li>
 </ul>
 
 <h2>Pourquoi « Diderot » ?</h2>

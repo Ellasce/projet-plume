@@ -181,14 +181,15 @@ ecrire("404.html", gabarit
 
 // En-têtes de sécurité, lus par Cloudflare Pages.
 // - HSTS : le navigateur n'utilise plus que HTTPS ;
-// - CSP : seuls les scripts, styles et images du site lui-même sont autorisés
+// - CSP : seuls les scripts, styles et images du site lui-même sont autorisés, plus la mesure
+//   d'audience de Cloudflare (Web Analytics, sans cookie : static.cloudflareinsights.com)
 //   (style-src-attr : la jauge de progression règle sa largeur par un attribut style) ;
 // - le site ne peut pas être affiché dans le cadre d'un autre site ;
 // - caméra, micro, localisation… sont refusés (le site n'en a pas besoin).
 ecrire("_headers", [
   "/*",
   "  Strict-Transport-Security: max-age=31536000; includeSubDomains",
-  "  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests",
+  "  Content-Security-Policy: default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; manifest-src 'self'; worker-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests",
   "  X-Frame-Options: DENY",
   "  X-Content-Type-Options: nosniff",
   "  Referrer-Policy: strict-origin-when-cross-origin",
