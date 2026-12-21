@@ -153,7 +153,50 @@ ecrire("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="ht
   + pages.map((c) => "  <url><loc>" + site.url + (c === "/" ? "/" : c) + "</loc><lastmod>" + aujourdhui + "</lastmod></url>").join("\n") + "\n</urlset>\n");
 ecrire("robots.txt", ["User-agent: *", "Disallow: /session/", "Disallow: /relecture", "Disallow: /revisions", "Disallow: /erreurs", "Disallow: /test", "Disallow: /dictee", "Disallow: /bilan", "",
   "Sitemap: " + site.url + "/sitemap.xml", ""].join("\n"));
-// Toute adresse sans fichier (sessions d'exercices…) reçoit l'accueil ; l'application affiche la bonne vue.
-ecrire("_redirects", "/* /index.html 200\n");
+// Les vues de l'application sans fichier HTML (sessions d'exercices…) reçoivent l'accueil ;
+// l'application affiche ensuite la bonne vue. Toute autre adresse inconnue reçoit 404.html.
+const VUES_APPLI = ["/session/*", "/regle/:id/plus-loin", "/reviser", "/relecture", "/relecture/*", "/revisions",
+  "/erreurs", "/test", "/dictee", "/bilan", "/apropos"];
+ecrire("_redirects", VUES_APPLI.map((v) => v + " /index.html 200").join("\n") + "\n");
+
+// Page « introuvable » : le gabarit sans les scripts de l'application (sinon elle afficherait l'accueil).
+ecrire("404.html", gabarit
+  .replace(/\{\{TITRE\}\}/g, "Page introuvable — La Plume de Diderot")
+  .replace(/\{\{DESCRIPTION\}\}/g, "Cette page n'existe pas.")
+  .replace(/\{\{CANONIQUE\}\}/g, site.url + "/")
+  .replace("{{ROBOTS}}", "noindex, nofollow")
+  .replace(/\{\{IMAGE\}\}/g, site.url + "/img/og.png")
+  .replace("{{GITHUB}}", site.github ? ' · <a href="' + esc(site.github) + '" rel="noopener">Code source sur GitHub</a>' : "")
+  .replace("{{CONTENU}}", '<section class="fiche"><h1>Page introuvable</h1><p>Cette adresse ne correspond à aucune page du site.</p>'
+    + '<p><a class="bouton principal" href="/">Retour à l\'accueil</a> <a class="bouton" href="/regles">Toutes les règles</a></p></section>')
+  .replace(/\s*<!-- Règles assemblées[\s\S]*?<script src="\/js\/app.js"><\/script>/, ""));
+
+// En-têtes de sécurité, lus par Cloudflare Pages.
+// - HSTS : le navigateur n'utilise plus que HTTPS ;
+// - CSP : seuls les scripts, styles et images du site lui-même sont autorisés
+//   (style-src-attr : la jauge de progression règle sa largeur par un attribut style) ;
+// - le site ne peut pas être affiché dans le cadre d'un autre site ;
+// - caméra, micro, localisation… sont refusés (le site n'en a pas besoin).
+ecrire("_headers", [
+  "/*",
+  "  Strict-Transport-Security: max-age=31536000; includeSubDomains",
+  "  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests",
+  "  X-Frame-Options: DENY",
+  "  X-Content-Type-Options: nosniff",
+  "  Referrer-Policy: strict-origin-when-cross-origin",
+  "  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), bluetooth=(), serial=(), hid=()",
+  "  Cross-Origin-Opener-Policy: same-origin",
+  "",
+].join("\n"));
+
+// security.txt (RFC 9116) : où signaler une faille. La date d'expiration est repoussée à chaque construction.
+const expire = new Date(Date.now() + 365 * 24 * 3600 * 1000).toISOString().slice(0, 10) + "T00:00:00Z";
+ecrire(".well-known/security.txt", [
+  "Contact: mailto:" + (site.contact || "projet-plume@proton.me"),
+  "Expires: " + expire,
+  "Preferred-Languages: fr, en",
+  "Canonical: " + site.url + "/.well-known/security.txt",
+  "",
+].join("\n"));
 
 console.log(pages.length + " pages indexables (" + (pages.length + REGLES.length + 1) + " fichiers HTML), sitemap.xml, robots.txt → publication/");

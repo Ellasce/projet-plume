@@ -32,7 +32,7 @@ Niveau : collège.
 - peut-on dire « bien » à la place, ou parle-t-on de douleur ? → **mal** ;
 - peut-on dire « femelle » à la place ? → **mâle** ;
 - peut-on dire « coffre » à la place ? → **malle**.
-✔ Le lion **mâle** (la lionne est la femelle). ✘ ~~J'ai mâle à la tête~~ → J'ai ==mal== à la tête.
+✔ Le lion **mâle** (la lionne est la femelle). ~~J'ai mâle à la tête~~ → J'ai ==mal== à la tête.
 
 ## Pour aller plus loin
 

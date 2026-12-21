@@ -29,7 +29,7 @@ Niveau : collège.
 - **dès** veut dire **à partir de**, **depuis** : **dès** demain, **dès** six heures, **dès** que tu arrives.
 - **dés** est le pluriel de **dé** : lancer les **dés**, couper du jambon en **dés**, un **dé** à coudre.
 
-**Le test** : peut-on dire « à partir de » ? → **dès**. ✔ **Dès** demain (= à partir de demain). ✘ ~~dès pommes~~ → ==des== pommes.
+**Le test** : peut-on dire « à partir de » ? → **dès**. ✔ **Dès** demain (= à partir de demain). ~~dès pommes~~ → ==des== pommes.
 Parle-t-on du petit cube ou de l'objet de couture ? → **dé**, **dés**.
 
 ## Pour aller plus loin

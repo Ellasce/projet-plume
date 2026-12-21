@@ -34,7 +34,7 @@ Niveau : collège.
 - peut-on dire « papa » ? → **père** ;
 - peut-on dire « deux » ou « un lot de deux » ? → **paire** ;
 - peut-on dire « il perdait » ? → **perd**.
-✔ Une **paire** de gants (deux gants). ✘ ~~il paire ses clés~~ → il ==perd== ses clés.
+✔ Une **paire** de gants (deux gants). ~~il paire ses clés~~ → il ==perd== ses clés.
 
 ## Pour aller plus loin
 

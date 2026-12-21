@@ -36,7 +36,7 @@ Le son « **in** » s'écrit de plusieurs façons :
 **Le test** : je cherche un mot de la même famille, ou le féminin.
 - On entend **a** ? → **ain** : m**ain** → m**a**nuel, p**ain** → p**a**nier, s**ain** → s**a**nté.
 - On entend **e** ? → **ein** : pl**ein** → pl**ei**ne, p**ein**dre → p**ei**nture.
-- ✔ mat**in** → mat**in**al ; ✘ ~~plin~~ → ==plein== (pleine).
+- ✔ mat**in** → mat**in**al ; ~~plin~~ → ==plein== (pleine).
 
 ## Pour aller plus loin
 

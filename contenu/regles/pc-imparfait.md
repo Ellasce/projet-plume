@@ -38,7 +38,7 @@ Pour raconter au passé :
 
 **Le test** : est-ce le décor, une habitude (imparfait) ou un événement (passé composé) ?
 ✔ Nous **dînions** (en cours) quand le téléphone **a sonné** (événement).
-✘ ~~Chaque été, nous sommes partis à la mer~~ → Chaque été, nous ==partions== à la mer.
+~~Chaque été, nous sommes partis à la mer~~ → Chaque été, nous ==partions== à la mer.
 
 **Les mots repères** : soudain, tout à coup, un jour → passé composé ; autrefois, chaque jour, d'habitude → imparfait.
 

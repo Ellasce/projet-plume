@@ -32,7 +32,7 @@ Le son « **o** » s'écrit le plus souvent :
 
 **Le test** : où est le son dans le mot ?
 - **À la fin** d'un nom masculin, pensez à **eau** : ✔ un bat**eau**, un rid**eau**.
-- **Au début ou au milieu**, jamais **eau** dans les mots courants : ✘ ~~cheaussure~~ → ==chaussure==.
+- **Au début ou au milieu**, jamais **eau** dans les mots courants : ~~cheaussure~~ → ==chaussure==.
 
 **Le pluriel** : les noms en **-eau** prennent un **x** : des bat**eaux**, des chap**eaux**.
 

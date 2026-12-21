@@ -33,7 +33,7 @@ Le son « **è** » s'écrit de plusieurs façons :
 - **et**, à la fin des noms masculins : jou**et**, poul**et**, bonn**et**, bouqu**et** ;
 - **è** : p**è**re, m**è**re, cr**è**me ; **ê** : f**ê**te, t**ê**te, for**ê**t.
 
-**Le test** : pour la fin d'un nom masculin, je pense à **-et** et je cherche un mot de la même famille. ✔ jou**et** → jou**er** ; ✘ ~~bonnai~~ → ==bonnet==.
+**Le test** : pour la fin d'un nom masculin, je pense à **-et** et je cherche un mot de la même famille. ✔ jou**et** → jou**er** ; ~~bonnai~~ → ==bonnet==.
 
 **Le piège** : devant deux consonnes, le **e** se prononce « è » sans accent : p**e**lle, t**e**rre, b**e**lle.
 

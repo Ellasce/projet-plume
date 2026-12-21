@@ -36,7 +36,7 @@ Devant **m, b, p**, le n devient **m** : ch**am**bre, c**am**per, t**em**pête, 
 - le préfixe **en-** ou **em-** au début d'un verbe : **en**lever, **en**fermer, **em**porter ;
 - les adverbes en **-ment** : lent**ement**, douc**ement**.
 
-**Le test** : je cherche un mot de la même famille. ✔ v**en**t → v**en**teux ; ✘ ~~vant~~ → ==vent==.
+**Le test** : je cherche un mot de la même famille. ✔ v**en**t → v**en**teux ; ~~vant~~ → ==vent==.
 
 ## Pour aller plus loin
 

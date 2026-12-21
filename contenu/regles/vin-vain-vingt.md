@@ -34,7 +34,7 @@ Niveau : collège.
 - peut-on écrire « 20 » ? → **vingt** ;
 - peut-on dire « inutile » ou « pour rien » ? → **vain** ;
 - parle-t-on de la boisson ? → **vin**.
-✔ Il a **vingt** ans (= 20 ans). ✘ ~~en vin~~ → en ==vain==.
+✔ Il a **vingt** ans (= 20 ans). ~~en vin~~ → en ==vain==.
 
 ## Pour aller plus loin
 

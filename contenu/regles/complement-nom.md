@@ -33,7 +33,7 @@ Le nom complément se met au **pluriel** ou au **singulier** selon le **sens** :
 
 **Le test** : je me demande « combien ? ». ✔ Un collier de **perles** : plusieurs perles. ✔ Une robe de **soie** : de la soie, on ne la compte pas.
 
-**Le piège** : le premier nom peut être au pluriel sans changer le complément : des pots de **confiture**, des chiens de **chasse**. ✘ ~~des pots de confitures~~ → des pots de ==confiture==.
+**Le piège** : le premier nom peut être au pluriel sans changer le complément : des pots de **confiture**, des chiens de **chasse**. ~~des pots de confitures~~ → des pots de ==confiture==.
 
 ## Pour aller plus loin
 

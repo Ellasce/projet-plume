@@ -34,7 +34,7 @@ Un **mot de liaison** relie deux idées et dit **quel lien** les unit :
 
 **Le test** : je pose la question entre les deux idées. « Pourquoi ? » → cause. « Et alors ? » → conséquence. « Et pourtant ? » → opposition.
 
-**Les pièges d'orthographe** : ✘ ~~il est fatigué, dont il dort~~ → il est fatigué, ==donc== il dort ; ✘ ~~en faite~~ → ==en effet==.
+**Les pièges d'orthographe** : ~~il est fatigué, dont il dort~~ → il est fatigué, ==donc== il dort ; ~~en faite~~ → ==en effet==.
 
 ## Pour aller plus loin
 
