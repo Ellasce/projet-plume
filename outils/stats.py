@@ -63,7 +63,7 @@ def chiffres():
                      "AND jour >= date('now','-29 days') GROUP BY cle ORDER BY s DESC"):
         print("  %-12s %5d séries, dont %d finies" % (l["m"], l["s"], l["f"]))
     n = requete("SELECT COUNT(*) AS n FROM messages WHERE lu = 0")[0]["n"]
-    print("\nMessages non lus : %d%s\n" % (n, "  →  python -I outils/stats.py messages" if n else ""))
+    print("\nMessages non lus : %d%s\n" % (n, "  →  double-cliquez sur « Lire les messages.bat »" if n else ""))
 
 
 def messages(tous):
