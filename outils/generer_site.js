@@ -155,6 +155,7 @@ function copier(src, dest = src) {
   fs.cpSync(de, vers, { recursive: true });
 }
 ["css", "js", "img", "contenu/genere", "contenu/structure.js", "contenu/pages.js", "sw.js", "manifest.webmanifest", "COPYING"].forEach((f) => copier(f));
+copier("img/favicon.ico", "favicon.ico"); // Google et les navigateurs le cherchent à la racine
 
 const aujourdhui = new Date().toISOString().slice(0, 10);
 ecrire("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
