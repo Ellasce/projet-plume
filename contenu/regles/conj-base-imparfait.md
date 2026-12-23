@@ -84,3 +84,23 @@ Seule exception : **être** → j'**étais**.
    Pièges : payez, payais
    Pourquoi : « payer » à l'imparfait de l'indicatif : je payais, tu payais, il payait, nous payions, vous payiez, ils payaient.
    Source : Verbiste
+
+14. choisir · tu · imparfait → choisissais
+   Pièges : choisisais, choisissait
+   Source : Verbiste
+
+15. aller · vous · imparfait → alliez
+   Pièges : allez, alliiez
+   Source : Verbiste
+
+16. vouloir · je · imparfait → voulais
+   Pièges : voulait, voudrais
+   Source : Verbiste
+
+17. lancer · nous · imparfait → lancions
+   Pièges : lançions, lancons
+   Source : Verbiste
+
+18. nager · ils · imparfait → nageaient
+   Pièges : nagaient, nageait
+   Source : Verbiste

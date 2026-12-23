@@ -44,14 +44,16 @@
   }
 
   // Cartes des mots à distinguer : [mot, sens, exemple]
+  // Espaces insécables : un guillemet ou un point d'interrogation ne passe pas seul à la ligne.
+  function lier(t) { return esc(t).replace(/« /g, "«\u00a0").replace(/ ([»?!:;])/g, "\u00a0$1"); }
   function rendreCartes(cartes) {
     if (!cartes || !cartes.length) return "";
     // Même taille pour toutes les cartes d'une fiche, d'après le mot le plus long.
     var max = Math.max.apply(null, cartes.map(function (c) { return c[0].length; }));
     var taille = max <= 3 ? "" : max <= 6 ? " moyen" : " long";
     return '<ul class="cartes n' + cartes.length + '">' + cartes.map(function (c) {
-      return '<li><strong class="lettre' + taille + '">' + esc(c[0]) + '</strong><span class="carte-sens">' + esc(c[1]) + '</span><span class="carte-exemple">'
-        + esc(c[2]).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>") + "</span></li>";
+      return '<li><strong class="lettre' + taille + '">' + esc(c[0]) + '</strong><span class="carte-sens">' + lier(c[1]) + '</span><span class="carte-exemple">'
+        + lier(c[2]).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>") + "</span></li>";
     }).join("") + "</ul>";
   }
   function pli(titre, contenu) {

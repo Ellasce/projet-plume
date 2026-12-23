@@ -28,9 +28,11 @@ window.PLUME_STRUCTURE = {
       description: "Des mots qui se prononcent pareil mais ne s'écrivent pas pareil.",
       sous: [
         { id: "homophones-classiques", titre: "Les classiques",
-          regles: ["a-a", "et-est", "on-ont", "son-sont", "ou-ou", "la-la", "leur-leurs", "peu-peut", "ca-sa", "mes-mais-met", "pres-pret", "ma-m-a", "cet-cette", "a-as-es-est", "or-cour-verre", "soi-soit-fois", "des-des-des", "mal-male-malle", "vin-vain-vingt", "pere-paire-pair"] },
+          regles: ["a-a", "et-est", "on-ont", "son-sont", "ou-ou", "la-la", "leur-leurs", "peu-peut", "ca-sa", "mes-mais-met", "pres-pret", "ma-m-a", "cet-cette", "a-as-es-est", "or-cour-verre", "soi-soit-fois", "des-des-des", "mal-male-malle", "vin-vain-vingt", "pere-paire-pair", "mer-mere-maire", "saut-seau-sot"] },
+        { id: "homophones-noms", titre: "Noms et mots courants",
+          regles: ["voie-voix-voit", "point-poing", "pois-poids", "champ-chant", "mot-maux", "fin-faim", "cou-coup-cout", "pain-pin-peint", "ancre-encre", "tante-tente", "air-aire-ere", "balade-ballade", "chene-chaine", "sain-saint-sein", "reine-renne-rene", "selle-sel-celle", "amande-amende", "auteur-hauteur", "raisonner-resonner", "cession-session", "acquis-acquit"] },
         { id: "homophones-grammaticaux", titre: "Homophones grammaticaux",
-          regles: ["infinitif-participe", "e-er-ez-ait", "ce-se-ces-ses", "quel-quelle-qu-elle", "futur-conditionnel", "quelque-quel-que", "quand-quant", "plutot-plus-tot", "sais-sait", "ai-ais", "si-s-y", "ni-n-y", "sans-s-en", "ce-ceux", "parce-que", "notre-notre", "quoique", "davantage", "homophones-rares", "dans-tant", "sitot-bientot"] }
+          regles: ["infinitif-participe", "e-er-ez-ait", "ce-se-ces-ses", "quel-quelle-qu-elle", "futur-conditionnel", "quelque-quel-que", "quand-quant", "plutot-plus-tot", "sais-sait", "ai-ais", "si-s-y", "ni-n-y", "sans-s-en", "ce-ceux", "parce-que", "notre-notre", "quoique", "davantage", "homophones-rares", "dans-tant", "sitot-bientot", "qui-l-qu-il", "autant-au-temps", "entrain-en-train", "surtout-sur-tout"] }
       ]
     },
     {
@@ -44,7 +46,7 @@ window.PLUME_STRUCTURE = {
         { id: "participe-passe", titre: "Participe passé",
           regles: ["pp-etre-avoir", "pp-cod-avant", "pp-pronominaux", "pp-infinitif", "pp-couter-valoir", "pp-cas-difficiles", "pp-seul", "passif"] },
         { id: "autres-accords", titre: "Autres accords",
-          regles: ["tout", "vingt-cent-mille", "couleurs", "demi-nu", "accords-sujet-delicats", "participe-present-adjectif", "meme", "accord-on-vous", "adjectif-adverbe", "aucun-nul", "participes-invariables", "sujets-coordonnes", "tel-tel-que", "accord-possible", "adjectifs-composes", "noms-collectifs", "noms-double-genre", "quelque-chose-personne", "millier-ordinaux", "pluriel-etrangers", "complement-nom"] }
+          regles: ["tout", "vingt-cent-mille", "couleurs", "demi-nu", "accords-sujet-delicats", "participe-present-adjectif", "meme", "accord-on-vous", "adjectif-adverbe", "aucun-nul", "participes-invariables", "sujets-coordonnes", "tel-tel-que", "accord-possible", "adjectifs-composes", "noms-collectifs", "noms-double-genre", "quelque-chose-personne", "millier-ordinaux", "pluriel-etrangers", "complement-nom", "pluriel-adjectifs-al", "feminin-metiers"] }
       ]
     },
     {
@@ -54,13 +56,13 @@ window.PLUME_STRUCTURE = {
       description: "Les trois groupes, les formes des verbes et le choix du mode.",
       sous: [
         { id: "bases-conjugaison", titre: "Les bases : les trois groupes",
-          regles: ["conj-groupes", "conj-base-present", "tu-s", "verbes-cer-ger", "conj-base-imparfait", "conj-base-futur"] },
+          regles: ["conj-groupes", "conj-base-present", "tu-s", "verbes-cer-ger", "conj-base-imparfait", "conj-base-futur", "conj-base-conditionnel", "conj-base-passe-simple", "etre-avoir-temps"] },
         { id: "temps-composes", titre: "Temps composés",
           regles: ["pc-auxiliaire", "pronominaux-conj", "pp-terminaison", "pqp-futur-anterieur", "conditionnel-passe", "subjonctif-passe"] },
         { id: "formes-verbes", titre: "Formes pièges",
           regles: ["conj-present", "conj-futur", "conj-subjonctif", "conj-imperatif", "imperatif-pronoms", "ier-yer-gner", "conj-passe-simple", "subjonctif-imparfait", "conj-participe", "indre-soudre", "verbes-defectifs"] },
         { id: "choisir-mode", titre: "Choisir le mode",
-          regles: ["pc-imparfait", "imparfait-passe-simple", "modes-conjonctions", "concordance-temps"] }
+          regles: ["pc-imparfait", "imparfait-passe-simple", "modes-conjonctions", "concordance-temps", "si-hypothese", "gerondif"] }
       ]
     },
     {
@@ -70,9 +72,9 @@ window.PLUME_STRUCTURE = {
       description: "L'orthographe des mots eux-mêmes : lettres doubles, accents, terminaisons.",
       sous: [
         { id: "lettres", titre: "Lettres et accents",
-          regles: ["consonnes-doubles", "m-devant-mbp", "son-s", "son-g-j", "son-k", "son-f", "son-an", "son-in", "son-o", "son-e", "trema", "prefixes-in", "accents", "accent-circonflexe", "rectifications-1990", "du-du", "mots-invariables", "mots-difficiles"] },
+          regles: ["consonnes-doubles", "m-devant-mbp", "son-s", "son-g-j", "son-k", "son-f", "son-an", "son-in", "son-o", "son-e", "son-eu", "son-z", "lettre-h", "lettre-y", "ex-exc-exh", "trema", "prefixes-in", "accents", "accent-circonflexe", "rectifications-1990", "du-du", "mots-invariables", "mots-difficiles"] },
         { id: "terminaisons", titre: "Terminaisons",
-          regles: ["noms-ee-te", "noms-ie-ue", "oir-oire", "eur-eure", "ail-aille", "lettres-muettes", "tion-sion", "amment-emment", "ance-ence"] },
+          regles: ["noms-ee-te", "noms-ie-ue", "oir-oire", "eur-eure", "ail-aille", "lettres-muettes", "tion-sion", "adverbes-ment", "amment-emment", "ance-ence", "cien-tien-sien", "cieux-tieux", "ciel-tiel"] },
         { id: "majuscules-traits", titre: "Majuscules et trait d'union",
           regles: ["majuscules", "majuscules-accentuees", "trait-union", "elision"] }
       ]
@@ -84,11 +86,11 @@ window.PLUME_STRUCTURE = {
       description: "Comprendre la phrase pour bien écrire : sujet, compléments, pronoms.",
       sous: [
         { id: "fonctions", titre: "Les compléments",
-          regles: ["classes-mots", "cod-coi", "en-y", "constructions-verbes", "prepositions"] },
+          regles: ["classes-mots", "cod-coi", "en-y", "constructions-verbes", "prepositions", "de-du-des"] },
         { id: "pronoms-relatifs", titre: "Pronoms relatifs",
           regles: ["dont-que", "pronoms-relatifs", "subordonnees"] },
         { id: "phrase", titre: "La phrase",
-          regles: ["negation-ne", "interrogation-indirecte", "discours-indirect", "virgule", "deux-points", "points-suspension", "guillemets", "espaces-ponctuation"] }
+          regles: ["negation-ne", "ponctuation-fin", "question-inversion", "interrogation-indirecte", "discours-indirect", "virgule", "deux-points", "points-suspension", "guillemets", "espaces-ponctuation"] }
       ]
     },
     {
@@ -98,7 +100,7 @@ window.PLUME_STRUCTURE = {
       description: "Les tournures fautives et les mots qu'on confond.",
       sous: [
         { id: "usage", titre: "Usage et vocabulaire",
-          regles: ["constructions-fautives", "pleonasmes", "barbarismes", "anglicismes", "paronymes", "paronymes-2", "genre-noms", "voir-voire", "cense-sense", "registres-langue", "mots-liaison"] },
+          regles: ["constructions-fautives", "pleonasmes", "barbarismes", "anglicismes", "paronymes", "paronymes-2", "genre-noms", "voir-voire", "cense-sense", "registres-langue", "mots-liaison", "meilleur-mieux", "amener-apporter"] },
         { id: "ecrits-professionnels", titre: "Écrits professionnels",
           regles: ["ecrits-pro", "tournures-critiquees", "abreviations", "dates-nombres"] }
       ]
@@ -109,17 +111,62 @@ window.PLUME_STRUCTURE = {
   // les valide d'emblée pour ceux qui les maîtrisent.
   parcours: [
     "a-a", "et-est", "on-ont", "son-sont", "ou-ou", "la-la", "leur-leurs", "peu-peut",
-    "ca-sa", "sais-sait", "mes-mais-met", "pres-pret", "ma-m-a", "cet-cette", "a-as-es-est", "accord-gn", "attribut-sujet", "accord-sujet-verbe", "pluriel-noms", "feminin", "chaque-chacun", "tu-s", "verbes-cer-ger", "pc-auxiliaire", "pc-imparfait", "pronominaux-conj", "pp-terminaison", "classes-mots", "cod-coi", "consonnes-doubles", "m-devant-mbp", "son-s", "son-g-j", "son-k", "son-f", "son-an", "son-in", "son-o", "son-e", "ail-aille", "trema", "or-cour-verre", "dans-tant", "soi-soit-fois", "des-des-des", "mal-male-malle", "vin-vain-vingt", "pere-paire-pair", "noms-ee-te", "noms-ie-ue", "oir-oire", "eur-eure", "lettres-muettes", "tion-sion", "mots-invariables", "mots-liaison", "accents",
-    "conj-groupes", "conj-base-present", "conj-base-imparfait", "conj-base-futur", "e-er-ez-ait", "pqp-futur-anterieur", "imparfait-passe-simple", "en-y", "majuscules-accentuees",
-    "infinitif-participe", "ce-se-ces-ses", "si-s-y", "ni-n-y", "sans-s-en", "ce-ceux", "quel-quelle-qu-elle", "pp-etre-avoir",
+    "ca-sa", "sais-sait", "mes-mais-met", "pres-pret", "ma-m-a", "cet-cette", "a-as-es-est", "accord-gn", "attribut-sujet", "accord-sujet-verbe", "pluriel-noms", "feminin", "chaque-chacun", "tu-s", "verbes-cer-ger", "pc-auxiliaire", "pc-imparfait", "pronominaux-conj", "pp-terminaison", "classes-mots", "cod-coi", "consonnes-doubles", "m-devant-mbp", "son-s", "son-g-j", "son-k", "son-f", "son-an", "son-in", "son-o", "son-e", "son-eu", "son-z", "lettre-h", "lettre-y", "ail-aille", "trema", "or-cour-verre", "dans-tant", "soi-soit-fois", "des-des-des", "mal-male-malle", "vin-vain-vingt", "pere-paire-pair", "mer-mere-maire", "saut-seau-sot", "voie-voix-voit", "point-poing", "pois-poids", "champ-chant", "mot-maux", "fin-faim", "cou-coup-cout", "pain-pin-peint", "ancre-encre", "tante-tente", "air-aire-ere", "chene-chaine", "reine-renne-rene", "selle-sel-celle", "auteur-hauteur", "cien-tien-sien", "noms-ee-te", "noms-ie-ue", "oir-oire", "eur-eure", "lettres-muettes", "tion-sion", "adverbes-ment", "mots-invariables", "mots-liaison", "meilleur-mieux", "accents",
+    "conj-groupes", "conj-base-present", "conj-base-imparfait", "conj-base-futur", "conj-base-conditionnel", "etre-avoir-temps", "e-er-ez-ait", "pqp-futur-anterieur", "conj-base-passe-simple", "imparfait-passe-simple", "en-y", "majuscules-accentuees", "ponctuation-fin", "question-inversion", "de-du-des",
+    "infinitif-participe", "ce-se-ces-ses", "si-s-y", "ni-n-y", "sans-s-en", "ce-ceux", "qui-l-qu-il", "quel-quelle-qu-elle", "pp-etre-avoir",
     "conj-present", "indre-soudre", "futur-conditionnel", "conj-futur", "pp-cod-avant",
-    "tout", "noms-composes", "meme", "accord-on-vous", "adjectif-adverbe", "aucun-nul", "quelque-chose-personne", "pp-seul", "passif", "prepositions", "deux-points", "ier-yer-gner", "conj-imperatif", "imperatif-pronoms", "vingt-cent-mille", "millier-ordinaux", "complement-nom", "couleurs", "demi-nu", "amment-emment", "ance-ence", "dont-que", "cest-ce-sont", "negation-ne", "trait-union", "elision", "prefixes-in", "majuscules", "conditionnel-passe", "ai-ais", "du-du", "parce-que", "notre-notre", "interrogation-indirecte", "mots-difficiles", "pronoms-relatifs", "subordonnees", "discours-indirect", "virgule", "points-suspension", "guillemets", "registres-langue", "concordance-temps", "constructions-verbes", "conj-subjonctif", "subjonctif-passe",
+    "tout", "noms-composes", "meme", "accord-on-vous", "adjectif-adverbe", "aucun-nul", "quelque-chose-personne", "pp-seul", "passif", "prepositions", "deux-points", "ier-yer-gner", "conj-imperatif", "imperatif-pronoms", "vingt-cent-mille", "millier-ordinaux", "complement-nom", "couleurs", "demi-nu", "amment-emment", "ance-ence", "dont-que", "cest-ce-sont", "negation-ne", "trait-union", "elision", "prefixes-in", "majuscules", "conditionnel-passe", "ai-ais", "du-du", "parce-que", "notre-notre", "interrogation-indirecte", "mots-difficiles", "pronoms-relatifs", "subordonnees", "discours-indirect", "virgule", "points-suspension", "guillemets", "registres-langue", "concordance-temps", "si-hypothese", "gerondif", "constructions-verbes", "pluriel-adjectifs-al", "feminin-metiers", "cieux-tieux", "ciel-tiel", "ex-exc-exh", "conj-subjonctif", "subjonctif-passe",
     "accords-sujet-delicats", "modes-conjonctions", "pp-pronominaux", "quelque-quel-que",
-    "quand-quant", "plutot-plus-tot", "sitot-bientot", "quoique", "davantage", "voir-voire", "cense-sense", "participe-present-adjectif", "pp-infinitif", "conj-participe", "conj-passe-simple",
-    "constructions-fautives", "paronymes", "pp-couter-valoir", "participes-invariables", "sujets-coordonnes", "subjonctif-imparfait", "genre-noms", "paronymes-2", "tel-tel-que", "pleonasmes", "accord-possible", "pp-cas-difficiles", "adjectifs-composes", "tournures-critiquees", "anglicismes", "barbarismes", "ecrits-pro", "noms-collectifs", "accent-circonflexe", "homophones-rares", "noms-double-genre", "abreviations", "dates-nombres", "verbes-defectifs", "rectifications-1990", "espaces-ponctuation", "pluriel-etrangers"
+    "quand-quant", "plutot-plus-tot", "sitot-bientot", "quoique", "davantage", "voir-voire", "cense-sense", "autant-au-temps", "entrain-en-train", "surtout-sur-tout", "balade-ballade", "sain-saint-sein", "raisonner-resonner", "amande-amende", "amener-apporter", "participe-present-adjectif", "pp-infinitif", "conj-participe", "conj-passe-simple",
+    "constructions-fautives", "paronymes", "pp-couter-valoir", "participes-invariables", "sujets-coordonnes", "subjonctif-imparfait", "genre-noms", "paronymes-2", "tel-tel-que", "pleonasmes", "accord-possible", "pp-cas-difficiles", "adjectifs-composes", "tournures-critiquees", "anglicismes", "barbarismes", "ecrits-pro", "noms-collectifs", "accent-circonflexe", "homophones-rares", "cession-session", "acquis-acquit", "noms-double-genre", "abreviations", "dates-nombres", "verbes-defectifs", "rectifications-1990", "espaces-ponctuation", "pluriel-etrangers"
   ],
 
   liens: {
+    "voie-voix-voit": ["homophones-rares"],
+    "point-poing": ["negation-ne"],
+    "pois-poids": ["champ-chant"],
+    "mot-maux": ["mal-male-malle", "pluriel-noms"],
+    "fin-faim": ["son-in", "vin-vain-vingt"],
+    "cou-coup-cout": ["accent-circonflexe"],
+    "pain-pin-peint": ["son-in", "indre-soudre"],
+    "ancre-encre": ["son-an", "tante-tente"],
+    "air-aire-ere": ["son-e", "pere-paire-pair"],
+    "balade-ballade": ["consonnes-doubles"],
+    "chene-chaine": ["accent-circonflexe", "son-e"],
+    "sain-saint-sein": ["son-in", "majuscules"],
+    "reine-renne-rene": ["son-e"],
+    "selle-sel-celle": ["ce-ceux", "ca-sa"],
+    "amande-amende": ["son-an"],
+    "auteur-hauteur": ["lettre-h", "feminin-metiers"],
+    "raisonner-resonner": ["paronymes"],
+    "cession-session": ["paronymes", "acquis-acquit"],
+    "acquis-acquit": ["conj-participe"],
+    "autant-au-temps": ["dans-tant"],
+    "entrain-en-train": ["dans-tant"],
+    "surtout-sur-tout": ["tout", "sitot-bientot"],
+    "son-z": ["son-s"],
+    "lettre-y": ["lettre-h"],
+    "cien-tien-sien": ["tion-sion", "feminin"],
+    "cieux-tieux": ["ciel-tiel", "tion-sion"],
+    "ex-exc-exh": ["accents"],
+    "pluriel-adjectifs-al": ["pluriel-noms", "accord-gn"],
+    "feminin-metiers": ["feminin"],
+    "conj-base-conditionnel": ["conj-base-futur", "futur-conditionnel"],
+    "etre-avoir-temps": ["a-as-es-est", "conj-subjonctif"],
+    "gerondif": ["participe-present-adjectif"],
+    "si-hypothese": ["conditionnel-passe", "concordance-temps"],
+    "question-inversion": ["trait-union", "interrogation-indirecte"],
+    "de-du-des": ["negation-ne", "du-du"],
+    "ponctuation-fin": ["majuscules", "points-suspension"],
+    "amener-apporter": ["paronymes"],
+    "qui-l-qu-il": ["quel-quelle-qu-elle", "pronoms-relatifs", "la-la"],
+    "mer-mere-maire": ["pere-paire-pair", "homophones-rares"],
+    "saut-seau-sot": ["son-o", "homophones-rares"],
+    "son-eu": ["ail-aille", "son-k"],
+    "lettre-h": ["son-f", "mots-difficiles"],
+    "adverbes-ment": ["amment-emment", "adjectif-adverbe"],
+    "meilleur-mieux": ["adjectif-adverbe", "constructions-fautives"],
+    "conj-base-passe-simple": ["conj-passe-simple", "imparfait-passe-simple"],
     "son-an": ["m-devant-mbp", "amment-emment", "ance-ence"],
     "son-in": ["m-devant-mbp", "son-an"],
     "son-o": ["accent-circonflexe", "pluriel-noms"],
@@ -258,6 +305,22 @@ window.PLUME_STRUCTURE = {
   // Mots tapés dans la recherche qui ne figurent pas dans le titre ni le résumé
   // de la règle (fautes courantes comprises). Expressions séparées par « ; ».
   motsCles: {
+    "point-poing": "poing final ; main fermée",
+    "si-hypothese": "si j'aurais ; si + conditionnel ; si j'avais",
+    "question-inversion": "a-t-il ; y a-t-il ; tiret",
+    "de-du-des": "partitif ; articles",
+    "entrain-en-train": "entrain de",
+    "conj-base-conditionnel": "conditionnel présent",
+    "etre-avoir-temps": "conjuguer être ; conjuguer avoir ; auxiliaire",
+    "gerondif": "en mangeant ; participe présent",
+    "amener-apporter": "emmener ; emporter ; ramener ; rapporter",
+    "ponctuation-fin": "point d'interrogation ; point d'exclamation",
+    "feminin-metiers": "féminisation ; autrice ; professeure ; cheffe",
+    "qui-l-qu-il": "qui il ; qu'il ou qui l ; qu'ils",
+    "meilleur-mieux": "plus bon ; plus bien ; plus mieux ; comparatif",
+    "son-eu": "accueil ; acceuil ; cueillir ; oeuf ; soeur ; oeil ; coeur",
+    "lettre-h": "rythme ; théâtre ; h muet",
+    "adverbes-ment": "vraiment ; gentiment ; adverbe",
     "a-a": "accent sur le a",
     "e-er-ez-ait": "er ou é ; é ou er ; ez ou er ; terminaison en é",
     "infinitif-participe": "er ou é ; é ou er",

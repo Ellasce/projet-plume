@@ -90,3 +90,23 @@ Résumé : Conclu sans s mais inclus avec s : la terminaison muette.
    Pièges : luit
    Pourquoi : « luire » au participe passé (masculin singulier) : participe passé : lui.
    Source : Verbiste
+
+15. mettre · — · participe passé → mis
+   Pièges : mit, mettu
+   Source : Verbiste
+
+16. vivre · — · participe passé → vécu
+   Pièges : vivu, vécut
+   Source : Verbiste
+
+17. ouvrir · — · participe passé → ouvert
+   Pièges : ouvri, ouvers
+   Source : Verbiste
+
+18. recevoir · — · participe passé → reçu
+   Pièges : recu, reçut
+   Source : Verbiste
+
+19. craindre · — · participe passé → craint
+   Pièges : craindu, crains
+   Source : Verbiste

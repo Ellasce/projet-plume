@@ -97,3 +97,23 @@ Le futur et le conditionnel se forment sur le **même radical**. Seule la termin
    Pièges : accueillirai, accueillerais
    Pourquoi : « accueillir » au futur simple : j'accueillerai, tu accueilleras, il accueillera, nous accueillerons, vous accueillerez, ils accueilleront.
    Source : Verbiste
+
+16. jeter · je · conditionnel présent → jetterais
+   Pièges : jeterais, jetterai
+   Source : Verbiste
+
+17. recevoir · il · futur → recevra
+   Pièges : recevera, recevrait
+   Source : Verbiste
+
+18. nettoyer · tu · futur → nettoieras
+   Pièges : nettoyeras, nettoierais
+   Source : Verbiste
+
+19. acheter · nous · futur → achèterons
+   Pièges : acheterons, achetterons
+   Source : Verbiste
+
+20. mourir · ils · futur → mourront
+   Pièges : mouriront, mourraient
+   Source : Verbiste

@@ -14,11 +14,11 @@ Chaque règle se crée en suivant [la procédure](PROCEDURE-CREATION-REGLE.md). 
 3. L'orthographe d'usage (consonnes doubles, accents, -amment / -emment, majuscules, trait d'union) : la catégorie entièrement absente.
 4. La ponctuation, puis les règles 🟢.
 
-## Déjà réalisées (167 règles, 2926 exercices)
+## Déjà réalisées (215 règles, 3772 exercices)
 
 Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases sont originales ; les conjugaisons sont vérifiées avec Verbiste.
 
-### Collège (83 règles)
+### Collège (114 règles)
 
 | Règle | Identifiant | Exercices (socle + avancés) |
 |---|---|---|
@@ -26,50 +26,68 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | -ail ou -aille, -eil ou -eille, -euil ou -euille | `ail-aille` | 11 + 6 |
 | a ou as, es ou est, ai, aie ou ait | `a-as-es-est` | 11 + 6 |
 | a ou à | `a-a` | 10 + 23 |
+| air, aire, ère | `air-aire-ere` | 11 + 6 |
+| ancre, encre | `ancre-encre` | 11 + 6 |
+| auteur, hauteur | `auteur-hauteur` | 11 + 6 |
 | Avec « tu », toujours un s | `tu-s` | 11 + 9 |
 | c'est ou ce sont | `cest-ce-sont` | 11 + 8 |
 | ce ou ceux | `ce-ceux` | 11 + 7 |
 | ce, cet ou cette | `cet-cette` | 11 + 8 |
 | Ce, se, ces, ses, c'est, s'est | `ce-se-ces-ses` | 10 + 8 |
+| champ, chant | `champ-chant` | 11 + 6 |
 | chaque ou chacun | `chaque-chacun` | 11 + 6 |
+| chêne, chaîne | `chene-chaine` | 11 + 6 |
 | COD et COI | `cod-coi` | 11 + 8 |
 | Conjuguer les verbes pronominaux | `pronominaux-conj` | 11 + 6 |
+| cou, coup, coût | `cou-coup-cout` | 11 + 6 |
 | dans ou d'en, tant ou temps, quelquefois ou quelques fois | `dans-tant` | 11 + 6 |
 | des, dès, dés | `des-des-des` | 11 + 6 |
 | Doubler ou non la consonne | `consonnes-doubles` | 11 + 8 |
 | du ou dû, sur ou sûr, mur ou mûr | `du-du` | 11 + 8 |
+| du, de la, des ou de | `de-du-des` | 11 + 6 |
 | et ou est | `et-est` | 11 + 8 |
+| fin, faim | `fin-faim` | 11 + 6 |
 | Futur ou conditionnel : -rai ou -rais | `futur-conditionnel` | 10 + 7 |
 | Imparfait ou passé simple dans un récit | `imparfait-passe-simple` | 11 + 6 |
 | Infinitif ou participe passé : -er, -é, -ez | `infinitif-participe` | 11 + 10 |
 | L'accord dans le groupe nominal | `accord-gn` | 11 + 8 |
 | L'accord de l'attribut du sujet | `attribut-sujet` | 11 + 6 |
 | L'accord du verbe avec son sujet | `accord-sujet-verbe` | 11 + 8 |
-| L'imparfait | `conj-base-imparfait` | 8 + 5 |
+| L'imparfait | `conj-base-imparfait` | 8 + 10 |
+| L'inversion dans la question : viens-tu ? parle-t-il ? | `question-inversion` | 11 + 6 |
 | L'élision : l', qu', jusqu'à, presqu'île | `elision` | 11 + 6 |
+| La fin de la phrase : . ? ! | `ponctuation-fin` | 11 + 6 |
+| La lettre y : stylo, voyage, mystère | `lettre-y` | 11 + 6 |
 | La négation : ne pas oublier « ne » | `negation-ne` | 11 + 8 |
 | la, l'a ou là | `la-la` | 13 + 8 |
-| Le futur simple | `conj-base-futur` | 9 + 5 |
+| Le conditionnel présent : je chanterais, il finirait | `conj-base-conditionnel` | 11 + 6 |
+| Le futur simple | `conj-base-futur` | 9 + 10 |
 | Le féminin des noms et des adjectifs | `feminin` | 11 + 7 |
+| Le passé simple : il chanta, il finit, il eut | `conj-base-passe-simple` | 11 + 6 |
 | Le pluriel des noms | `pluriel-noms` | 11 + 8 |
-| Le présent des trois groupes | `conj-base-present` | 10 + 5 |
+| Le présent des trois groupes | `conj-base-present` | 10 + 10 |
 | Le son « an » : an, en, am, em | `son-an` | 11 + 6 |
+| Le son « eu » : eu, œu, ue | `son-eu` | 11 + 6 |
 | Le son « f » : f, ff, ph | `son-f` | 11 + 6 |
 | Le son « g » et le son « j » : g, gu, ge | `son-g-j` | 11 + 6 |
 | Le son « in » : in, ain, ein, un | `son-in` | 11 + 6 |
 | Le son « k » : c, qu, k, ch, cc | `son-k` | 11 + 6 |
 | Le son « o » : o, au, eau | `son-o` | 11 + 6 |
 | Le son « s » : s, ss, c, ç, sc | `son-s` | 11 + 6 |
+| Le son « z » : s ou z | `son-z` | 11 + 6 |
 | Le son « è » : è, ê, ai, ei, et | `son-e` | 11 + 6 |
 | Le son « é » en fin de verbe : -é, -ée, -er, -ez, -ait, -ais | `e-er-ez-ait` | 11 + 6 |
 | Le trait d'union | `trait-union` | 11 + 8 |
 | Le tréma : naïf, maïs, Noël | `trema` | 11 + 6 |
 | Les accents : é, è, ê | `accents` | 11 + 8 |
 | Les accents sur les majuscules : À, É, Ç | `majuscules-accentuees` | 11 + 6 |
+| Les adverbes en -ment | `adverbes-ment` | 11 + 6 |
 | Les classes de mots : nom, verbe, adjectif, adverbe… | `classes-mots` | 11 + 6 |
 | Les lettres muettes en fin de mot | `lettres-muettes` | 11 + 6 |
 | Les majuscules | `majuscules` | 11 + 8 |
+| Les mots avec un h : heure, thé, rythme | `lettre-h` | 11 + 6 |
 | Les mots de liaison : car, donc, mais, pourtant, ensuite | `mots-liaison` | 11 + 6 |
+| Les mots en -cien, -tien, -sien | `cien-tien-sien` | 11 + 6 |
 | Les mots en -tion, -sion, -ssion | `tion-sion` | 11 + 6 |
 | Les mots invariables courants | `mots-invariables` | 11 + 6 |
 | Les noms en -é, -ée, -té, -tié | `noms-ee-te` | 11 + 6 |
@@ -79,7 +97,10 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | m devant m, b, p | `m-devant-mbp` | 11 + 6 |
 | ma ou m'a, ta ou t'a, mon ou m'ont, ton ou t'ont | `ma-m-a` | 11 + 7 |
 | mal, mâle, malle | `mal-male-malle` | 11 + 6 |
+| meilleur ou mieux | `meilleur-mieux` | 11 + 6 |
+| mer, mère, maire | `mer-mere-maire` | 11 + 6 |
 | mes, mais, met ou mets | `mes-mais-met` | 11 + 8 |
+| mot, maux | `mot-maux` | 11 + 6 |
 | ni ou n'y | `ni-n-y` | 11 + 7 |
 | Noms en -eur : la peur, la couleur (sans e) | `eur-eure` | 11 + 6 |
 | Noms en -oir ou -oire | `oir-oire` | 11 + 6 |
@@ -87,6 +108,7 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | on, ont ou on n' | `on-ont` | 11 + 8 |
 | or ou hors, cour, cours ou court, vers, vert ou verre | `or-cour-verre` | 11 + 6 |
 | ou ou où | `ou-ou` | 12 + 8 |
+| pain, pin, peint | `pain-pin-peint` | 11 + 6 |
 | parce que ou par ce que | `parce-que` | 11 + 6 |
 | Participe passé : pris, fini, dit, mis | `pp-terminaison` | 11 + 8 |
 | Participe passé avec être ou avoir | `pp-etre-avoir` | 10 + 7 |
@@ -94,31 +116,45 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | Passé composé ou imparfait | `pc-imparfait` | 11 + 6 |
 | peu, peut ou peux | `peu-peut` | 12 + 8 |
 | Plus-que-parfait et futur antérieur | `pqp-futur-anterieur` | 11 + 6 |
+| point, poing | `point-poing` | 11 + 6 |
+| pois, poids | `pois-poids` | 11 + 6 |
 | près ou prêt | `pres-pret` | 11 + 8 |
 | père, paire, pair, perd | `pere-paire-pair` | 11 + 6 |
+| qu'il, qui l' ou qui | `qui-l-qu-il` | 11 + 6 |
 | quand, quant ou qu'en | `quand-quant` | 12 + 8 |
+| reine, renne, rêne | `reine-renne-rene` | 11 + 6 |
 | sais, sait, c'est ou s'est | `sais-sait` | 11 + 8 |
 | sans ou s'en | `sans-s-en` | 11 + 8 |
+| saut, seau, sot, sceau | `saut-seau-sot` | 11 + 6 |
+| selle, sel, celle | `selle-sel-celle` | 11 + 6 |
 | si, s'y ou ci | `si-s-y` | 11 + 8 |
 | soi, soit, soie ; foi, foie, fois | `soi-soit-fois` | 11 + 6 |
 | son ou sont | `son-sont` | 12 + 7 |
+| tante, tente | `tante-tente` | 11 + 6 |
 | Verbes en -cer, -ger, -eler, -eter, -yer | `verbes-cer-ger` | 11 + 9 |
 | vin, vain, vingt | `vin-vain-vingt` | 11 + 6 |
+| voie, voix, voit | `voie-voix-voit` | 11 + 6 |
 | ça ou sa | `ca-sa` | 11 + 7 |
+| Être et avoir à tous les temps | `etre-avoir-temps` | 11 + 6 |
 
-### Lycée (51 règles)
+### Lycée (66 règles)
 
 | Règle | Identifiant | Exercices (socle + avancés) |
 |---|---|---|
 | Accords délicats du verbe avec le sujet | `accords-sujet-delicats` | 8 + 6 |
 | Adjectif ou adverbe : sentir bon, parler fort | `adjectif-adverbe` | 11 + 6 |
+| amande, amende | `amande-amende` | 11 + 6 |
+| amener, emmener, apporter, emporter | `amener-apporter` | 11 + 6 |
 | Aucun, nul, plusieurs, certains : singulier ou pluriel ? | `aucun-nul` | 11 + 6 |
+| autant, au temps, ôtant | `autant-au-temps` | 11 + 6 |
+| balade, ballade | `balade-ballade` | 11 + 6 |
 | censé ou sensé | `cense-sense` | 11 + 6 |
 | davantage ou d'avantage | `davantage` | 11 + 6 |
 | demi, mi, semi et nu | `demi-nu` | 11 + 7 |
 | dont ou que | `dont-que` | 11 + 8 |
-| Futur et conditionnel : courrai, enverrai, appellera | `conj-futur` | 8 + 7 |
-| Impératif : va, cueille, aie, veuillez | `conj-imperatif` | 8 + 6 |
+| entrain, en train | `entrain-en-train` | 11 + 6 |
+| Futur et conditionnel : courrai, enverrai, appellera | `conj-futur` | 8 + 12 |
+| Impératif : va, cueille, aie, veuillez | `conj-imperatif` | 8 + 11 |
 | Indicatif ou subjonctif | `modes-conjonctions` | 9 + 9 |
 | L'accord avec « on » et le « vous » de politesse | `accord-on-vous` | 11 + 6 |
 | L'accord avec « quelque chose », « personne », « rien » | `quelque-chose-personne` | 11 + 6 |
@@ -131,13 +167,20 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | La voix passive | `passif` | 11 + 6 |
 | Le complément du nom : singulier ou pluriel ? | `complement-nom` | 11 + 6 |
 | Le conditionnel passé : j'aurais dû | `conditionnel-passe` | 11 + 8 |
+| Le féminin des noms de métiers | `feminin-metiers` | 11 + 6 |
+| Le gérondif : en marchant, en faisant | `gerondif` | 11 + 6 |
 | Le participe passé employé seul | `pp-seul` | 11 + 6 |
+| Le pluriel des adjectifs en -al | `pluriel-adjectifs-al` | 11 + 6 |
 | Le pluriel des noms composés | `noms-composes` | 11 + 6 |
 | Le subjonctif passé : que j'aie fini | `subjonctif-passe` | 11 + 6 |
+| Les adjectifs en -cieux et -tieux | `cieux-tieux` | 11 + 6 |
 | Les adverbes en -amment et -emment | `amment-emment` | 11 + 8 |
 | Les deux-points et le point-virgule | `deux-points` | 11 + 6 |
 | Les guillemets et les citations | `guillemets` | 11 + 6 |
+| Les mots en -ciel et -tiel, -cial et -tial | `ciel-tiel` | 11 + 6 |
+| Les mots en ex-, exc-, exh- | `ex-exc-exh` | 11 + 6 |
 | Les mots souvent mal orthographiés | `mots-difficiles` | 11 + 8 |
+| Les phrases avec « si » : si j'avais, je ferais | `si-hypothese` | 11 + 6 |
 | Les points de suspension et « etc. » | `points-suspension` | 11 + 6 |
 | Les pronoms relatifs : qui, que, où, lequel | `pronoms-relatifs` | 11 + 8 |
 | Les préfixes il-, ir-, im- : illégal, irréel, immobile | `prefixes-in` | 11 + 6 |
@@ -154,18 +197,23 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | Présent : les verbes en -dre, -indre, -soudre, -cre | `conj-present` | 8 + 9 |
 | Quel, quelle ou qu'elle | `quel-quelle-qu-elle` | 9 + 7 |
 | quoique ou quoi que | `quoique` | 11 + 6 |
+| raisonner, résonner | `raisonner-resonner` | 11 + 6 |
 | Repérer les propositions subordonnées | `subordonnees` | 11 + 6 |
+| sain, saint, sein | `sain-saint-sein` | 11 + 6 |
 | sitôt ou si tôt, bientôt ou bien tôt | `sitot-bientot` | 11 + 6 |
 | Subjonctif présent : que nous croyions, que j'aie | `conj-subjonctif` | 8 + 8 |
+| surtout ou sur tout, enfin ou en fin, autour ou au tour | `surtout-sur-tout` | 11 + 6 |
 | Tout, tous, toute, toutes | `tout` | 10 + 7 |
 | Verbes en -indre et -soudre à tous les temps | `indre-soudre` | 11 + 6 |
 | voir ou voire | `voir-voire` | 11 + 6 |
 | Écrire les nombres : vingt, cent, mille | `vingt-cent-mille` | 10 + 6 |
 
-### Supérieur (33 règles)
+### Supérieur (35 règles)
 
 | Règle | Identifiant | Exercices (socle + avancés) |
 |---|---|---|
+| acquis, acquit | `acquis-acquit` | 11 + 6 |
+| cession, session | `cession-session` | 11 + 6 |
 | Constructions fautives, barbarismes et pléonasmes | `constructions-fautives` | 8 + 10 |
 | Excepté, vu, passé, compris, ci-joint : avant ou après le nom | `participes-invariables` | 11 + 6 |
 | Homophones moins connus : différend, fonds, repaire, golfe | `homophones-rares` | 11 + 6 |
@@ -187,7 +235,7 @@ Tableau mis à jour par `python -I outils/tableau_regles.py`. Toutes les phrases
 | Les verbes défectifs : falloir, pleuvoir, gésir, frire | `verbes-defectifs` | 11 + 6 |
 | Les écrits professionnels : formules et tournures | `ecrits-pro` | 11 + 6 |
 | Participe passé : avec « en », avec le « le » neutre, suivi d'un attribut | `pp-cas-difficiles` | 11 + 6 |
-| Participe passé : conclu, inclus, dû | `conj-participe` | 8 + 6 |
+| Participe passé : conclu, inclus, dû | `conj-participe` | 8 + 11 |
 | Participe passé : coûter, valoir, courir, peser, vivre et verbes impersonnels | `pp-couter-valoir` | 11 + 6 |
 | Participe passé des verbes pronominaux | `pp-pronominaux` | 8 + 8 |
 | Participe passé suivi d'un infinitif | `pp-infinitif` | 8 + 7 |
@@ -365,5 +413,71 @@ Conjugaison
 
 Bien écrire
 - [x] 🟢 Les mots de liaison : car, donc, mais, pourtant, ensuite — collège → `mots-liaison`
+
+## 12. Nouvelle série (fin décembre 2026)
+
+- [x] 🟠 qu'il / qui l' / qui — collège → `qui-l-qu-il`
+- [x] 🟠 mer / mère / maire — collège → `mer-mere-maire`
+- [x] 🟢 saut / seau / sot / sceau — collège → `saut-seau-sot`
+- [x] 🟠 Le son « eu » : eu, œu, ue (accueil) — collège → `son-eu`
+- [x] 🟠 Les mots avec un h (heure, thé, rythme) — collège → `lettre-h`
+- [x] 🟠 Les adverbes en -ment (poliment, vraiment) — collège → `adverbes-ment`
+- [x] 🟠 Le passé simple, les bases — collège → `conj-base-passe-simple`
+- [x] 🟠 meilleur / mieux — collège → `meilleur-mieux`
+- [x] Cinq exercices avancés de plus pour `conj-base-present`, `conj-base-imparfait`, `conj-base-futur`, `conj-futur`, `conj-imperatif`, `conj-participe`
+
+## 13. Grande série (fin décembre 2026) : 40 règles
+
+Écrites en cinq lots, puis relues à l'aveugle par un autre rédacteur (réponses trouvées sans voir le corrigé).
+
+Homophones
+- [x] voie, voix, voit — collège → `voie-voix-voit`
+- [x] point, poing — collège → `point-poing`
+- [x] pois, poids — collège → `pois-poids`
+- [x] champ, chant — collège → `champ-chant`
+- [x] mot, maux — collège → `mot-maux`
+- [x] fin, faim — collège → `fin-faim`
+- [x] cou, coup, coût — collège → `cou-coup-cout`
+- [x] pain, pin, peint — collège → `pain-pin-peint`
+- [x] ancre, encre — collège → `ancre-encre`
+- [x] tante, tente — collège → `tante-tente`
+- [x] air, aire, ère — collège → `air-aire-ere`
+- [x] balade, ballade — lycée → `balade-ballade`
+- [x] chêne, chaîne — collège → `chene-chaine`
+- [x] sain, saint, sein — lycée → `sain-saint-sein`
+- [x] reine, renne, rêne — collège → `reine-renne-rene`
+- [x] selle, sel, celle — collège → `selle-sel-celle`
+- [x] autant, au temps, ôtant — lycée → `autant-au-temps`
+- [x] entrain, en train — lycée → `entrain-en-train`
+- [x] surtout ou sur tout, enfin ou en fin, autour ou au tour — lycée → `surtout-sur-tout`
+- [x] raisonner, résonner — lycée → `raisonner-resonner`
+- [x] amande, amende — lycée → `amande-amende`
+- [x] auteur, hauteur — collège → `auteur-hauteur`
+- [x] cession, session — supérieur → `cession-session`
+- [x] acquis, acquit — supérieur → `acquis-acquit`
+
+Orthographe d'usage
+- [x] Le son « z » : s ou z — collège → `son-z`
+- [x] La lettre y : stylo, voyage, mystère — collège → `lettre-y`
+- [x] Les mots en ex-, exc-, exh- — lycée → `ex-exc-exh`
+- [x] Les mots en -cien, -tien, -sien — collège → `cien-tien-sien`
+- [x] Les adjectifs en -cieux et -tieux — lycée → `cieux-tieux`
+- [x] Les mots en -ciel et -tiel, -cial et -tial — lycée → `ciel-tiel`
+
+Accords
+- [x] Le pluriel des adjectifs en -al — lycée → `pluriel-adjectifs-al`
+- [x] Le féminin des noms de métiers — lycée → `feminin-metiers`
+
+Conjugaison
+- [x] Le conditionnel présent : je chanterais, il finirait — collège → `conj-base-conditionnel`
+- [x] Être et avoir à tous les temps — collège → `etre-avoir-temps`
+- [x] Le gérondif : en marchant, en faisant — lycée → `gerondif`
+- [x] Les phrases avec « si » : si j'avais, je ferais — lycée → `si-hypothese`
+
+Grammaire et bien écrire
+- [x] L'inversion dans la question : viens-tu ? parle-t-il ? — collège → `question-inversion`
+- [x] du, de la, des ou de — collège → `de-du-des`
+- [x] La fin de la phrase : . ? ! — collège → `ponctuation-fin`
+- [x] amener, emmener, apporter, emporter — lycée → `amener-apporter`
 
 Déjà couverts par des règles existantes : le h muet et le h aspiré (`elision`), la conjugaison des verbes en -oir (`conj-present`).

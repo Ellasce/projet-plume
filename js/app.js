@@ -1499,11 +1499,14 @@
 
   // Compare une réponse tapée à la réponse attendue : apostrophes, espaces et
   // majuscules ne comptent pas. La ponctuation finale est ignorée, sauf quand
-  // l'exercice porte justement sur la ponctuation (une virgule à ajouter, par exemple).
-  function normaliser(s, garderPonctuation) {
+  // l'exercice porte justement sur la ponctuation (une virgule à ajouter, par exemple) ;
+  // de même pour la majuscule quand c'est elle la faute (« nous → Nous »).
+  function normaliser(s, garderPonctuation, garderCasse) {
     var t = String(s).replace(/[’‘`]/g, "'").replace(/\s+/g, " ").trim().replace(/\s+([,;:.!?])/g, "$1");
     if (!garderPonctuation) t = t.replace(/[.!?;:,]+$/, "").trim();
-    return t.toLowerCase();
+    // « œ » manque sur beaucoup de claviers : « soeur » vaut « sœur ».
+    if (!garderCasse) t = t.toLowerCase();
+    return t.replace(/œ/g, "oe").replace(/Œ/g, "Oe");
   }
 
   function repondre(juste, detail) {
@@ -1589,7 +1592,7 @@
 
   /* --- Dictée : des phrases déjà corrigées du parcours, lues par le navigateur --- */
   // Règles dont la difficulté ne s'entend pas ou porte sur la typographie.
-  var HORS_DICTEE = ["virgule", "deux-points", "points-suspension", "guillemets", "espaces-ponctuation", "abreviations",
+  var HORS_DICTEE = ["virgule", "ponctuation-fin", "deux-points", "points-suspension", "guillemets", "espaces-ponctuation", "abreviations",
     "dates-nombres", "majuscules", "majuscules-accentuees", "rectifications-1990", "registres-langue", "classes-mots", "subordonnees"];
 
   function texteDictee(exo) {
@@ -1672,8 +1675,9 @@
     var valeur = champ.value;
     if (!normaliser(valeur)) { champ.focus(); return; }
     var ponctuation = /[,;:.!?]/.test(q.correct + " " + (q.fautif || ""));
-    var acceptees = [q.correct].concat(q.exo.alt || []).map(function (x) { return normaliser(x, ponctuation); });
-    repondre(acceptees.indexOf(normaliser(valeur, ponctuation)) !== -1, { saisie: valeur });
+    var casse = !!q.fautif && q.fautif !== q.correct && q.fautif.toLowerCase() === q.correct.toLowerCase();
+    var acceptees = [q.correct].concat(q.exo.alt || []).map(function (x) { return normaliser(x, ponctuation, casse); });
+    repondre(acceptees.indexOf(normaliser(valeur, ponctuation, casse)) !== -1, { saisie: valeur });
   }
 
   function choisirTri(i, k) {

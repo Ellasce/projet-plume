@@ -90,3 +90,23 @@ Les autres verbes gardent le s : **prends, finis, fais, viens**.
    Pièges : craind, craignons
    Pourquoi : « craindre » à l'impératif présent : crains, craignons, craignez.
    Source : Verbiste
+
+15. être · tu · impératif présent → sois
+   Pièges : soit, es
+   Source : Verbiste
+
+16. avoir · vous · impératif présent → ayez
+   Pièges : ayiez, avez
+   Source : Verbiste
+
+17. écouter · tu · impératif présent → écoute
+   Pièges : écoutes, écoutons
+   Source : Verbiste
+
+18. venir · tu · impératif présent → viens
+   Pièges : vient, venons
+   Source : Verbiste
+
+19. attendre · tu · impératif présent → attends
+   Pièges : attend, attendons
+   Source : Verbiste

@@ -89,3 +89,23 @@ Les verbes en **-re** perdent leur e : prendre → vous prendr**ez**, dire → i
    Pièges : pouvoiront, pourraient
    Pourquoi : « pouvoir » au futur simple : je pourrai, tu pourras, il pourra, nous pourrons, vous pourrez, ils pourront.
    Source : Verbiste
+
+15. étudier · tu · futur → étudieras
+   Pièges : étudiras, étudierais
+   Source : Verbiste
+
+16. devoir · vous · futur → devrez
+   Pièges : deverez, devriez
+   Source : Verbiste
+
+17. tenir · je · futur → tiendrai
+   Pièges : tenirai, tiendrais
+   Source : Verbiste
+
+18. lire · nous · futur → lirons
+   Pièges : lierons, lirions
+   Source : Verbiste
+
+19. oublier · il · futur → oubliera
+   Pièges : oublira, oublierait
+   Source : Verbiste

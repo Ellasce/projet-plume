@@ -97,3 +97,23 @@ Attention : manger → nous mang**e**ons ; commencer → nous commen**ç**ons (p
    Pièges : partis, part
    Pourquoi : « partir » au présent de l'indicatif : je pars, tu pars, il part, nous partons, vous partez, ils partent.
    Source : Verbiste
+
+16. mettre · il · présent → met
+   Pièges : mets, mettent
+   Source : Verbiste
+
+17. vouloir · tu · présent → veux
+   Pièges : veut, voulez
+   Source : Verbiste
+
+18. savoir · ils · présent → savent
+   Pièges : saivent, sait
+   Source : Verbiste
+
+19. être · vous · présent → êtes
+   Pièges : étes, sommes
+   Source : Verbiste
+
+20. répondre · il · présent → répond
+   Pièges : réponds, répont
+   Source : Verbiste
