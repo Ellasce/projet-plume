@@ -160,7 +160,7 @@ REGLES.forEach((r) => {
 const leconParId = Object.fromEntries(FLE.map((r) => [r.id, r]));
 const adresseLecon = (r) => "/fle/" + r.id.replace(/^fle-/, "");
 const niveauxFle = STRUCTURE.fle.niveaux.filter((n) => n.lecons.length);
-page({ chemin: "/fle", titre: PAGES.fle.titre + " : leçons pour débutants — La Plume de Diderot", description: PAGES.fle.description,
+page({ chemin: "/fle", titre: PAGES.fle.titre + " : leçons A1, A2 et B1 — La Plume de Diderot", description: PAGES.fle.description,
   contenu: '<section class="fle">' + PAGES.fle.html + niveauxFle.map((n) => "<h2>Les leçons " + esc(n.titre) + "</h2><ol>"
     + n.lecons.map((id) => leconParId[id]).map((r) => '<li><a href="' + adresseLecon(r) + '">' + esc(r.titre) + "</a> — " + esc(r.resume) + "</li>").join("") + "</ol>").join("")
     + PAGES.fle.suite + "</section>" });

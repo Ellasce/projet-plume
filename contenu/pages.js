@@ -12,7 +12,7 @@ window.PLUME_PAGES = {
 <p class="accroche">Entraînez-vous à l'orthographe, à la grammaire et à la conjugaison gratuitement, sans compte ni publicité.</p>
 <div class="ligne-boutons depart"><a class="bouton principal" href="/session/a-a" rel="nofollow">Commencer</a> <a class="bouton" href="/test" rel="nofollow">Tester mon niveau</a></div>
 <p class="note depart-note">Commencer : la première règle, « a ou à ». Tester : 15 questions pour repérer ce que vous savez déjà.</p>
-<div class="carte-fle"><span class="cat-icone" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H11l-4 3.5V16H4z"/><path d="M8 9h8M8 12h5"/></svg></span><h2>Apprendre le français</h2><p>Vous débutez ? Des leçons simples, pas à pas.</p><a class="bouton" href="/fle">Voir les leçons</a></div>
+<div class="carte-fle"><span class="cat-icone" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H11l-4 3.5V16H4z"/><path d="M8 9h8M8 12h5"/></svg></span><h2>Apprendre le français</h2><p>Du niveau débutant (A1) au niveau intermédiaire (B1), pas à pas.</p><a class="bouton" href="/fle">Voir les leçons</a></div>
 <ul class="valeurs">
 <li><strong>Libre</strong><span>Le code et les cours sont sous licences libres : chacun peut les utiliser, les copier et les améliorer.</span></li>
 <li><strong>Gratuit</strong><span>Toutes les règles et tous les exercices sont ouverts, sans abonnement ni module payant.</span></li>
@@ -24,7 +24,7 @@ window.PLUME_PAGES = {
 
   fle: {
     titre: "Apprendre le français",
-    description: "Leçons de français pour débutants (niveau A1) : être et avoir, les articles, la négation, les questions. Exercices corrigés, gratuits, sans inscription.",
+    description: "Leçons de français langue étrangère, niveaux A1, A2 et B1 : articles, conjugaison, pronoms, questions. Exercices corrigés, gratuits, sans inscription.",
     html: `<h1>Apprendre le français</h1>
 <p class="chapeau">Des phrases courtes. Des mots simples. Une leçon = quelques minutes.</p>`,
     suite: `<div class="encart"><p><strong>Vous parlez déjà bien français ?</strong> Continuez avec les règles d'orthographe et de grammaire.</p><a class="bouton petit" href="/cours">Voir tous les cours</a></div>
@@ -36,7 +36,7 @@ window.PLUME_PAGES = {
     description: "Le Projet Plume est un site libre et gratuit pour apprendre l'orthographe française : pas de compte, pas de publicité, aucune donnée personnelle collectée.",
     html: `<h1>Le Projet Plume</h1>
 <div class="fiche-texte">
-<p><strong>La Plume de Diderot est le site du Projet Plume : un site libre et gratuit pour bien écrire le français.</strong> On y trouve des fiches de règles et des exercices d'orthographe, de grammaire et de conjugaison, du collège au niveau adulte. Une section à part, <a href="/fle">Apprendre le français</a>, propose des leçons simples aux personnes qui découvrent la langue.</p>
+<p><strong>La Plume de Diderot est le site du Projet Plume : un site libre et gratuit pour bien écrire le français.</strong> On y trouve des fiches de règles et des exercices d'orthographe, de grammaire et de conjugaison, du collège au niveau adulte. Une section à part, <a href="/fle">Apprendre le français</a>, propose des leçons simples aux personnes qui apprennent la langue.</p>
 
 <h2>Pourquoi ce projet ?</h2>
 <p>Bien écrire sert à tout : étudier, chercher un emploi, se faire comprendre. Ce savoir ne devrait pas dépendre d'un abonnement. Le Projet Plume part d'une idée simple : <strong>le savoir libre, pour tous</strong>.</p>

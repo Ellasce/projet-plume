@@ -18,7 +18,7 @@ Application **gratuite et libre** d'entraînement à l'orthographe, à la gramma
 
 > **Réalisé en grande partie avec une intelligence artificielle** (Claude, d'Anthropic), faute de moyens pour tout écrire à la main. Toute reprise, relecture ou réécriture humaine est bienvenue : c'est le but d'un projet libre.
 
-> État : **en construction**. 367 règles et 6 356 exercices, du collège au niveau adulte, et 10 leçons (140 exercices) de français pour débutants. La liste de ce qui reste à écrire est dans [docs/FEUILLE-DE-ROUTE.md](docs/FEUILLE-DE-ROUTE.md).
+> État : **en construction**. 367 règles et 6 356 exercices, du collège au niveau adulte, et 55 leçons (770 exercices) de français pour les personnes qui l'apprennent (A1 à B1). La liste de ce qui reste à écrire est dans [docs/FEUILLE-DE-ROUTE.md](docs/FEUILLE-DE-ROUTE.md).
 
 ## Démarrage rapide
 
@@ -62,7 +62,7 @@ Cinq onglets. Ils sont en haut de la page sur ordinateur, en bas de l'écran sur
 | 🔁 **Réviser** | Révisions dues, « Mes erreurs » (exercices ratés à refaire), dictée, entraînement mélangé par thème |
 | 📊 **Progrès** | Progression par thème et sous-thème, test de positionnement, sauvegarde (export, import, remise à zéro) |
 
-**Apprendre le français** (`/fle`) : des leçons de français langue étrangère, niveau A1, avec un bouton « Écouter ». Elles sont dans `contenu/fle/*.md` (même format que les règles) et restent à part : ni parcours scolaires, ni test, ni dictée. Voir [docs/SECTION-FLE.md](docs/SECTION-FLE.md).
+**Apprendre le français** (`/fle`) : 55 leçons de français langue étrangère, niveaux A1, A2 et B1, avec un bouton « Écouter ». Elles sont dans `contenu/fle/*.md` (même format que les règles) et restent à part : ni parcours scolaires, ni test, ni dictée. Voir [docs/SECTION-FLE.md](docs/SECTION-FLE.md).
 
 Partout :
 - un **filtre de niveau** (Tous, Collège, Lycée, Supérieur) ;

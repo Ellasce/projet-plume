@@ -88,10 +88,11 @@
   /* ---------- Section « Apprendre le français » (FLE) ---------- */
   // Les leçons (contenu/fle/*.md) partagent les exercices et la progression, mais restent hors de
   // REGLES et de CATEGORIES : ni parcours scolaires, ni test, ni bilan, ni dictée, ni recherche.
-  var LECONS_FLE = [];
+  var LECONS_FLE = [], NIVEAUX_FLE = [];
   (window.PLUME_FLE || []).forEach(chargerRegle);
   STRUCTURE.fle.niveaux.forEach(function (n) {
-    var niveau = { id: n.id, titre: "Niveau " + n.titre, regles: [] };
+    var niveau = { id: n.id, titre: "Niveau " + n.titre, court: n.titre, regles: [] };
+    NIVEAUX_FLE.push(niveau);
     n.lecons.forEach(function (id) {
       var r = REGLE_PAR_ID[id];
       if (!r) { console.warn("Plume : leçon inconnue dans la structure :", id); return; }
@@ -504,10 +505,19 @@
   }
 
   /* --- Apprendre le français (FLE) --- */
-  // Leçon à proposer : celle qu'on a commencée la dernière fois, sinon la première à apprendre.
-  function leconAReprendre() {
+  // Niveau affiché : celui qu'on a choisi, sinon celui de la dernière leçon, sinon le premier.
+  function niveauFle() {
     var d = etat.derniere && REGLE_PAR_ID[etat.derniere.regle];
-    return d && d.fle && statut(d) === "en-cours" ? d : regleSuivante(LECONS_FLE);
+    return NIVEAUX_FLE.filter(function (n) { return n.id === etat.niveauFle && n.regles.length; })[0] || (d && d.fle ? d.sous : NIVEAUX_FLE[0]);
+  }
+  // Première leçon à apprendre à partir d'un niveau : dans ce niveau, puis dans les suivants.
+  function leconSuivante(niveau) {
+    return NIVEAUX_FLE.slice(NIVEAUX_FLE.indexOf(niveau)).reduce(function (r, n) { return r || regleSuivante(n.regles); }, null);
+  }
+  // Leçon à proposer : celle qu'on a commencée la dernière fois, sinon la suivante du niveau.
+  function leconAReprendre() {
+    var d = etat.derniere && REGLE_PAR_ID[etat.derniere.regle], niveau = niveauFle();
+    return d && d.fle && d.sous === niveau && statut(d) === "en-cours" ? d : leconSuivante(niveau);
   }
   function apprendLeFrancais() {
     var d = etat.derniere && REGLE_PAR_ID[etat.derniere.regle];
@@ -515,34 +525,30 @@
   }
   function carteFle() {
     return '<div class="carte-fle"><span class="cat-icone" aria-hidden="true">' + icone(STRUCTURE.fle.icone) + "</span><h2>" + esc(STRUCTURE.fle.titre)
-      + "</h2><p>Vous débutez ? Des leçons simples, pas à pas.</p>" + lien("/fle", "Voir les leçons", "bouton") + "</div>";
+      + "</h2><p>Du niveau débutant (A1) au niveau intermédiaire (B1), pas à pas.</p>" + lien("/fle", "Voir les leçons", "bouton") + "</div>";
   }
   function carteLecon(r) {
     var commencee = statut(r) === "en-cours";
-    return '<div class="carte-continuer"><span class="etiquette">' + (commencee ? "Reprendre · " : "") + "Leçon " + (LECONS_FLE.indexOf(r) + 1) + "</span>"
+    return '<div class="carte-continuer"><span class="etiquette">' + (commencee ? "Reprendre · " : "") + esc(r.sous.court) + " · leçon " + (r.sous.regles.indexOf(r) + 1) + "</span>"
       + "<h2>" + esc(r.titre) + '</h2><p class="regle-resume">' + esc(r.resume) + "</p>" + barre(maitrise(r))
       + '<div class="ligne-boutons">' + lien("/session/" + encodeURIComponent(r.id), commencee ? "Continuer" : "Commencer", "bouton principal")
       + lien(r.adresse, "Lire la leçon", "bouton") + "</div></div>";
   }
   function vueFle(nom, ouvrirPlusLoin) {
     if (nom && REGLE_PAR_ID["fle-" + nom]) return vueRegle("fle-" + nom, ouvrirPlusLoin);
-    var suivante = leconAReprendre(), rang = 0;
+    var suivante = leconAReprendre(), niveau = niveauFle();
     var html = '<section class="fle">' + ariane([["Cours", "/cours"], [STRUCTURE.fle.titre]]) + PAGES.fle.html
-      + '<div class="filtres">' + STRUCTURE.fle.niveaux.map(function (n) {
-        return n.lecons.length ? '<span class="puce active">' + esc(n.titre + (n.sousTitre ? " · " + n.sousTitre : "")) + "</span>"
+      + '<div class="filtres" role="group" aria-label="Choisir un niveau">' + STRUCTURE.fle.niveaux.map(function (n) {
+        return n.lecons.length ? '<button class="puce' + (n.id === niveau.id ? " active" : "") + '" data-niveau-fle="' + n.id + '" aria-pressed="' + (n.id === niveau.id) + '">' + esc(n.titre + " · " + n.sousTitre) + "</button>"
           : '<span class="puce bientot">' + esc(n.titre) + " <small>bientôt</small></span>";
       }).join("") + "</div>"
-      + (suivante ? carteLecon(suivante) : '<div class="carte-continuer"><h2>Bravo !</h2><p class="bravo">Toutes les leçons sont acquises.</p></div>');
-    STRUCTURE.fle.niveaux.forEach(function (n) {
-      if (!n.lecons.length) return;
-      html += '<h2 class="titre-section">Les leçons ' + esc(n.titre) + '</h2><ol class="parcours">' + n.lecons.map(function (id) {
-        var r = REGLE_PAR_ID[id], st = statut(r);
-        rang++;
+      + (suivante ? carteLecon(suivante) : '<div class="carte-continuer"><h2>Bravo !</h2><p class="bravo">Toutes les leçons sont acquises.</p></div>')
+      + '<h2 class="titre-section">Les leçons ' + esc(niveau.court) + '</h2><ol class="parcours">' + niveau.regles.map(function (r, i) {
+        var st = statut(r);
         return '<li class="st-' + st + (r === suivante ? " courante" : "") + '"><a href="' + r.adresse + '">'
-          + '<span class="pastille"' + (st === "acquise" ? ' role="img" aria-label="Acquise">✔' : ' aria-hidden="true">' + rang) + "</span>"
+          + '<span class="pastille"' + (st === "acquise" ? ' role="img" aria-label="Acquise">✔' : ' aria-hidden="true">' + (i + 1)) + "</span>"
           + '<span class="parcours-titre">' + esc(r.titre) + "<small>" + esc(r.resume) + "</small></span></a></li>";
       }).join("") + "</ol>";
-    });
     afficher(html + PAGES.fle.suite + "</section>", "cours");
   }
 
@@ -1974,7 +1980,7 @@
 
     var fle = s.mode === "regle" || s.mode === "avance" ? REGLE_PAR_ID[s.regleId].fle
       : (s.mode === "erreurs" || s.mode === "revisions") && apprendLeFrancais();
-    var suivante = regleSuivante(fle ? LECONS_FLE : null);
+    var suivante = fle ? leconSuivante(s.regleId ? REGLE_PAR_ID[s.regleId].sous : niveauFle()) : regleSuivante();
     var relance = location.pathname;
     html += '<div class="actions-principales">';
     if (s.mode === "regle" && statut(REGLE_PAR_ID[s.regleId]) !== "acquise") {
@@ -2032,6 +2038,14 @@
       var yp = window.scrollY;
       router();
       window.scrollTo(0, yp);
+      return;
+    }
+    if (cible.hasAttribute("data-niveau-fle")) {
+      etat.niveauFle = cible.getAttribute("data-niveau-fle");
+      sauver();
+      var yn = window.scrollY;
+      router();
+      window.scrollTo(0, yn);
       return;
     }
     if (cible.hasAttribute("data-niveau")) {
