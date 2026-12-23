@@ -4,6 +4,13 @@ Identifiant : conj-base-futur
 Niveau : collège
 Résumé : L'infinitif + -ai, -as, -a… et quelques radicaux irréguliers.
 
+## En bref
+
+Le futur : **l'infinitif** + **-ai, -as, -a, -ons, -ez, -ont**.
+- chanter → je chanter**ai** ; finir → il finir**a** ; prendre → vous prendr**ez** (sans le e final).
+- Le **e** des verbes en -er reste, même muet : je jou**e**rai.
+- À retenir : je **ser**ai, j'**aur**ai, j'**ir**ai, je **fer**ai, je **viendr**ai, je **verr**ai.
+
 ## Fiche
 
 Pour la plupart des verbes, le futur se forme sur **l'infinitif** + **-ai, -as, -a, -ons, -ez, -ont**.
@@ -15,6 +22,7 @@ Les verbes en **-re** perdent leur e : prendre → vous prendr**ez**, dire → i
 **Radicaux irréguliers à connaître** :
 - être → je **ser**ai ; avoir → j'**aur**ai ; aller → j'**ir**ai ; faire → je **fer**ai
 - venir → je **viendr**ai ; voir → je **verr**ai ; pouvoir → je **pourr**ai ; vouloir → je **voudr**ai
+- savoir → je **saur**ai ; devoir → je **devr**ai ; tenir → je **tiendr**ai
 
 ## Exercices essentiels
 

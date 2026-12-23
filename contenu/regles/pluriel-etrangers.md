@@ -43,12 +43,15 @@ Les anciens pluriels de la langue d'origine (des match**es**, des maxim**a**, de
 
 1. Ils ont commandé trois [sandwich → sandwichs].
    Pourquoi : Mot étranger entré dans l'usage : un s au pluriel.
+   Aussi accepté : sandwiches
 
 2. Nous avons regardé deux [match → matchs] hier soir.
    Pourquoi : Mot étranger entré dans l'usage : « matchs ».
+   Aussi accepté : matches
 
 3. Les [scénario → scénarios] de ces films sont originaux.
    Pourquoi : Pluriel français en s : « scénarios ».
+   Aussi accepté : scénarii, scenarii
 
 4. Ce soir, nous dînons chez les [Martins → Martin].
    Pourquoi : Nom de famille : invariable.
@@ -64,6 +67,7 @@ Les anciens pluriels de la langue d'origine (des match**es**, des maxim**a**, de
 
 8. Cet été, les températures ont atteint des [maximum → maximums].
    Pourquoi : Pluriel français en s, recommandé : « maximums ».
+   Aussi accepté : maxima
 
 9. Les Durand ont acheté deux pianos et trois albums.
    Pourquoi : Correct : nom de famille invariable ; « pianos », « albums » prennent un s.
@@ -89,9 +93,11 @@ Les anciens pluriels de la langue d'origine (des match**es**, des maxim**a**, de
 
 13. Les [minimum → minimums] sociaux ont augmenté.
     Pourquoi : Pluriel français en s, recommandé : « minimums ».
+    Aussi accepté : minima
 
 14. Les [mémorandum → mémorandums] sont arrivés ce matin.
     Pourquoi : Mot latin en « -um » : « mémorandums ».
+    Aussi accepté : mémoranda, memoranda
 
 15. Les Moreau ont visité trois musées et deux zoos.
     Pourquoi : Correct : nom de famille invariable ; « musées », « zoos » prennent un s.

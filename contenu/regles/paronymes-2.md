@@ -47,6 +47,7 @@ Les paronymes se ressemblent mais n'ont pas le même sens :
 - **originel** (qui remonte aux origines : le péché originel) / **original** (nouveau, singulier).
 - **littéral** (à la lettre : le sens littéral) / **littéraire** (qui concerne la littérature).
 - **notoire** (connu de tous, souvent en mal : un escroc notoire) / **notable** (digne d'être noté ; une personne importante).
+- **évoquer** (rappeler, faire penser à : évoquer un souvenir) / **invoquer** (appeler à l'aide, ou donner comme argument : invoquer une excuse).
 
 ## Exercices essentiels
 
@@ -56,7 +57,7 @@ Les paronymes se ressemblent mais n'ont pas le même sens :
 2. Le volcan est entré en [irruption → éruption].
    Pourquoi : Un volcan actif : « éruption ».
 
-3. Mon professeur est très [compréhensible → compréhensif].
+3. Très [compréhensible → compréhensif], mon professeur a excusé mon retard.
    Pourquoi : Qui comprend les autres, indulgent : « compréhensif ».
 
 4. Après l'opération, il a enfin [recouvert → recouvré] la vue.
@@ -93,14 +94,14 @@ Les paronymes se ressemblent mais n'ont pas le même sens :
 
 ## Exercices avancés
 
-12. Le sens [littéraire → littéral] de cette expression est « à la lettre ».
-    Pourquoi : À la lettre : « littéral ».
+12. Au sens [littéraire → littéral], « avoir un chat dans la gorge » est impossible.
+    Pourquoi : Pris à la lettre, mot à mot : « littéral ». « Littéraire » concerne la littérature.
 
 13. Selon la Bible, Adam et Ève ont commis le péché [original → originel].
     Pourquoi : Qui remonte aux origines : « originel ».
 
 14. Il aime [invoquer → évoquer] ses souvenirs d'enfance.
-    Pourquoi : Rappeler des souvenirs : « évoquer ».
+    Pourquoi : Rappeler des souvenirs : « évoquer ». On « invoque » une excuse ou un argument.
 
 15. C'est un fait notoire : cet homme est un notable de la ville.
     Pourquoi : Correct : « notoire » (connu de tous), « notable » (personne importante).

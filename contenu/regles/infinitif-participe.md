@@ -10,6 +10,15 @@ Résumé : Manger, mangé ou mangez ? Le test du verbe « prendre ».
 - -é | on entendrait « pris » | Il a chant**é**.
 - -ez | avec « vous » | Vous chant**ez**.
 
+## En bref
+
+Remplacez le verbe en -er par **prendre** :
+- on entend **prendre** → infinitif en **-er** ;
+- on entend **pris** → participe passé en **-é** ;
+- le sujet est **vous** → **-ez**.
+> Il faut appeler. → Il faut prendre ✔ → **-er**
+> Elle a oublié ses clés. → Elle a pris ses clés ✔ → **-é**
+
 ## Fiche
 
 Les verbes en **-er** se prononcent pareil à l'infinitif (**-er**), au participe passé (**-é**) et à la 2e personne du pluriel (**-ez**).
@@ -27,7 +36,7 @@ Les verbes en **-er** se prononcent pareil à l'infinitif (**-er**), au particip
 
 ## Pour aller plus loin
 
-- Après un verbe de perception ou « laisser », on emploie l'infinitif : j'ai entendu les enfants **chanter**, il s'est laissé **tenter**.
+- Après un verbe de perception, « laisser » ou « faire », on emploie l'infinitif : j'ai entendu les enfants **chanter**, il s'est laissé **tenter**, elle s'est fait **inviter**.
 - Un participe employé seul s'accorde comme un adjectif : les clés **oubliées**.
 
 ## Exercices essentiels
@@ -43,6 +52,7 @@ Les verbes en **-er** se prononcent pareil à l'infinitif (**-er**), au particip
 
 4. Vous [parlé → parlez] trop vite pour moi.
    Pourquoi : Le sujet est « vous » : terminaison « -ez ».
+   Aussi accepté : parliez
 
 5. Le dossier [envoyer → envoyé] hier n'est jamais arrivé.
    Pourquoi : « Le dossier pris hier » : participe passé employé comme adjectif, « envoyé ».
@@ -57,12 +67,12 @@ Les verbes en **-er** se prononcent pareil à l'infinitif (**-er**), au particip
 
 8. Tri : Quelle terminaison faut-il ? Pensez au test du verbe « prendre ».
    Colonnes : -er (infinitif) | -é (participe)
-   - Il faut appel… le médecin. → -er (infinitif)
-   - Elle a oubli… ses clés. → -é (participe)
-   - Le colis a été livr… hier. → -é (participe)
-   - Pensez à imprim… vos documents. → -er (infinitif)
+   - N'oublie pas d'arros… les fleurs. → -er (infinitif)
+   - Mon frère a gagn… la partie. → -é (participe)
+   - Le pont a été répar… hier. → -é (participe)
+   - On va mang… dehors. → -er (infinitif)
    - Je viens de termin… mon rapport. → -er (infinitif)
-   - Une porte ferm… à clé. → -é (participe)
+   - C'est un vélo mal gar… → -é (participe)
    Pourquoi : On entend « prendre » → -er ; on entend « pris » → -é.
 
 9. Elle a commencé à [rangé → ranger] sa chambre.
@@ -103,5 +113,5 @@ Les verbes en **-er** se prononcent pareil à l'infinitif (**-er**), au particip
 20. Elle a enfin [terminer → terminé] son roman.
     Pourquoi : Après l'auxiliaire avoir : participe passé (elle a pris) → « terminé ».
 
-21. Ce gâteau a l'air [réussir → réussi].
-    Pourquoi : « A l'air pris » : participe passé employé comme adjectif, « réussi ».
+21. Ce vélo a l'air [abandonner → abandonné].
+    Pourquoi : « A l'air pris » : participe passé employé comme adjectif, « abandonné ».

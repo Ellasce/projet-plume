@@ -72,9 +72,9 @@ Niveau : collège.
 9. Le garçon a reçu une glace à la pistache.
    Pourquoi : Correct : « ç » devant o et u, « c » devant e.
 
-10. Le ___ est rouge vif.
-    Choix : **poisson** / poison
-    Pourquoi : L'animal s'écrit avec ss : « poisson ».
+10. Pose ta tête sur ce ___ moelleux.
+    Choix : **coussin** / cousin
+    Pourquoi : Entre deux voyelles, « ss » pour entendre « s » : « coussin ». Un « cousin » est un membre de la famille.
 
 11. Tri : ss ou ç ?
     Colonnes : ss | ç

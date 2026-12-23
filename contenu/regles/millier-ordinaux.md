@@ -71,7 +71,7 @@ Ne pas confondre avec **mille**, adjectif numéral **invariable** : deux **mille
 6. Il a reçu des [centaine → centaines] de lettres.
    Pourquoi : « Centaine » est un nom : il prend un s au pluriel.
 
-7. Le livre coûte deux ___ euros.
+7. Le voyage coûte deux ___ euros.
    Choix : **mille** / milles / milliers
    Pourquoi : « Mille » est un adjectif numéral invariable.
 

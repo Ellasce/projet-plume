@@ -4,6 +4,24 @@ Identifiant : pp-infinitif
 Niveau : supérieur
 Résumé : La maison qu'il a fait construire ; les musiciens que j'ai entendus jouer.
 
+## Analyse
+
+Décision demandée : accorder ou non le participe passé suivi d'un infinitif.
+Cas de base
+  1. Fait + infinitif : toujours invariable (la maison qu'ils ont fait construire).
+  2. Vu, entendu, senti… : accord si le COD placé avant fait l'action de l'infinitif (les musiciens que j'ai entendus jouer).
+Cas particuliers et pièges
+  3. Laissé + infinitif : invariable depuis les rectifications de 1990 ; l'accord traditionnel se rencontre, non exercé.
+  4. Dû, pu, voulu avec un infinitif sous-entendu : invariables.
+  5. « Que » COD de l'infinitif : participe invariable (les morceaux que j'ai essayé de jouer).
+Niveau : supérieur. Prérequis : pp-cod-avant.
+
+## En bref
+
+- **Fait** + infinitif : toujours **invariable** → la maison qu'ils ont **fait** construire.
+- **Vu, entendu** + infinitif : accord si le COD placé avant **fait l'action** → les musiciens que j'ai **entendus** jouer.
+- Sinon, invariable → la chanson que j'ai **entendu** chanter (la chanson ne chante pas).
+
 ## Fiche
 
 **Fait** suivi d'un infinitif est **toujours invariable**.
@@ -20,7 +38,8 @@ Résumé : La maison qu'il a fait construire ; les musiciens que j'ai entendus j
 
 ## Pour aller plus loin
 
-- **Dû**, **pu**, **voulu** avec un infinitif sous-entendu : les efforts qu'il a dû (faire).
+- **Dû**, **pu**, **voulu** avec un infinitif sous-entendu : les efforts qu'il a dû (faire). Sans infinitif sous-entendu, **dû** et **voulu** suivent la règle du COD : les sommes qu'il a **dues** pendant un an.
+- Si « que » est le COD de l'infinitif, le participe reste invariable : les morceaux que j'ai **essayé** de jouer (jouer les morceaux).
 
 ## Exercices essentiels
 
@@ -52,8 +71,8 @@ Résumé : La maison qu'il a fait construire ; les musiciens que j'ai entendus j
 
 ## Exercices avancés
 
-9. Il n'a pas obtenu toutes les réponses qu'il aurait [voulues → voulu].
-   Pourquoi : Infinitif sous-entendu (voulu obtenir) : invariable.
+9. Il a aidé toutes les personnes qu'il a [pues → pu].
+   Pourquoi : Infinitif sous-entendu (qu'il a pu aider) : « pu » reste invariable.
 
 10. Elle a lu tous les livres qu'elle a pu.
     Pourquoi : Correct : « pu » (lire) est sous-entendu, le participe reste invariable.
@@ -67,8 +86,8 @@ Résumé : La maison qu'il a fait construire ; les musiciens que j'ai entendus j
 13. Il a fait tous les efforts qu'il a [dus → dû].
    Pourquoi : Infinitif sous-entendu (qu'il a dû faire) : « dû » reste invariable.
 
-14. Il a pris toutes les photos qu'il a [voulues → voulu].
-    Pourquoi : Infinitif sous-entendu (qu'il a voulu prendre) : « voulu » reste invariable.
+14. Voici les livres qu'elle a [voulus → voulu] emporter en vacances.
+    Pourquoi : « Qu' » (les livres) est le COD de « emporter », pas de « voulu » : participe invariable.
 
 15. Les morceaux que j'ai [essayés → essayé] de jouer étaient difficiles.
     Pourquoi : « Que » est le COD de « jouer », pas de « essayé » : participe invariable.

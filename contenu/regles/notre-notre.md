@@ -32,7 +32,7 @@ Niveau : lycée.
 ## Fiche
 
 - **notre** et **votre** se placent **devant un nom**, sans accent : **notre** maison, **votre** avis.
-- **le nôtre, la vôtre, les nôtres** remplacent un nom déjà cité. Ils prennent un **accent circonflexe** et sont toujours précédés de **le, la** ou **les**.
+- **le nôtre, la vôtre, les nôtres** remplacent un nom déjà cité. Ils prennent un **accent circonflexe** et sont toujours précédés de **le, la, les** (ou de **au, aux, du, des**).
 
 **Le test** : regardez le mot d'avant.
 > Ce n'est pas votre voiture, c'est la nôtre. → « la » devant ✔ → **nôtre**.
@@ -82,7 +82,7 @@ Niveau : lycée.
 
 11. Tri : avec ou sans accent ?
     Colonnes : notre, votre (devant un nom) | nôtre, vôtre (le, la, les)
-    - C'est ___ tour. → notre, votre (devant un nom)
+    - J'aime bien ___ rue. → notre, votre (devant un nom)
     - Ce sac est le ___. → nôtre, vôtre (le, la, les)
     - Voici ___ adresse. → notre, votre (devant un nom)
     - Leur maison ressemble à la ___. → nôtre, vôtre (le, la, les)

@@ -28,7 +28,7 @@ Niveau : lycée.
 
 ## Fiche
 
-- **dont** remplace un complément construit avec **de**. On l'emploie avec : avoir besoin **de**, parler **de**, se souvenir **de**, être fier **de**, avoir peur **de**, rêver **de**…
+- **dont** remplace un complément construit avec **de**. On l'emploie avec : avoir besoin **de**, parler **de**, se souvenir **de**, être fier **de**, avoir peur **de**, rêver **de**, se servir **de**, s'occuper **de**…
 > J'ai besoin **de** ce livre. → le livre **dont** j'ai besoin
 - **que** remplace un complément **sans préposition** (un COD).
 > Je lis ce livre. → le livre **que** je lis
@@ -49,8 +49,8 @@ Niveau : lycée.
 1. Tu as tout ce [que → dont] tu as besoin ?
    Pourquoi : On a besoin DE quelque chose : « ce dont tu as besoin ».
 
-2. Voici exactement ce [que → dont] j'ai besoin.
-   Pourquoi : Avoir besoin DE : « dont ».
+2. Montre-moi ce [que → dont] tu te sers pour dessiner.
+   Pourquoi : On se sert DE quelque chose : « ce dont ».
 
 3. C'est le film [que → dont] tout le monde parle.
    Pourquoi : On parle DE ce film : « dont ».
@@ -73,7 +73,7 @@ Niveau : lycée.
 9. Voici le livre dont je t'ai parlé et que je te prête.
    Pourquoi : Correct : parler DE ce livre → « dont » ; prêter ce livre (sans « de ») → « que ».
 
-10. C'est le projet ___ elle est la plus fière.
+10. C'est le projet ___ Lina est si fière.
     Choix : que / **dont**
     Pourquoi : On est fier DE quelque chose : « dont ».
 
@@ -89,7 +89,7 @@ Niveau : lycée.
 
 ## Exercices avancés
 
-12. J'aime la façon [que → dont] elle chante.
+12. J'aime la façon [qu'elle → dont elle] chante.
     Pourquoi : « Elle chante d'une façon » : « la façon dont ».
 
 13. Ce [que → dont] j'ai envie, c'est d'un bon bain.
@@ -104,9 +104,9 @@ Niveau : lycée.
 16. Voici l'élève [que → dont] les parents sont venus.
     Pourquoi : Les parents DE l'élève : « dont ».
 
-17. Dis-moi ce ___ tu as envie.
+17. Dis-moi ce ___ tu t'occupes au club.
     Choix : que / **dont**
-    Pourquoi : On a envie DE quelque chose : « ce dont ».
+    Pourquoi : On s'occupe DE quelque chose : « ce dont ».
 
 18. Le métier dont il rêvait est celui qu'il exerce aujourd'hui.
     Pourquoi : Correct : rêver DE ce métier → « dont » ; exercer ce métier → « que ».

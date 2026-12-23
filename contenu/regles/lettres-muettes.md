@@ -26,18 +26,21 @@ Pour trouver la **lettre muette** à la fin d'un mot, pensez à un **mot de la m
 ## Fiche
 
 Beaucoup de mots se terminent par une **lettre qui ne s'entend pas**. Pour la trouver :
-- cherchez un **mot de la même famille** : le lai**t** (lai**t**ier), le galo**p** (galo**p**er), le déb**ut** (déb**ut**er), le tapi**s** (tapi**ss**er), le do**s** (do**ss**ier), le ban**c** (ban**qu**ette) ;
+- cherchez un **mot de la même famille** : le lai**t** (lai**t**ier), le galo**p** (galo**p**er), le débu**t** (débu**t**er), le tapi**s** (tapi**ss**er), le do**s** (do**ss**ier), le ban**c** (ban**qu**ette) ;
 - ou mettez au **féminin** : gran**d** (gran**d**e), peti**t** (peti**t**e), bavar**d** (bavar**d**e).
 
 **Les noms en -ment** formés sur un verbe en **-ier, -ouer, -uer, -yer** gardent le **e** du verbe, qui ne s'entend pas :
 > remercier → remerci**e**ment ; se dévouer → dévou**e**ment ; aboyer → aboi**e**ment.
 
-**Le test** : « Comment dit-on quand on fait l'action ? » ou « au féminin ? ».
+**Le test** : dites un mot de la même famille, ou le féminin, et écoutez la consonne.
+> le sau? → sau**t**er → **saut**
+> chau? → chau**d**e → **chaud**
 
 ## Pour aller plus loin
 
-- Quelques mots n'ont pas de famille qui aide : il faut les retenir (le sirop, le respect).
-- Le **p** de plom**b** s'entend dans plom**b**ier ; le **t** de sau**t** dans sau**t**er.
+- Quelques mots n'ont pas de famille qui aide : il faut les retenir (le foulard, le homard).
+- Parfois, la famille trompe : un **abri** (abriter), un **bijou** (bijoutier) et un **numéro** (numéroter) s'écrivent sans t.
+- Le **b** de plom**b** s'entend dans plom**b**ier ; le **t** de sau**t** dans sau**t**er.
 
 ## Exercices essentiels
 
@@ -93,7 +96,7 @@ Beaucoup de mots se terminent par une **lettre qui ne s'entend pas**. Pour la tr
 14. L'[aboiment → aboiement] du chien m'a réveillé.
     Pourquoi : Formé sur « aboyer » : le e reste, « aboiement ».
 
-15. Il a fait un [saud → saut] de deux mètres.
+15. Il a fait un [sau → saut] de deux mètres.
     Pourquoi : « Sauter » fait entendre le t : « saut ».
 
 16. Le respect est le début de l'amitié.

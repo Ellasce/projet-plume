@@ -23,7 +23,7 @@ Niveau : lycée.
 À la **voix passive**, le sujet **subit** l'action : **être** + participe passé.
 > La lettre **a été écrite** par ma sœur. Les résultats **seront publiés** demain.
 
-Le participe **s'accorde avec le sujet**, comme avec être.
+Le participe **s'accorde avec le sujet**, comme toujours avec être.
 
 ## Fiche
 
@@ -56,8 +56,8 @@ Le participe **s'accorde avec le sujet**, comme avec être.
 3. Les résultats seront [publié → publiés] demain.
    Pourquoi : Accord avec « les résultats » : « publiés ».
 
-4. La décision [sont → est] prise par le directeur.
-   Pourquoi : Le sujet est « la décision » (singulier) : « est ».
+4. La décision est [pris → prise] par le directeur.
+   Pourquoi : Accord avec le sujet « la décision » : « prise ».
 
 5. Ces gâteaux ont été [préparé → préparés] par mon père.
    Pourquoi : Accord avec « ces gâteaux » : « préparés ».
@@ -65,8 +65,8 @@ Le participe **s'accorde avec le sujet**, comme avec être.
 6. Elle a été [élu → élue] présidente.
    Pourquoi : Accord avec « elle » : « élue ».
 
-7. Le match sera [retransmise → retransmis] à la télévision.
-   Pourquoi : Accord avec « le match » (masculin) : « retransmis ».
+7. La finale sera [retransmis → retransmise] à la télévision.
+   Pourquoi : Accord avec « la finale » (féminin) : « retransmise ».
 
 8. Les rues sont [nettoyé → nettoyées] chaque matin.
    Pourquoi : Accord avec « les rues » : « nettoyées ».
@@ -74,7 +74,7 @@ Le participe **s'accorde avec le sujet**, comme avec être.
 9. La salle a été décorée par les élèves.
    Pourquoi : Correct : voix passive, accord avec « la salle ».
 
-10. Ces livres ont été ___ par un même auteur.
+10. Ces livres ont été ___ par le même auteur.
     Choix : **écrits** / écrit
     Pourquoi : Accord avec « ces livres » : « écrits ».
 
@@ -99,8 +99,8 @@ Le participe **s'accorde avec le sujet**, comme avec être.
 14. Les murs seront [repeint → repeints] la semaine prochaine.
     Pourquoi : Accord avec « les murs » : « repeints ».
 
-15. Ce vin se boit frais et se sert à table.
-    Pourquoi : Correct : voix pronominale à sens passif, au singulier comme « ce vin ».
+15. Cette soupe se mange froide et se prépare en dix minutes.
+    Pourquoi : Correct : voix pronominale à sens passif, au singulier comme « cette soupe ».
 
 16. La porte a été ___ par le vent.
     Choix : **ouverte** / ouvert

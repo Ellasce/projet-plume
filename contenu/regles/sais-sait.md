@@ -84,7 +84,7 @@ Niveau : collège.
     Choix : sais / **sait** / c'est
     Pourquoi : Verbe savoir avec « il » : « sait ».
 
-11. Tri : sais, sait ou autre chose ?
+11. Tri : sais ou sait ?
     Colonnes : sais (je, tu) | sait (il, elle, on)
     - je … nager → sais (je, tu)
     - elle … lire → sait (il, elle, on)

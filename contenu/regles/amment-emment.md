@@ -41,6 +41,7 @@ Dans tous les cas, il y a **deux m**.
 ## Pour aller plus loin
 
 - Trois exceptions gardent la forme en **-ement** : lent → **lentement**, présent → **présentement**, véhément → **véhémentement**.
+- **Notamment** ne vient pas d'un adjectif courant : retenez-le avec un **a**.
 - « Fréquemment » vient de « fréquent » : -emment (et non « fréquament »).
 
 ## Exercices essentiels
@@ -91,11 +92,11 @@ Dans tous les cas, il y a **deux m**.
 12. Je me trompe [fréquament → fréquemment] de bus.
     Pourquoi : « Fréquent » se termine par -ent : « fréquemment ».
 
-13. La tortue avance [lemment → lentement].
-    Pourquoi : « Lent » est une exception : « lentement ».
+13. La tortue avance [lentemment → lentement].
+    Pourquoi : « Lent » est une exception : « lentement », en -ement, avec un seul m.
 
-14. Les enfants écoutaient [patiament → patiemment] l'histoire.
-    Pourquoi : « Patient » se termine par -ent : « patiemment ».
+14. Il a plu [abondemment → abondamment] toute la nuit.
+    Pourquoi : « Abondant » se termine par -ant : « abondamment ».
 
 15. Elle a [intelligeamment → intelligemment] résolu le problème.
     Pourquoi : « Intelligent » se termine par -ent : « intelligemment ».

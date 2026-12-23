@@ -4,17 +4,38 @@ Identifiant : conj-subjonctif
 Niveau : lycée
 Résumé : Le i qu'on oublie, et les verbes irréguliers.
 
+## Analyse
+
+Décision demandée : écrire le subjonctif présent, avec le i de -ions, -iez et les radicaux irréguliers.
+Cas de base
+  1. -ions, -iez avec nous et vous, même après y ou i : croyions, voyiez, riions, essayions.
+  2. Avoir et être : aie, aies, ait ; ayons, ayez, soyons, soyez, sans i après le y.
+Cas particuliers et pièges
+  3. Radicaux irréguliers : fasse, aille, puisse, sache, vaille, veuille.
+Niveau : lycée.
+
+## En bref
+
+- Avec nous et vous, on ajoute **-ions, -iez**, même après un y ou un i : que nous croy**ions**, que nous ri**ions**.
+- **Avoir** et **être** font exception : que nous **ayons**, que vous **soyez**.
+- À retenir : que j'**aie**, qu'il **ait**, que je **fasse**, qu'il **aille**.
+
 ## Fiche
 
-Aux 1re et 2e personnes du pluriel, le subjonctif se termine par **-ions, -iez**. Avec les verbes en **-yer, -ier, -ire, -oir**, on oublie souvent ce **i**.
+Aux 1re et 2e personnes du pluriel, le subjonctif se termine par **-ions, -iez**. Avec les verbes en **-yer** et **-ier**, et avec **croire, voir, rire, fuir**, on oublie souvent ce **i**.
 > que nous croyions, que vous voyiez, que nous riions, que nous essayions, que vous payiez
 
 **L'astuce** : remplacez par « que nous **prenions** ». Si on entend **-ions**, il faut le i.
 
 **Avoir et être** :
-> que j'aie, que tu aies, qu'il ait — que nous soyons, que vous soyez (sans i)
+> que j'aie, que tu aies, qu'il ait — que nous ayons, que nous soyons, que vous soyez (pas de i après le y)
 
-**Autres irréguliers** : que je fasse, qu'il aille, qu'ils puissent, que je sache.
+**Autres irréguliers** : que je fasse, qu'il aille, qu'ils puissent, que je sache, qu'il vaille, que je veuille.
+
+## Pour aller plus loin
+
+- **Aller, valoir, vouloir** reprennent un autre radical avec nous et vous : que nous **allions**, que nous **valions**, que nous **voulions**.
+- **Faire, pouvoir, savoir** gardent le même radical partout : que nous **fassions**, que nous **puissions**, que nous **sachions**.
 
 ## Exercices essentiels
 

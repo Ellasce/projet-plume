@@ -47,7 +47,7 @@ Niveau : supérieur.
 
 ## Exercices essentiels
 
-1. Des pommes, j'en ai [mangées → mangé] trois.
+1. Des cerises, nous en avons [cueillies → cueilli] deux paniers.
    Pourquoi : Avec « en », le participe reste invariable.
 
 2. La situation est plus grave que je ne l'avais [pensée → pensé].
@@ -93,8 +93,8 @@ Niveau : supérieur.
 12. Cette histoire, je l'ai [lu → lue] hier.
     Pourquoi : « L' » = cette histoire (un nom précis) : accord.
 
-13. Elle est plus intelligente qu'on ne l'avait [crue → cru].
-    Pourquoi : « L' » = cela (qu'on n'avait cru cela) : invariable.
+13. Ma sœur est arrivée plus tôt que je ne l'avais [crue → cru].
+    Pourquoi : « L' » = cela (je n'avais pas cru cela), pas « ma sœur » : invariable.
 
 14. Des erreurs, nous en avons [corrigées → corrigé] beaucoup.
     Pourquoi : Avec « en » : invariable.

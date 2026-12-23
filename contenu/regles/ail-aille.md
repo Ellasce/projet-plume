@@ -32,7 +32,7 @@ Niveau : collège.
 **Le test** : dites « **un** » ou « **une** » devant le nom.
 
 **Les pièges** :
-- deux noms **masculins** en -euille : le **portefeuille**, le **chèvrefeuille** ;
+- des noms **masculins** en -euille, formés sur « feuille » : le **portefeuille**, le **chèvrefeuille**, le **millefeuille** ;
 - après **c** et **g**, on écrit **-ueil** : l'acc**ueil**, le cerc**ueil**, l'org**ueil** ;
 - les **verbes** s'écrivent -aille, -eille : je trav**aille**, il se rév**eille**.
 
@@ -58,7 +58,7 @@ Niveau : collège.
 5. Le [travaille → travail] est terminé.
    Pourquoi : « Le travail » (nom masculin) : « -ail ».
 
-6. La [paill → paille] sèche au soleil.
+6. La [pail → paille] sèche au soleil.
    Pourquoi : « La paille » est féminin : « -aille ».
 
 7. Il boit une [bouteil → bouteille] d'eau.
@@ -95,7 +95,7 @@ Niveau : collège.
 14. Je [travail → travaille] le samedi.
     Pourquoi : C'est le verbe travailler : « je travaille ».
 
-15. Il garde son orgueil et son portefeuille.
+15. Par orgueil, il cache qu'il a perdu son portefeuille.
     Pourquoi : Correct : « orgueil » (-ueil après g), « portefeuille » (exception).
 
 16. Le ___ sonne à sept heures.

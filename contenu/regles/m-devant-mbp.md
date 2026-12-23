@@ -68,9 +68,9 @@ Niveau : collège.
 9. Il a acheté des bonbons et une lampe.
    Pourquoi : Correct : « bonbon » est une exception (n devant b) ; « lampe » suit la règle (m devant p).
 
-10. Il est ___ de mentir à sa sœur.
-    Choix : **impossible** / inpossible
-    Pourquoi : Devant p : m.
+10. Nous avons ___ nos réponses.
+    Choix : **comparé** / conparé
+    Pourquoi : Devant p : m, « comparé ».
 
 11. Tri : m ou n ?
     Colonnes : m | n

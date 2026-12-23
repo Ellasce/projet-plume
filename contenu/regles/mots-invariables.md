@@ -26,7 +26,7 @@ Ces mots ne changent **jamais**. Il faut retenir leur orthographe :
 
 ## Fiche
 
-Les **mots invariables** (adverbes, prépositions, conjonctions) ne s'accordent jamais. Comme ils sont très fréquents, il faut connaître leur orthographe.
+Les **mots invariables** (adverbes, prépositions, conjonctions, et le déterminant « plusieurs ») ne s'accordent jamais. Comme ils sont très fréquents, il faut connaître leur orthographe.
 
 - **Avec un s final** : plusieurs, autrefois, quelquefois, dehors, depuis, alors.
 - **Sans s final** : beaucoup, souvent, ensemble, maintenant, combien, pendant.
@@ -34,7 +34,7 @@ Les **mots invariables** (adverbes, prépositions, conjonctions) ne s'accordent 
 
 **Les pièges** :
 - **plusieurs** prend toujours un s, même s'il ne s'entend pas : **plusieurs** livres.
-- **ensemble** ne prend jamais de s, même au pluriel : nous travaillons **ensemble**.
+- L'adverbe **ensemble** ne prend jamais de s, même après un pluriel : nous travaillons **ensemble**.
 - **beaucoup** se termine par un p muet.
 
 ## Pour aller plus loin

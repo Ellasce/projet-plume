@@ -71,9 +71,9 @@ Niveau : lycée.
 9. Il a les yeux bleus et les cheveux châtain clair.
    Pourquoi : Correct : « bleus » (adjectif simple) s'accorde ; « châtain clair » (deux mots) reste invariable.
 
-10. Elle a acheté des sandales ___.
-    Choix : **marron** / marrons
-    Pourquoi : « Marron » est un nom employé comme couleur : invariable.
+10. Elle a acheté des coussins ___.
+    Choix : **moutarde** / moutardes
+    Pourquoi : « Moutarde » est un nom employé comme couleur : invariable.
 
 11. Tri : la couleur s'accorde-t-elle ? « des robes … »
     Colonnes : s'accorde | invariable
@@ -96,8 +96,8 @@ Niveau : lycée.
 14. La mer avait des reflets [vert-bleus → vert-bleu].
     Pourquoi : Couleur composée (vert-bleu) : invariable.
 
-15. Des drapeaux [bleus, blancs et rouges → bleu, blanc et rouge] flottaient sur la mairie.
-    Pourquoi : Il s'agit de drapeaux tricolores : chacun porte les trois couleurs, qui restent invariables.
+15. Des drapeaux français [bleus, blancs et rouges → bleu, blanc et rouge] flottaient sur la mairie.
+    Pourquoi : Chaque drapeau français porte les trois couleurs, qui restent invariables.
 
 16. Des tulipes [mauve → mauves] ont fleuri au printemps.
     Pourquoi : « Mauve » est une exception : il s'accorde.

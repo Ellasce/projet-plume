@@ -32,7 +32,7 @@ Niveau : lycée.
 **L'ordre** : le pronom complément direct (**le, la, les**) passe **avant** l'autre (**moi, toi, lui, nous, leur**).
 > donne-le-moi, envoie-la-lui, rends-les-leur
 
-**Le s devant en et y** : les verbes en -er et le verbe aller, qui n'ont pas de s à l'impératif, en prennent un devant **en** et **y**, pour la liaison.
+**Le s devant en et y** : les verbes en -er, le verbe aller et les verbes comme cueillir ou offrir, qui n'ont pas de s à l'impératif avec « tu », en prennent un devant **en** et **y**, pour la liaison.
 > va → **vas-y** ; mange → **manges-en** ; cueille → **cueilles-en**
 
 **Les pièges** :
@@ -61,8 +61,8 @@ Niveau : lycée.
 5. Ces livres, [rends-leur-les → rends-les-leur].
    Pourquoi : « Les » (complément direct) passe avant « leur ».
 
-6. [Donne-moi-le → Donne-le-moi] tout de suite.
-   Pourquoi : L'ordre est « le » puis « moi » : « donne-le-moi ».
+6. Ton dessin ? [Montre-moi-le → Montre-le-moi] tout de suite !
+   Pourquoi : L'ordre est « le » puis « moi » : « montre-le-moi ».
 
 7. [Ne donne-le-moi pas → Ne me le donne pas].
    Pourquoi : À la forme négative, les pronoms se placent devant le verbe.

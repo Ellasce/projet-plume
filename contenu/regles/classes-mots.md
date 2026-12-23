@@ -2,11 +2,11 @@
 
 Identifiant : classes-mots
 Niveau : collège
-Résumé : Nom, verbe, adjectif, adverbe, déterminant, pronom, préposition, conjonction : reconnaitre la classe d'un mot pour bien l'accorder.
+Résumé : Nom, verbe, adjectif, adverbe, déterminant, pronom, préposition, conjonction : reconnaître la classe d'un mot pour bien l'accorder.
 
 ## Analyse
 
-Décision demandée : reconnaitre la classe (la nature) d'un mot dans une phrase.
+Décision demandée : reconnaître la classe (la nature) d'un mot dans une phrase.
 Cas de base
   1. Mots variables : nom (chat), déterminant (le, mon, ces), adjectif (grand), pronom
      (il, celui-ci), verbe (courir).
@@ -41,11 +41,11 @@ Niveau : collège.
 
 **Le test** : peut-on mettre « le » ou « un » devant ? → **nom**. Peut-on le conjuguer ? → **verbe**. Peut-on le mettre au féminin pour qualifier un nom ? → **adjectif**.
 
-**Le piège** : un même mot change de classe selon la phrase. Il **mange** (verbe) ; le **manger** (nom) ; il parle **fort** (adverbe) ; un café **fort** (adjectif).
+**Le piège** : un même mot change de classe selon la phrase. Nous allons **dîner** (verbe) ; le **dîner** est prêt (nom) ; il parle **fort** (adverbe) ; un café **fort** (adjectif).
 
 ## Pour aller plus loin
 
-- La classe d'un mot ne change pas sa fonction : un nom peut être sujet, COD, complément…
+- Ne confondez pas la **classe** d'un mot (ce qu'il est) et sa **fonction** (son rôle dans la phrase) : un nom peut être sujet, COD, complément…
 - Les adverbes en **-ment** viennent souvent d'un adjectif : lent → lentement.
 
 ## Exercices essentiels
@@ -82,8 +82,8 @@ Niveau : collège.
    Choix : **déterminant** / pronom / nom
    Pourquoi : « Mes » se place devant le nom « amis » : déterminant possessif.
 
-9. Dans cette phrase, « très » est un adverbe : le gâteau est très bon.
-   Pourquoi : Correct : « très » modifie l'adjectif « bon » et ne s'accorde pas.
+9. Ces fraises sont très sucrées et vraiment délicieuses.
+   Pourquoi : Correct : les adjectifs « sucrées » et « délicieuses » s'accordent avec « fraises » ; les adverbes « très » et « vraiment » sont invariables.
 
 10. Dans « hélas, il est parti », « hélas » est une ___.
     Choix : **interjection** / conjonction / adverbe

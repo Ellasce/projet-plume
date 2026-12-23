@@ -4,6 +4,23 @@ Identifiant : conj-imperatif
 Niveau : lycée
 Résumé : Pas de s à la 2e personne pour les verbes en -er… et quelques autres.
 
+## Analyse
+
+Décision demandée : écrire ou non un s à la 2e personne du singulier de l'impératif, et connaître les formes irrégulières.
+Cas de base
+  1. Sans s : verbes en -er, aller, cueillir, offrir, ouvrir, souffrir ; avoir, savoir, vouloir.
+  2. Avec s : les autres verbes (prends, finis, viens).
+Cas particuliers et pièges
+  3. S ajouté devant les pronoms en et y : vas-y, manges-en.
+  4. Soyez, ayez, sans i après le y ; veuillez ; dites, faites.
+Niveau : lycée.
+
+## En bref
+
+- **Pas de s** avec « tu » pour les verbes en **-er**, **aller**, **ouvrir**, **cueillir** : mange, va, ouvre, cueille.
+- **Un s** pour la plupart des autres : prend**s**, fini**s**, vien**s**.
+- À retenir : **aie**, **sache**, **soyez**, **ayez**, **veuillez**.
+
 ## Fiche
 
 À la 2e personne du singulier, il n'y a **pas de s** :
@@ -13,9 +30,15 @@ Résumé : Pas de s à la 2e personne pour les verbes en -er… et quelques autr
 
 Les autres verbes gardent le s : **prends, finis, fais, viens**.
 
-**Exception** : devant **en** et **y**, on ajoute un s pour la prononciation : **vas-y**, **manges-en**, **cueilles-en**.
+**Exception** : devant les pronoms **en** et **y**, on ajoute un s pour la prononciation : **vas-y**, **manges-en**, **cueilles-en**.
 
-**Être, avoir, vouloir** : **sois, soyons, soyez** (sans i) ; **aie, ayons, ayez** ; **veuillez**.
+**Être, avoir, vouloir** : **sois, soyons, soyez** ; **aie, ayons, ayez** (pas de i après le y) ; **veuillez**.
+
+**Dire et faire** : avec « vous », **dites** et **faites**, comme au présent.
+
+## Pour aller plus loin
+
+- **Vouloir** a aussi les formes **veux, voulons, voulez**, surtout dans « ne m'en **voulez** pas ». Pour une demande polie, on écrit **veuillez**.
 
 ## Exercices essentiels
 
@@ -72,8 +95,9 @@ Les autres verbes gardent le s : **prends, finis, fais, viens**.
    Source : Verbiste
 
 11. vouloir · vous · impératif présent → veuillez
-   Pièges : voulez, veuille
-   Pourquoi : « vouloir » à l'impératif présent : veuille, veuillons, veuillez.
+   Pièges : veuilliez, veuille
+   Aussi accepté : voulez
+   Pourquoi : « vouloir » à l'impératif présent : veuille, veuillons, veuillez. « Voulez » s'emploie surtout dans « ne m'en voulez pas ».
    Source : Verbiste
 
 12. dire · vous · impératif présent → dites

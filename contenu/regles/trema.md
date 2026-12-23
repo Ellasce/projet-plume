@@ -32,7 +32,9 @@ Sans tréma, les voyelles se lisent ensemble : **mais** se lit « mè », **maï
 
 **Le test** : prononcez le mot. Entendez-vous deux sons séparés (na-if) ? → tréma.
 
-**Le piège** : au féminin, **aigu** et **ambigu** font **aiguë** et **ambiguë** ; depuis les rectifications de 1990, on peut aussi écrire **aigüe** et **ambigüe**.
+**Les pièges** :
+- Pas de tréma quand un accent sépare déjà les deux voyelles : **poète**, **réel**, **théâtre**.
+- Au féminin, **aigu** et **ambigu** font **aiguë** et **ambiguë** ; depuis les rectifications de 1990, on peut aussi écrire **aigüe** et **ambigüe**.
 
 ## Pour aller plus loin
 
@@ -53,8 +55,8 @@ Sans tréma, les voyelles se lisent ensemble : **mais** se lit « mè », **maï
 4. Il est un peu [égoiste → égoïste].
    Pourquoi : On prononce « égo-iste » : tréma sur le i.
 
-5. Ils se [haissent → haïssent].
-   Pourquoi : On prononce « ha-issent » : tréma sur le i.
+5. Une grande [mosaique → mosaïque] décore le sol du hall.
+   Pourquoi : On prononce « mosa-ique » : tréma sur le i.
 
 6. C'est l'[héroine → héroïne] du roman.
    Pourquoi : On prononce « héro-ine » : tréma sur le i.
@@ -66,21 +68,21 @@ Sans tréma, les voyelles se lisent ensemble : **mais** se lit « mè », **maï
 8. Le [canoe → canoë] glisse sur la rivière.
    Pourquoi : On prononce « cano-é » : tréma sur le e.
 
-9. Le canoë de mon aïeul est rangé dans le garage.
-   Pourquoi : Correct : « canoë », « aïeul » prennent un tréma.
+9. Cette coïncidence inouïe a surpris tout le monde.
+   Pourquoi : Correct : on prononce « co-incidence » et « inou-ie », donc un tréma sur le i.
 
-10. Le ___ est une céréale.
-    Choix : **maïs** / mais
-    Pourquoi : La céréale : « maïs », avec un tréma.
+10. Je voulais sortir, ___ il pleut trop.
+    Choix : **mais** / maïs
+    Pourquoi : La conjonction se lit « mè », en un seul son : « mais », sans tréma.
 
 11. Tri : avec ou sans tréma ?
     Colonnes : avec tréma | sans tréma
-    - na…f (na-if) → avec tréma
-    - m…s (conjonction « mais ») → sans tréma
-    - No…l → avec tréma
-    - h…e (une haie) → sans tréma
-    - égo…ste → avec tréma
-    - p…n (le pain) → sans tréma
+    - un homme na…f → avec tréma
+    - petit, ma…s costaud → sans tréma
+    - Joyeux No…l → avec tréma
+    - une ha…e de jardin → sans tréma
+    - un geste égo…ste → avec tréma
+    - du pa…n frais → sans tréma
     Pourquoi : Deux voyelles prononcées séparément : tréma. Un seul son : pas de tréma.
 
 ## Exercices avancés

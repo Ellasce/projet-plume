@@ -68,8 +68,8 @@ Le subjonctif passé se forme avec **avoir** ou **être au subjonctif** + le par
 7. Il est possible qu'elle [ait → soit] tombée.
    Pourquoi : « Tomber » se conjugue avec être : « qu'elle soit tombée ».
 
-8. Je ne crois pas qu'il [a → ait] dit la vérité.
-   Pourquoi : « Je ne crois pas que » + subjonctif : « qu'il ait dit ».
+8. C'est dommage qu'il [a → ait] manqué le début du film.
+   Pourquoi : « C'est dommage que » + subjonctif : « qu'il ait manqué ».
 
 9. Je suis heureux que tu sois venu et que tu aies aimé le repas.
    Pourquoi : Correct : « sois venu » (venir, avec être) et « aies aimé » (aimer, avec avoir).
@@ -106,5 +106,5 @@ Le subjonctif passé se forme avec **avoir** ou **être au subjonctif** + le par
     Choix : **soit** / ait / est
     Pourquoi : « Partir » se conjugue avec être, et « douter que » demande le subjonctif : « soit ».
 
-17. Je ne pense pas qu'ils [sont → soient] déjà arrivés.
-    Pourquoi : « Je ne pense pas que » + subjonctif ; « arriver » se conjugue avec être : « soient ».
+17. Il se peut qu'ils [sont → soient] déjà arrivés.
+    Pourquoi : « Il se peut que » + subjonctif ; « arriver » se conjugue avec être : « soient ».

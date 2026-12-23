@@ -96,15 +96,15 @@ Niveau : supérieur.
 13. Elle est [sensée → censée] être en vacances.
     Pourquoi : « Supposée être en vacances » : « censée ».
 
-14. C'est la réponse la plus [censée → sensée].
+14. De toutes ces solutions, c'est la plus [censée → sensée].
     Pourquoi : « La plus raisonnable » : « sensée ».
 
 15. Une proposition sensée est censée convaincre.
     Pourquoi : Correct : « sensée » (raisonnable), puis « censée convaincre » (supposée convaincre).
 
-16. Voilà un conseil ___.
+16. Il serait plus ___ de partir avant la nuit.
     Choix : **sensé** / censé
-    Pourquoi : « Un conseil raisonnable » : « sensé ».
+    Pourquoi : « Il serait plus raisonnable de partir » : « sensé ».
 
 17. Ils sont [censé → censés] partir à midi.
     Pourquoi : « Censé » s'accorde avec « ils » : « censés ».

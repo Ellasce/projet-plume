@@ -81,7 +81,7 @@ Niveau : collège.
    Choix : **pin** / pain / peint
    Pourquoi : C'est le bois d'un arbre : « pin ».
 
-8. Trempe ton [peint → pain] dans la soupe.
+8. Trempe ton [pin → pain] dans la soupe.
    Pourquoi : On le mange avec la soupe : « pain ».
 
 9. Assise sous un pin, Rosa coupe des tranches de pain.

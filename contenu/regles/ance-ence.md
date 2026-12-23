@@ -32,11 +32,12 @@ Le **nom** garde la voyelle de l'**adjectif** de la même famille :
 
 **Le test** : cherchez l'adjectif de la même famille. « Une personne pati**e**nte » → pati**e**nce.
 
-Quand il n'y a pas d'adjectif voisin, il faut retenir le mot : la confi**ance**, la ch**ance**, la naiss**ance**, la vac**ance** ; la sci**ence**, la consci**ence**, l'exist**ence**.
+Quand il n'y a pas d'adjectif voisin, il faut retenir le mot : la confi**ance**, la ch**ance**, la naiss**ance**, les vac**ances** ; la sci**ence**, la consci**ence**.
 
 ## Pour aller plus loin
 
 - Le même lien vaut pour l'adverbe : prud**e**nt → prud**e**nce → prud**e**mment ; élég**a**nt → élég**a**nce → élég**a**mment.
+- Deux exceptions : exige**ant** → l'exig**ence** ; exist**ant** → l'exist**ence**.
 - Attention aux paires participe / adjectif : différ**a**nt (participe) / différ**e**nt (adjectif) → la différ**e**nce ; néglige**a**nt / néglig**e**nt → la néglig**e**nce.
 
 ## Exercices essentiels
@@ -78,9 +79,9 @@ Quand il n'y a pas d'adjectif voisin, il faut retenir le mot : la confi**ance**,
     - l'urg… → -ence
     - la croiss… → -ance
     - l'intellig… → -ence
-    - la vac… → -ance
+    - la naiss… → -ance
     - la prud… → -ence
-    Pourquoi : Abondant, croissant → -ance. Urgent, intelligent, prudent → -ence. Vacance : à retenir.
+    Pourquoi : Abondant, croissant → -ance. Urgent, intelligent, prudent → -ence. Naissance : à retenir.
 
 ## Exercices avancés
 
@@ -100,5 +101,5 @@ Quand il n'y a pas d'adjectif voisin, il faut retenir le mot : la confi**ance**,
     Choix : **cohérence** / cohérance
     Pourquoi : Adjectif « cohérent » (-ent) : nom « cohérence ».
 
-17. C'est une infirmière très [compétante → compétente].
+17. Notre nouvelle avocate est très [compétante → compétente].
     Pourquoi : Famille de « compétence » : adjectif en « -ent », « compétente ».

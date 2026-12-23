@@ -4,6 +4,13 @@ Identifiant : conj-base-imparfait
 Niveau : collège
 Résumé : Les mêmes terminaisons pour tous les verbes : -ais, -ais, -ait…
 
+## En bref
+
+Les terminaisons sont les mêmes pour tous les verbes : **-ais, -ais, -ait, -ions, -iez, -aient**.
+- On part de « nous » au présent : nous **finiss**ons → je **finiss**ais.
+- Une exception : **être** → j'**étais**.
+- N'oubliez pas le **i** avec nous et vous : nous étudi**ions**, vous pay**iez**.
+
 ## Fiche
 
 L'imparfait a **les mêmes terminaisons pour tous les verbes** : **-ais, -ais, -ait, -ions, -iez, -aient**.
@@ -13,7 +20,7 @@ L'imparfait a **les mêmes terminaisons pour tous les verbes** : **-ais, -ais, -
 Seule exception : **être** → j'**étais**.
 
 **Pièges** :
-- avec les verbes en **-ier** et **-yer**, on garde le i ou le y du radical **et** celui de la terminaison : nous étud**ii**ons, vous cr**ii**ez, nous voy**i**ons ;
+- avec les verbes en **-ier** et **-yer**, et avec **rire** et **voir**, on garde le i ou le y du radical **et** on ajoute le i de la terminaison : nous étud**ii**ons, vous cr**ii**ez, vous pa**yi**ez, nous r**ii**ons, nous vo**yi**ons ;
 - avec manger et commencer, on garde le e ou le ç devant a : je mang**e**ais, il commen**ç**ait.
 
 ## Exercices essentiels

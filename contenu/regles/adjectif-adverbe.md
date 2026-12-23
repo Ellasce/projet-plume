@@ -70,9 +70,9 @@ Quand ils décrivent un **nom**, ce sont de vrais adjectifs : ils **s'accordent*
 9. Ces roses sont belles et sentent bon.
    Pourquoi : Correct : « belles » (attribut, accordé), « bon » (après « sentir », invariable).
 
-10. Ces bijoux coûtent ___.
-    Choix : **cher** / chers
-    Pourquoi : Après le verbe « coûter » : invariable.
+10. Les hirondelles volent ___ ce soir.
+    Choix : **bas** / basses
+    Pourquoi : Voler comment ? bas : adverbe, invariable.
 
 11. Tri : adverbe ou adjectif ?
     Colonnes : adverbe (invariable) | adjectif (accordé)
@@ -95,8 +95,8 @@ Quand ils décrivent un **nom**, ce sont de vrais adjectifs : ils **s'accordent*
 14. Elles voient [claires → clair] dans son jeu.
     Pourquoi : « Voir clair » : invariable.
 
-15. Des voix fortes chantaient fort dans la rue.
-    Pourquoi : Correct : « fortes » qualifie « voix », « fort » modifie « chantaient ».
+15. Ils ont des voix fortes, mais ils chantent faux.
+    Pourquoi : Correct : « fortes » qualifie « voix » (accord), « faux » modifie « chantent » (invariable).
 
 16. Ces pommes sont ___.
     Choix : **chères** / cher

@@ -12,7 +12,7 @@ Cas de base
      la chaleur, la douleur, la valeur, l'odeur).
   2. Exceptions : l'heure, la demeure, le beurre (avec deux r).
 Cas particuliers et pièges
-  3. Les adjectifs en -eur prennent un e au féminin : meilleure, intérieure, supérieure,
+  3. Des adjectifs en -eur prennent un e au féminin (mais trompeur → trompeuse) : meilleure, intérieure, supérieure,
      majeure, mineure.
 Niveau : collège.
 
@@ -20,7 +20,7 @@ Niveau : collège.
 
 - les **noms** en **-eur** n'ont **pas de e**, même au féminin : la p**eur**, la coul**eur** ;
 - sauf : l'h**eure**, la dem**eure**, le b**eurre** ;
-- les **adjectifs** prennent un **e** au féminin : une meill**eure** idée.
+- des **adjectifs** comme **meilleur** prennent un **e** au féminin : une meill**eure** idée.
 
 ## Fiche
 
@@ -30,14 +30,16 @@ Niveau : collège.
 
 **Exceptions à retenir** : l'**heure**, la **demeure**, le **beurre** (avec deux r).
 
-**Les adjectifs** en -eur prennent un **e** au féminin, comme les autres adjectifs :
+**Des adjectifs** comme meilleur, intérieur, supérieur ou mineur prennent un **e** au féminin :
 > un meilleur ami → une **meilleure** amie ; un mur intérieur → une cour **intérieure**
 
-**Le test** : est-ce un nom ? → **-eur**, sans e (sauf heure, demeure, beurre). Est-ce un adjectif au féminin ? → **-eure**.
+**Le test** : est-ce un nom ? → **-eur**, sans e (sauf heure, demeure, beurre). Est-ce un adjectif comme « meilleur », au féminin ? → **-eure**.
 
 ## Pour aller plus loin
 
 - Les adjectifs en **-eur** qui comparent : supérieure, inférieure, extérieure, antérieure, majeure, mineure.
+- D'autres adjectifs changent de terminaison : tromp**eur** → tromp**euse**, rêv**eur** → rêv**euse**.
+- Des noms de métier prennent aussi un e au féminin : une profess**eure**, une ingéni**eure**.
 - **Sœur** suit la règle des noms : pas de e final.
 
 ## Exercices essentiels
@@ -48,7 +50,7 @@ Niveau : collège.
 2. Elle adore cette [couleure → couleur].
    Pourquoi : Nom en « -eur » : pas de e, « couleur ».
 
-3. Il est quelle [heur → heure] ?
+3. Sais-tu quelle [heur → heure] il est ?
    Pourquoi : Exception : « heure » prend un e.
 
 4. La [fleure → fleur] a fané.

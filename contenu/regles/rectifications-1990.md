@@ -16,7 +16,7 @@ Cas de base
   3. Accent grave selon la prononciation : évènement, règlementaire, je cèderai.
   4. Verbes en -eler, -eter : accent grave plutôt que consonne double (il ruissèle,
      il étiquète), sauf appeler, jeter et leurs dérivés (il appelle, il jette).
-  5. Noms composés verbe + nom : singulier au singulier, pluriel au pluriel
+  5. Noms composés verbe + nom ou préposition + nom : singulier au singulier, pluriel au pluriel
      (un pèse-lettre, des pèse-lettres ; des après-midis).
 Cas particuliers et pièges
   6. Soudures : portemonnaie, weekend, entretemps ; tréma déplacé : aigüe, ambigüe.
@@ -35,7 +35,7 @@ Depuis **1990**, des graphies **rectifiées** sont admises, à côté des graphi
 Les **rectifications de 1990** proposent des graphies plus régulières. Elles sont recommandées, mais **les deux orthographes restent correctes**.
 
 **1. L'accent circonflexe sur i et u disparait** : connaitre, il parait, il plait, une boite, une ile, le cout, une flute, s'entrainer.
-Il reste dans les **terminaisons verbales** (nous fûmes, vous fûtes, qu'il fût) et dans **dû, mûr, sûr, jeûne**, pour les distinguer de du, mur, sur, jeune.
+Il reste dans les **terminaisons verbales** (nous fûmes, vous fûtes, qu'il fût) et dans **dû, mûr, sûr, jeûne**, pour les distinguer de du, mur, sur, jeune. Pour **mûr** et **sûr**, seul le masculin singulier est concerné : les graphies **mure**, **sure**, **murs**, **surs** sont admises à côté de mûre, sûre, mûrs, sûrs.
 
 **2. Les nombres** prennent des traits d'union partout : **vingt-et-un**, **trois-cents**, **deux-mille-vingt**.
 
@@ -43,7 +43,7 @@ Il reste dans les **terminaisons verbales** (nous fûmes, vous fûtes, qu'il fû
 
 **4. Les verbes en -eler et -eter** prennent un accent grave : il **ruissèle**, il **étiquète**, il **renouvèle**. Exceptions : **appeler** et **jeter** gardent la consonne double (il appelle, il jette).
 
-**5. Les noms composés verbe + nom** suivent la règle des noms simples : un **pèse-lettre**, des **pèse-lettres** ; un **après-midi**, des **après-midis**.
+**5. Les noms composés verbe + nom ou préposition + nom** suivent la règle des noms simples : un **pèse-lettre**, des **pèse-lettres** ; un **après-midi**, des **après-midis**.
 
 **6. Soudures et tréma** : **portemonnaie**, **weekend**, **entretemps** ; **aigüe**, **ambigüe** (le tréma sur la voyelle prononcée).
 
@@ -66,7 +66,7 @@ Il reste dans les **terminaisons verbales** (nous fûmes, vous fûtes, qu'il fû
 3. Il [appèle → appelle] son frère tous les soirs.
    Pourquoi : « Appeler » fait partie des exceptions : il garde la consonne double, « il appelle ».
 
-4. Elle est [sure → sûre] de son choix.
+4. Il est [sur → sûr] de son choix.
    Pourquoi : « Sûr » garde son accent, même en orthographe rectifiée, pour le distinguer de « sur ».
 
 5. En orthographe rectifiée, le nombre 21 s'écrit ___.
@@ -79,7 +79,7 @@ Il reste dans les **terminaisons verbales** (nous fûmes, vous fûtes, qu'il fû
 7. Il [jète → jette] ses vieux papiers.
    Pourquoi : « Jeter » fait partie des exceptions : il garde la consonne double, « il jette ».
 
-8. Ces fruits ne sont pas encore [murs → mûrs].
+8. Ce fruit n'est pas encore [mur → mûr].
    Pourquoi : « Mûr » garde son accent, même en orthographe rectifiée, pour le distinguer de « mur ».
 
 9. Il connait bien cet évènement et il s'entraine chaque weekend.

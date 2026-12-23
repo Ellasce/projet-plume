@@ -33,7 +33,7 @@ Niveau : collège.
 ## Fiche
 
 - **père** est le papa : mon **père**, le grand-**père**.
-- **paire** désigne deux choses qui vont ensemble : une **paire** de chaussures, une **paire** de lunettes.
+- **paire** désigne deux choses qui vont ensemble : une **paire** de chaussures. On l'emploie aussi pour un objet fait de deux parties semblables : une **paire** de lunettes, une **paire** de ciseaux.
 - **pair** se dit d'un nombre qui se divise par deux : 2, 4 et 6 sont des nombres **pairs**.
 - **perd** vient du verbe **perdre** : il **perd** ses clés ; je **perds**, tu **perds**.
 

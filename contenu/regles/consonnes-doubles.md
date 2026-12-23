@@ -31,20 +31,20 @@ Niveau : collège.
 
 **Les verbes en ap-, ac-, af-, at-** doublent le plus souvent la consonne :
 > **app**orter, **app**eler, **app**araître — **acc**ompagner, **acc**ueillir — **aff**irmer — **att**endre, **att**raper
-Exceptions courantes : **ap**ercevoir, **ap**aiser, **ap**latir, **ac**heter, **at**elier.
+Exceptions courantes : **ap**ercevoir, **ap**aiser, **ap**latir, **ac**heter ; et le nom **at**elier.
 
 **Les féminins** en **-enne, -onne, -ette, -elle** doublent la consonne : chie**nne**, bo**nne**, ne**tte**, crue**lle**.
 
 **La famille du mot** aide souvent : te**rr**e → te**rr**ain, do**nn**er → do**nn**ée.
 
 **Les pièges** (à apprendre) :
-- un seul p dans **apercevoir**, deux p dans **développer** et **enveloppe** ;
-- deux c dans **occasion**, deux t dans **carotte**.
+- un seul p dans **apercevoir**, deux p dans **développer**, **enveloppe** et **frapper** ;
+- deux c dans **occasion**, deux t dans **carotte**, deux n dans **ennemi**.
 
 ## Pour aller plus loin
 
 - Des familles qui changent : **honneur** (deux n) mais **honorer** (un n) ; **sonner** (deux n) mais **sonore** ; **charrette** (deux r) mais **chariot** (un r, ou **charriot** depuis les rectifications de 1990).
-- **Imbécile** prend un seul l, mais **imbécillité** en prend deux.
+- **Imbécile** prend un seul l, mais **imbécillité** en prend deux (ou un seul, **imbécilité**, depuis 1990).
 
 ## Exercices essentiels
 
@@ -53,6 +53,7 @@ Exceptions courantes : **ap**ercevoir, **ap**aiser, **ap**latir, **ac**heter, **
 
 2. Elle a fini par [aparaître → apparaître] sur scène.
    Pourquoi : Verbe en ap- : « apparaître ».
+   Aussi accepté : apparaitre
 
 3. Je n'ai pas pu [appercevoir → apercevoir] le sommet.
    Pourquoi : Exception : « apercevoir » ne prend qu'un seul p.
@@ -75,7 +76,7 @@ Exceptions courantes : **ap**ercevoir, **ap**aiser, **ap**latir, **ac**heter, **
 9. Le chat a fini par attraper la balle.
    Pourquoi : Correct : « attraper » (verbe en at-, deux t).
 
-10. J'ai aperçu une ___ dans le jardin.
+10. J'ai râpé une ___ pour la salade.
     Choix : **carotte** / carrote / carote
     Pourquoi : « Carotte » : un r, deux t.
 
@@ -94,7 +95,7 @@ Exceptions courantes : **ap**ercevoir, **ap**aiser, **ap**latir, **ac**heter, **
 12. Cette entreprise veut [dévelloper → développer] ses ventes.
     Pourquoi : « Développer » : un l, deux p.
 
-13. Il a fait cela pour l'[honeur → honneur] de sa famille.
+13. Nous organisons une fête en l'[honeur → honneur] de Samira.
     Pourquoi : « Honneur » prend deux n (mais « honorer » n'en prend qu'un).
 
 14. Nous sommes très [honnorés → honorés] de votre visite.

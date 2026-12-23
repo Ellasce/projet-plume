@@ -22,7 +22,7 @@ Niveau : collège.
 
 ## En bref
 
-Le radical de ces verbes change pour garder le même son :
+Le radical de ces verbes change à certaines formes :
 - **-cer** : **ç** devant a et o → nous commen**ç**ons ;
 - **-ger** : **ge** devant a et o → nous man**ge**ons ;
 - **-eler / -eter** : j'ach**è**te, mais j'appe**ll**e, je je**tt**e ;
@@ -30,16 +30,16 @@ Le radical de ces verbes change pour garder le même son :
 
 ## Fiche
 
-Le radical de ces verbes change pour garder le même son.
+Le radical de ces verbes change à certaines formes.
 
 - **-cer** : on écrit **ç** devant **a** et **o** pour garder le son « s » : nous commen**ç**ons, il lan**ç**ait.
 - **-ger** : on ajoute un **e** devant **a** et **o** pour garder le son « j » : nous man**ge**ons, je man**ge**ais.
-- **-eler / -eter** : devant une syllabe muette, la plupart prennent un **accent grave** : j'ach**è**te, il g**è**le, il p**è**le. Mais **appeler** et **jeter** doublent la consonne : j'appe**ll**e, je je**tt**e.
+- **-eler / -eter** : devant une syllabe muette, la plupart prennent un **accent grave** : j'ach**è**te, il g**è**le, il p**è**le. Mais **appeler** et **jeter** doublent la consonne : j'appe**ll**e, je je**tt**e. **Lever** prend aussi l'accent grave : il l**è**ve.
 - **-yer** : le **y** devient **i** devant un **e muet** : j'emplo**i**e, tu essu**i**es, il nettoi**e**ra.
 
 **Les pièges** :
 - Devant **i** ou un **e** qui se prononce, rien ne change : nous nag**i**ons, nous app**el**ons, nous empl**oy**ons.
-- Pour **payer**, les deux formes sont admises : je paie ou je paye.
+- Pour les verbes en **-ayer**, comme **payer**, les deux formes sont admises : je paie ou je paye.
 
 ## Pour aller plus loin
 
@@ -110,7 +110,7 @@ Le radical de ces verbes change pour garder le même son.
 18. jeter · ils · futur → jetteront
     Pièges : jèteront, jeteront
 
-19. Hier, il [plongait → plongeait] dans la piscine.
+19. Enfant, il [plongait → plongeait] sans peur dans la piscine.
     Pourquoi : Devant « a », on ajoute un e après le g : « plongeait ».
 
 20. Les enfants rangent leur chambre et nous [rangons → rangeons] la nôtre.

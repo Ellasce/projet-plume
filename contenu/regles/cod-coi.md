@@ -31,11 +31,11 @@ Pour les pronoms : COD → **le, la, les** ; COI avec « à » → **lui, leur**
 ## Fiche
 
 - Le **complément d'objet direct (COD)** se rattache au verbe **sans préposition**. On le trouve avec la question **« quoi ? »** ou **« qui ? »** : je lis **un livre** (je lis quoi ?).
-- Le **complément d'objet indirect (COI)** se rattache au verbe avec **à** ou **de**. On le trouve avec **« à qui ? à quoi ? de quoi ? »** : je parle **à mon voisin**, je me souviens **de cette histoire**.
+- Le **complément d'objet indirect (COI)** se rattache au verbe avec **à** ou **de**. On le trouve avec **« à qui ? à quoi ? de qui ? de quoi ? »** : je parle **à mon voisin**, je me souviens **de cette histoire**.
 
 **Pour choisir le pronom** :
 - un COD se remplace par **le, la, les, l'** : je vois ma sœur → je **la** vois ;
-- un COI avec « à » se remplace par **lui, leur** : je parle à ma sœur → je **lui** parle.
+- un COI avec « à » qui désigne une personne se remplace en général par **lui, leur** : je parle à ma sœur → je **lui** parle.
 
 **Les pièges** :
 - On **aide** quelqu'un (COD) : je **l'**aide (et non « je lui aide »).
@@ -45,6 +45,8 @@ Pour les pronoms : COD → **le, la, les** ; COI avec « à » → **lui, leur**
 
 - Un verbe peut avoir deux compléments : je donne **un livre** (COD) **à Paul** (complément d'objet second, ou COS) → je **le lui** donne.
 - Le COD est important pour l'accord du participe passé avec avoir : la lettre **que** j'ai écrit**e** (« que » est COD, placé avant).
+- Après **être, sembler, devenir**, le groupe qui répond à « quoi ? » n'est pas un COD, mais un **attribut du sujet** : elle devient **pilote**.
+- Avec **penser à** et **tenir à**, on garde « à » pour une personne : je pense à mes amis → je pense **à eux**. Pour une chose, on emploie **y** : j'**y** pense.
 
 ## Exercices essentiels
 
@@ -82,7 +84,7 @@ Pour les pronoms : COD → **le, la, les** ; COI avec « à » → **lui, leur**
     Choix : **le** / lui
     Pourquoi : On rencontre quelqu'un (sans préposition) : COD, « le ».
 
-11. Tri : le complément souligné en majuscules est-il un COD ou un COI ?
+11. Tri : le complément en majuscules est-il un COD ou un COI ?
     Colonnes : COD (sans préposition) | COI (à, de)
     - Il mange UNE POMME. → COD (sans préposition)
     - Il obéit À SES PARENTS. → COI (à, de)

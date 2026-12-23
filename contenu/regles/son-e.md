@@ -30,17 +30,17 @@ Niveau : collège.
 Le son « **è** » s'écrit de plusieurs façons :
 - **ai** : m**ai**son, l**ai**t, f**ai**re, **ai**mer, m**ai** ;
 - **ei** : n**ei**ge, r**ei**ne, bal**ei**ne, s**ei**ze, p**ei**ne ;
-- **et**, à la fin des noms masculins : jou**et**, poul**et**, bonn**et**, bouqu**et** ;
+- **et**, à la fin de beaucoup de noms masculins : jou**et**, poul**et**, bonn**et**, bouqu**et** ;
 - **è** : p**è**re, m**è**re, cr**è**me ; **ê** : f**ê**te, t**ê**te, for**ê**t.
 
 **Le test** : pour la fin d'un nom masculin, je pense à **-et** et je cherche un mot de la même famille. ✔ jou**et** → jou**er** ; ~~bonnai~~ → ==bonnet==.
 
-**Le piège** : devant deux consonnes, le **e** se prononce « è » sans accent : p**e**lle, t**e**rre, b**e**lle.
+**Le piège** : devant une consonne double (ll, rr, tt…), le **e** se prononce « è » sans accent : p**e**lle, t**e**rre, b**e**lle.
 
 ## Pour aller plus loin
 
 - Le féminin aide pour les mots en **-et** : secr**et** → secr**è**te, compl**et** → compl**è**te.
-- Le **ê** rappelle souvent un ancien **s** : for**ê**t → for**es**tier, arr**ê**t.
+- Le **ê** rappelle souvent un ancien **s** : for**ê**t → for**es**tier, arr**ê**t → arr**es**tation.
 
 ## Exercices essentiels
 
@@ -68,8 +68,8 @@ Le son « **è** » s'écrit de plusieurs façons :
 8. Il porte un [bonnai → bonnet] rouge.
    Pourquoi : Fin d'un nom masculin : « -et », « bonnet ».
 
-9. Ma mère prépare un poulet et une crème au lait.
-   Pourquoi : Correct : « mère », « crème » (è) ; « poulet » (et) ; « lait » (ai).
+9. Mon père prépare un poulet et une crème au lait.
+   Pourquoi : Correct : « père », « crème » (è) ; « poulet » (et) ; « lait » (ai).
 
 10. Le mois de ___ arrive après avril.
     Choix : **mai** / mè / met
@@ -98,7 +98,7 @@ Le son « **è** » s'écrit de plusieurs façons :
     Pourquoi : Fin d'un nom masculin : « -et », « bouquet ».
 
 15. Il prend une [pèlle → pelle] pour creuser.
-    Pourquoi : Devant deux consonnes (« ll »), le « e » n'a pas d'accent.
+    Pourquoi : Devant une consonne double (« ll »), le « e » n'a pas d'accent.
 
 16. Cette baleine est restée seize jours dans la baie.
     Pourquoi : Correct : « baleine », « seize » (ei) ; « baie » (ai) ; « cette » (pas d'accent devant « tt »).

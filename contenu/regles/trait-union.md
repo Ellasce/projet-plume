@@ -33,7 +33,7 @@ On met un **trait d'union** :
 On met un **trait d'union** :
 - entre un **impératif** et le pronom qui le suit : **dis-moi**, **donne-le-moi**, **allez-y**, **prends-en** ;
 - quand le **sujet est placé après le verbe** : **est-ce** que, **viens-tu**, **peut-il**, **a-t-il** (le -t- est entouré de deux traits d'union) ;
-- dans les **nombres composés** jusqu'à cent : **vingt-deux**, **quatre-vingt-dix** ;
+- dans les **nombres composés** jusqu'à cent : **vingt-deux**, **quatre-vingt-dix** (mais on peut écrire **vingt et un** sans trait d'union) ;
 - avec **-ci** et **-là** : ce jour-**là**, celui-**ci**, là-**bas**.
 
 **Les pièges** :
@@ -73,8 +73,8 @@ On met un **trait d'union** :
    Rappel : avec -ci et -là : ce jour-là, celui-ci, là-bas.
    Pourquoi : « -là » s'attache au nom par un trait d'union : « ce jour-là ».
 
-9. Il viendra peut-être cet après-midi.
-   Pourquoi : Correct : « peut-être » (sans doute) et « après-midi » prennent un trait d'union.
+9. Ma grand-mère arrivera peut-être cet après-midi.
+   Pourquoi : Correct : « grand-mère », « peut-être » (sans doute) et « après-midi » prennent un trait d'union.
 
 10. Cela ___ dangereux.
     Choix : **peut être** / peut-être
@@ -83,7 +83,7 @@ On met un **trait d'union** :
 11. Tri : trait d'union ou non ?
     Colonnes : avec trait d'union | sans trait d'union
     - dis … moi → avec trait d'union
-    - il … peut être fatigué (= il pouvait être) → sans trait d'union
+    - il peut … être fatigué (= il pouvait être) → sans trait d'union
     - est … ce que → avec trait d'union
     - vingt … deux → avec trait d'union
     - viens … me voir → sans trait d'union
@@ -92,10 +92,10 @@ On met un **trait d'union** :
 
 ## Exercices avancés
 
-12. [A t il → A-t-il] déjà mangé ?
+12. [A t il → A-t-il] pensé à fermer le portail ?
     Pourquoi : Inversion avec un -t- ajouté : deux traits d'union, « a-t-il ».
 
-13. [Donne le moi → Donne-le-moi], s'il te plaît.
+13. Ce livre a l'air passionnant : [donne le moi → donne-le-moi].
     Pourquoi : Impératif suivi de deux pronoms : deux traits d'union.
 
 14. [Allez y → Allez-y], je vous suis.

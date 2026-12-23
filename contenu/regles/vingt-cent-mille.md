@@ -4,6 +4,13 @@ Identifiant : vingt-cent-mille
 Niveau : lycée
 Résumé : Quatre-vingts mais quatre-vingt-deux ; deux mille sans s.
 
+## En bref
+
+- **Vingt** et **cent** prennent un **s** s'ils sont multipliés **et** si rien ne les suit : quatre-**vingts**, trois **cents**.
+- Un autre nombre suit → pas de s : quatre-**vingt**-deux, trois **cent** dix.
+- **Mille** ne change jamais : deux **mille**.
+- **Million** et **milliard** prennent un s au pluriel : deux **millions**.
+
 ## Fiche
 
 - **Vingt** et **cent** prennent un **s** quand ils sont multipliés **et** ne sont suivis d'aucun autre nombre.
@@ -20,6 +27,7 @@ Résumé : Quatre-vingts mais quatre-vingt-deux ; deux mille sans s.
 
 - Employés comme ordinaux, vingt et cent restent invariables : page **quatre-vingt**.
 - Cent suivi de mille : deux **cent** mille.
+- Devant **million** et **milliard**, qui sont des noms, vingt et cent gardent leur s : trois **cents** millions.
 
 ## Exercices essentiels
 
@@ -80,4 +88,4 @@ Résumé : Quatre-vingts mais quatre-vingt-deux ; deux mille sans s.
    Pourquoi : « Millier » est un nom : il prend un s au pluriel.
 
 16. La ville a reçu trois [cent → cents] millions d'euros.
-    Pourquoi : « Million » est un nom, pas un nombre : « trois cents millions » prend un s.
+    Pourquoi : « Million » est un nom : « cent », multiplié par trois, garde son s, « trois cents millions ».

@@ -34,6 +34,7 @@ Niveau : collège.
 
 **Les pièges** :
 - Quelques noms en -tée font exception : la **dictée**, la **montée**, la **portée**, la **jetée**, la **pâtée**.
+- **Clé** (ou **clef**) est un nom féminin, mais il s'écrit sans e.
 - Des noms **masculins** se terminent par -ée : le **musée**, le **lycée**, le **trophée**.
 
 ## Pour aller plus loin

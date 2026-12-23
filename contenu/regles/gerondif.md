@@ -56,7 +56,7 @@ Le gérondif se forme avec **en** et un verbe terminé par **-ant**. Il dit comm
 1. Mon père lit le journal en [mangent → mangeant].
    Pourquoi : Il lit « en faisant quoi ? » : gérondif, « en mangeant ».
 
-2. Elle chante toujours en [faisans → faisant] la vaisselle.
+2. Il chante toujours en [faisans → faisant] la vaisselle.
    Pourquoi : Après « en », le gérondif est invariable et se termine par -ant : « en faisant ».
 
 3. Les enfants sont rentrés en [courants → courant].
@@ -75,8 +75,8 @@ Le gérondif se forme avec **en** et un verbe terminé par **-ant**. Il dit comm
 7. En [prennant → prenant] ce chemin, vous arriverez plus vite.
    Pourquoi : On part de « nous prenons », avec un seul n : « en prenant ».
 
-8. Mes sœurs bavardent en marchant vers l'école.
-   Pourquoi : Correct : « bavardent » a pour sujet « mes sœurs » ; « en marchant » est un gérondif invariable.
+8. Mes frères bavardent en marchant vers l'école.
+   Pourquoi : Correct : « bavardent » a pour sujet « mes frères » ; « en marchant » est un gérondif invariable.
 
 9. Léo a salué ses amis en ___ du bus.
    Choix : **descendant** / descendent / descendants

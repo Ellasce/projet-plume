@@ -30,6 +30,7 @@ Cherchez le mot de départ :
 - **-ique, -ce, -cie** → **-cien** : musique → musi**cien** ;
 - un **t** → **-tien** : Égypte → égyp**tien** ;
 - un **s** → **-sien** : Paris → pari**sien**.
+
 Attention : Mars → mar**tien**.
 
 ## Fiche

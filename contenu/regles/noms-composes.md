@@ -38,7 +38,7 @@ Dans un nom composé, **seuls les noms et les adjectifs** prennent la marque du 
 - **nom + nom** : les deux s'accordent → des chou**x**-fleur**s**.
 - **nom + préposition + nom** : seul le premier nom s'accorde → des arc**s**-en-ciel, des chef**s**-d'œuvre.
 - **verbe + nom** : le verbe ne change pas → des tire-bouchon**s**.
-- **mot invariable + nom** : seul le nom s'accorde → des sous-marin**s**, des arrière-pensée**s**.
+- **mot invariable + nom** : seul le nom s'accorde → des sous-marin**s**, des arrière-pensée**s**, des haut-parleur**s** (« haut » est ici un adverbe).
 
 **Le test** : demandez-vous ce qu'est chaque mot (nom, adjectif, verbe, préposition).
 
@@ -81,9 +81,9 @@ Dans un nom composé, **seuls les noms et les adjectifs** prennent la marque du 
 9. Mes beaux-parents ont deux chiens-loups.
    Pourquoi : Correct : adjectif + nom (beaux-parents) et nom + nom (chiens-loups), tous accordés.
 
-10. Il y a des ___ dans le ciel.
-    Choix : **arcs-en-ciel** / arc-en-ciels / arcs-en-ciels
-    Pourquoi : Seul le premier nom s'accorde : « arcs-en-ciel ».
+10. Deux ___ picorent des graines dans la neige.
+    Choix : **rouges-gorges** / rouge-gorges / rouges-gorge
+    Pourquoi : Adjectif + nom : les deux s'accordent, « rouges-gorges ».
 
 11. Tri : combien de mots s'accordent ?
     Colonnes : les deux mots | un seul mot
@@ -112,6 +112,6 @@ Dans un nom composé, **seuls les noms et les adjectifs** prennent la marque du 
 16. Les [wagon-lits → wagons-lits] sont en tête du train.
     Pourquoi : Nom + nom : les deux s'accordent, « wagons-lits ».
 
-17. Ces deux tableaux sont des ___.
-    Choix : **chefs-d'œuvre** / chef-d'œuvres / chefs-d'œuvres
-    Pourquoi : Seul le premier nom s'accorde : « chefs-d'œuvre ».
+17. Les ___ de la salle des fêtes grésillent.
+    Choix : **haut-parleurs** / hauts-parleurs / haut-parleur
+    Pourquoi : « Haut » est ici un adverbe (parler haut), invariable ; seul « parleurs » s'accorde.

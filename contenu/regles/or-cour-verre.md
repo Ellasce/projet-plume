@@ -28,7 +28,7 @@ Niveau : collège.
 - la **cour** : un espace (la **cour** de l'école) ou l'entourage d'un roi (la **cour** du roi).
 - le **cours** : une leçon (un **cours** de piano), une rivière (un **cours** d'eau), le déroulement (au **cours** de l'année).
 - **court** : pas long (un film **court**), ou le verbe courir (il **court** vite).
-- un **verre** : la matière ou le récipient (un **verre** d'eau). **vert** : la couleur (une porte **verte**). **vers** : en direction de (**vers** la plage), une ligne de poème, un animal.
+- un **verre** : la matière ou le récipient (un **verre** d'eau). **vert** : la couleur (une porte **verte**). **vers** : en direction de (**vers** la plage), une ligne de poème, ou le pluriel de **ver** (l'animal).
 
 **Le test** : cherchez le sens, ou mettez au féminin : court → **courte** ; vert → **verte**.
 
@@ -45,8 +45,8 @@ Niveau : collège.
 2. Le ballon est sorti [or → hors] du terrain.
    Pourquoi : En dehors : « hors ».
 
-3. Les enfants jouent dans la [cours → cour].
-   Pourquoi : L'espace de l'école : « cour ».
+3. Elle a rangé son vélo dans la [cours → cour].
+   Pourquoi : L'espace à côté d'un bâtiment : « cour ».
 
 4. J'ai un [cour → cours] de piano ce soir.
    Pourquoi : Une leçon : « cours ».
@@ -86,7 +86,7 @@ Niveau : collège.
     Pourquoi : Les lignes d'un poème : « vers ».
 
 13. Le [cour → cours] de la rivière est rapide.
-    Pourquoi : Le déroulement d'une rivière : « cours ».
+    Pourquoi : Le mouvement de l'eau, comme dans « un cours d'eau » : « cours ».
 
 14. Les blessés sont [or → hors] de danger.
     Pourquoi : En dehors du danger : « hors ».

@@ -27,13 +27,13 @@ Niveau : supérieur.
 
 ## Fiche
 
-**Après un adverbe de quantité** (beaucoup de, peu de, trop de, assez de, combien de, nombre de, quantité de), le verbe s'accorde avec le **nom qui suit** :
+**Après un mot de quantité** (beaucoup de, peu de, trop de, assez de, combien de, nombre de, quantité de), le verbe s'accorde avec le **nom qui suit** :
 > Beaucoup de gens **pensent**… Peu d'élèves **ont** réussi. Trop de bruit **gêne** les voisins.
 
 **Après un nom collectif précédé de « le, la, ce, son… »** (la foule, ce groupe, le troupeau, la meute), on considère l'ensemble : le verbe est au **singulier**.
 > La foule des supporters **envahit** le terrain. Ce groupe d'enfants **chante** très juste.
 
-**Le test** : le premier mot est-il un adverbe (beaucoup, peu…) ou un nom précédé de « le, la, ce » ?
+**Le test** : le premier mot est-il un mot de quantité (beaucoup, peu, nombre…) ou un nom précédé de « le, la, ce » ?
 
 ## Pour aller plus loin
 

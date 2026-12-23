@@ -4,6 +4,12 @@ Identifiant : modes-conjonctions
 Niveau : lycée
 Résumé : Après que + indicatif ; bien que, pour que, je veux que + subjonctif.
 
+## En bref
+
+- **Après que** + **indicatif** : après qu'il **est** parti (comme « quand il est parti »).
+- **Avant que, bien que, pour que, jusqu'à ce que** + **subjonctif** : pour que tu **comprennes**.
+- Volonté, souhait, nécessité → **subjonctif** : il faut qu'il **vienne**. Certitude → **indicatif** : je suis sûr qu'il **vient**.
+
 ## Fiche
 
 **Après que** introduit un fait accompli, réel : il se construit avec l'**indicatif**.
@@ -19,7 +25,7 @@ Résumé : Après que + indicatif ; bien que, pour que, je veux que + subjonctif
 
 ## Pour aller plus loin
 
-- **Il semble que** + subjonctif, mais **il me semble que** + indicatif.
+- **Il semble que** + subjonctif le plus souvent (toujours avec une négation : il ne semble pas que tout **soit** prêt), mais **il me semble que** + indicatif.
 - Après qu'il **fut** parti (passé antérieur, sans accent).
 
 ## Exercices essentiels
@@ -56,32 +62,33 @@ Résumé : Après que + indicatif ; bien que, pour que, je veux que + subjonctif
    - je veux que → Subjonctif
    Pourquoi : Fait réel ou certain → indicatif (après que, pendant que, être certain que). Fait envisagé, voulu ou concédé → subjonctif.
 
-8. Je parle lentement pour que tu me [comprends → comprennes].
-   Pourquoi : « Pour que » + subjonctif : « comprennes ».
+8. Baisse le son pour que le bébé [dort → dorme].
+   Pourquoi : « Pour que » + subjonctif : « dorme ».
 
 9. Il faut que vous [êtes → soyez] à l'heure demain.
    Pourquoi : « Il faut que » : subjonctif, « soyez ».
 
 ## Exercices avancés
 
-10. Rentrons avant qu'il ne pleuve.
+10. Fermons les volets avant que l'orage n'éclate.
    Pourquoi : Correct : « avant que » + subjonctif ; le « ne » explétif est facultatif.
 
 11. On applaudit après que le chef d'orchestre [ait → a] baissé sa baguette.
    Pourquoi : « Après que » + indicatif : « a baissé ».
 
-12. Il semble que tout [est → soit] prêt.
-   Pourquoi : « Il semble que » exprime une incertitude : subjonctif.
+12. Il ne semble pas que tout [est → soit] prêt.
+   Pourquoi : « Il ne semble pas que » exprime un doute : subjonctif, « soit ».
 
 13. Il me semble que vous [ayez → avez] raison.
    Pourquoi : « Il me semble que » exprime une opinion assez sûre : indicatif (comparez avec « il semble que » + subjonctif).
 
-14. Après qu'il ___ parti, la fête a continué.
+14. Après qu'il ___ parti, la fête continua.
    Choix : **fut** / fût
    Pourquoi : « Après que » + indicatif : passé antérieur « fut », sans accent. « Fût » est un subjonctif imparfait.
 
 15. Nous sommes sortis après qu'il [ait → a] cessé de pleuvoir.
     Pourquoi : « Après que » + indicatif : « il a cessé ».
+    Aussi accepté : avait, eut
 
 16. Qu'il [pleut → pleuve] ou non, nous irons marcher.
     Pourquoi : « Que… ou non » : subjonctif, « pleuve ».

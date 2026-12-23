@@ -22,7 +22,7 @@ Niveau : lycée.
 
 - **Deux-points** ( : ) pour **annoncer** : une explication, une liste, une citation → elle n'est pas venue **:** elle était malade.
 - **Point-virgule** ( ; ) pour **relier** deux phrases de même importance → les uns lisaient **;** les autres jouaient.
-- Après l'un ou l'autre, **minuscule**.
+- Après l'un ou l'autre, **minuscule** (sauf pour une citation ou un nom propre).
 
 ## Fiche
 
@@ -48,7 +48,7 @@ Le **point-virgule** relie deux phrases **de même importance**, souvent parall�
 1. Il a acheté trois [choses ; du → choses : du] pain, du lait et des œufs.
    Pourquoi : On annonce une énumération : deux-points.
 
-2. Elle n'est pas venue [; elle → : elle] était malade.
+2. Voici pourquoi elle n'est pas venue [; elle → : elle] était malade.
    Pourquoi : On annonce une explication (la cause) : deux-points.
 
 3. Il a dit [; « Je → : « Je] reviens. »

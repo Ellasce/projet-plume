@@ -57,11 +57,11 @@ Le participe passé **employé seul** (sans être ni avoir) se comporte comme un
 4. [Assis → Assise] près de la fenêtre, Léa lisait.
    Pourquoi : Qui est assis ? « Léa » : « assise ».
 
-5. Les lettres [envoyé → envoyées] hier sont arrivées.
-   Pourquoi : Le participe se rapporte à « les lettres » : « envoyées ».
+5. Les colis [expédié → expédiés] lundi sont arrivés ce matin.
+   Pourquoi : Le participe se rapporte à « les colis » (masculin pluriel) : « expédiés ».
 
-6. [Surprise → Surpris] par l'orage, les randonneurs se sont abrités.
-   Pourquoi : Qui est surpris ? « les randonneurs » (masculin pluriel) : « surpris ».
+6. [Surpris → Surprises] par l'orage, les randonneuses se sont abritées.
+   Pourquoi : Qui est surpris ? « les randonneuses » (féminin pluriel) : « surprises ».
 
 7. Les devoirs [fini → finis], ils sont sortis jouer.
    Pourquoi : Le participe se rapporte à « les devoirs » : « finis ».

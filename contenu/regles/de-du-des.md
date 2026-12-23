@@ -108,7 +108,7 @@ Exceptions : **la plupart des** gens ; ce **n'est pas du** pain.
 12. Ce n'est pas [de → du] sucre, c'est de la farine.
     Pourquoi : Après « ce n'est pas », on garde l'article malgré la négation : « du sucre ».
 
-13. La plupart [de → des] élèves viennent à pied.
+13. La plupart [d'élèves → des élèves] viennent à pied.
     Pourquoi : « La plupart » fait exception parmi les mots de quantité : « la plupart des élèves ».
 
 14. Ici, nous n'avons jamais [de la → de] neige en avril.

@@ -36,14 +36,14 @@ Niveau : supérieur.
 - quand il **distingue deux mots** : **dû** (≠ du), **mûr** (≠ mur), **sûr** (≠ sur), **jeûne** (≠ jeune), **crû** (de croître ≠ cru) ;
 - dans les **terminaisons verbales** : nous **fûmes**, vous **fûtes**, qu'il **fût**.
 
-**Le test** : la voyelle est-elle a, e ou o ? → accent. Est-ce i ou u ? → facultatif, sauf mot à distinguer ou terminaison de verbe.
+**Le test** : sur quelle lettre se place le circonflexe du mot ? Sur a, e ou o → il est obligatoire. Sur i ou u → il est facultatif, sauf mot à distinguer ou terminaison de verbe.
 
 **Les pièges** : l'accent change le sens → la **côte** (le rivage) / la **cote** (la valeur) ; une **tâche** (un travail) / une **tache** (une salissure) ; la **pâte** / la **patte**.
 
 ## Pour aller plus loin
 
 - Les rectifications de 1990 sont recommandées, mais l'ancienne orthographe reste correcte : aucune des deux n'est une faute.
-- **dû** perd son accent au féminin et au pluriel (due, dus) ; **mûr** et **sûr** le gardent (mûre, sûrs).
+- **dû** perd son accent au féminin et au pluriel (due, dus) ; **mûr** et **sûr** le gardent dans l'orthographe traditionnelle (mûre, sûrs), mais **mure** et **surs** sont aussi admis depuis 1990.
 
 ## Exercices essentiels
 
@@ -68,7 +68,7 @@ Niveau : supérieur.
 7. Nous [fumes → fûmes] surpris par la nouvelle.
    Pourquoi : Terminaison du passé simple : l'accent reste obligatoire, « fûmes ».
 
-8. Cette poire est bien [mure → mûre].
+8. Ce melon est bien [mur → mûr].
    Pourquoi : L'accent distingue « mûr » de « mur » : il reste obligatoire.
 
 9. Il faut connaitre cette ile et gouter ses fruits.
@@ -102,9 +102,9 @@ Niveau : supérieur.
 15. Cette boite contient des biscuits au gout de miel.
     Pourquoi : Correct : « boite » et « gout » sans accent sont admis depuis 1990.
 
-16. Nous ___ très heureux de vous revoir.
-    Choix : **fûmes** / fumes
-    Pourquoi : Passé simple de « être » : l'accent est obligatoire, « fûmes ».
+16. Vous ___ les premiers à nous aider.
+    Choix : **fûtes** / futes
+    Pourquoi : Passé simple de « être » : l'accent est obligatoire, « fûtes ».
 
 17. Il arrivera [bientot → bientôt].
     Pourquoi : Sur o, l'accent est obligatoire : « bientôt ».

@@ -96,7 +96,7 @@ Niveau : collège.
     - une … de télévision → chaîne
     - un parquet en … → chêne
     - les anneaux d'une … → chaîne
-    - une forêt de …s → chêne
+    - les racines d'un … → chêne
     - la … d'une montre → chaîne
     Pourquoi : « Chêne » = l'arbre et son bois ; « chaîne » = les anneaux ou la télévision.
 

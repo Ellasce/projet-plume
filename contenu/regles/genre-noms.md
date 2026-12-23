@@ -51,7 +51,7 @@ Le genre d'un nom ne se devine pas toujours. Ces mots sont souvent mal employés
 2. Nous avons atteint [un → une] oasis au coucher du soleil.
    Pourquoi : « Oasis » est féminin : « une oasis ».
 
-3. La pieuvre a huit tentacules très [longues → longs].
+3. Cette méduse a des tentacules très [longues → longs].
    Pourquoi : « Tentacule » est masculin : « longs ».
 
 4. Il souffre d'[un → une] acné sévère.
@@ -66,8 +66,8 @@ Le genre d'un nom ne se devine pas toujours. Ces mots sont souvent mal employés
 7. Il cherche [un → une] échappatoire.
    Pourquoi : « Échappatoire » est féminin : « une échappatoire ».
 
-8. Elle a écrit [une → un] long éloge de son professeur.
-   Pourquoi : « Éloge » est masculin : « un long éloge ».
+8. Elle a écrit [une → un] éloge de son professeur.
+   Pourquoi : « Éloge » est masculin : « un éloge ».
 
 9. Cet hémisphère est le plus peuplé de la planète.
    Pourquoi : Correct : « hémisphère » est masculin : « cet hémisphère ».

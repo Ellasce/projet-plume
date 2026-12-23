@@ -29,7 +29,7 @@ Niveau : collège.
 
 - En général, on ajoute un **e** : grand → grand**e**, joli → joli**e**.
 - **-er** → **-ère** : boulanger → boulang**ère**, cher → ch**ère**.
-- **-eux** → **-euse** : heureux → heur**euse**, jaloux → jal**ouse**.
+- **-eux** → **-euse** : heureux → heur**euse** ; de même, **-oux** → **-ouse** dans jaloux → jal**ouse**.
 - **-f** → **-ve** : sportif → sporti**ve**, neuf → neu**ve**.
 - **-teur** → **-trice** (acteur → act**rice**) ou **-teuse** (chanteur → chant**euse**).
 - On **double la consonne** : -el → **-elle** (cruel), -en → **-enne** (ancien), -on → **-onne** (bon), -et → **-ette** (muet), et gentil → genti**lle**.
@@ -41,7 +41,7 @@ Niveau : collège.
 
 ## Pour aller plus loin
 
-- Devant un nom masculin qui commence par une voyelle, on dit **bel, nouvel, vieil** : un **bel** arbre, un **vieil** ami. Le féminin est le même : une **belle** journée, une **vieille** maison.
+- Devant un nom masculin qui commence par une voyelle ou un h muet, on dit **bel, nouvel, vieil** : un **bel** arbre, un **vieil** ami. Le féminin est le même : une **belle** journée, une **vieille** maison.
 - **frais** → fra**îche** ; **long** → lon**gue** ; **doux** → dou**ce**.
 
 ## Exercices essentiels
@@ -49,8 +49,8 @@ Niveau : collège.
 1. Ma cousine est très [sportif → sportive].
    Pourquoi : -f devient -ve au féminin : « sportive ».
 
-2. Ma tante est [boulangeuse → boulangère].
-   Pourquoi : -er devient -ère : « boulangère ».
+2. Ma tante est [boulangére → boulangère].
+   Pourquoi : -er devient -ère, avec un accent grave : « boulangère ».
 
 3. Cette robe est [neuf → neuve].
    Pourquoi : -f devient -ve : « neuve ».
@@ -74,7 +74,7 @@ Niveau : collège.
    Pourquoi : Correct : chanteur → chanteuse, italien → italienne, vif → vive, curieux → curieuse.
 
 10. C'est une histoire très ___.
-    Choix : **ancienne** / anciene / ancièn
+    Choix : **ancienne** / anciene / anciène
     Pourquoi : -en double le n au féminin : « ancienne ».
 
 11. Tri : -ette ou -ète ?

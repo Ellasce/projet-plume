@@ -56,6 +56,7 @@ Ces tournures sont fréquentes à l'oral et dans les courriels, mais elles sont 
 
 3. Parlez fort, [de manière à ce qu'on → de manière qu'on] vous entende.
    Pourquoi : « De manière à ce que » est lourd et critiqué : « de manière que ».
+   Aussi accepté : de façon qu'on, pour qu'on
 
 4. Il a hérité d'une somme [conséquente → importante].
    Pourquoi : « Conséquent » veut dire « logique » ; au sens d'« important » : « importante ».
@@ -63,9 +64,11 @@ Ces tournures sont fréquentes à l'oral et dans les courriels, mais elles sont 
 
 5. [Au niveau des → En ce qui concerne les] salaires, rien ne change.
    Pourquoi : « Au niveau de » au sens vague : « en ce qui concerne ».
+   Aussi accepté : Pour les, Concernant les
 
 6. Rangez les dossiers [de façon à ce qu'on → de façon qu'on] les retrouve.
    Pourquoi : « De façon à ce que » est critiqué : « de façon que ».
+   Aussi accepté : de manière qu'on, pour qu'on
 
 7. [Malgré que → Bien que] la route soit longue, nous partirons.
    Pourquoi : « Malgré que » est critiqué : « bien que ».
@@ -77,7 +80,7 @@ Ces tournures sont fréquentes à l'oral et dans les courriels, mais elles sont 
 9. À la suite de cet incident, une enquête a été ouverte.
    Pourquoi : Correct : « à la suite de » est la forme recommandée.
 
-10. ___ la pluie, le match a eu lieu.
+10. ___ le froid, le marché a attiré beaucoup de monde.
     Choix : **Malgré** / Malgré que
     Pourquoi : Devant un nom : « malgré ».
 
@@ -97,12 +100,13 @@ Ces tournures sont fréquentes à l'oral et dans les courriels, mais elles sont 
     Pourquoi : Au sens d'« important » : « considérable ».
     Aussi accepté : important
 
-13. [Suite à → À la suite de] votre demande, voici les documents.
-    Pourquoi : « Suite à » est critiqué : « à la suite de ».
-    Aussi accepté : En réponse à
+13. [Suite aux → À la suite des] intempéries, la route est fermée.
+    Pourquoi : « Suite à » est critiqué : « à la suite de », et « de les » devient « des ».
+    Aussi accepté : En raison des, À cause des
 
 14. [Au niveau du → En ce qui concerne le] budget, nous sommes prudents.
     Pourquoi : « Au niveau de » au sens vague : « en ce qui concerne ».
+    Aussi accepté : Pour le, Concernant le
 
 15. La ville est construite au niveau de la mer.
     Pourquoi : Correct : « au niveau de » au sens propre (une hauteur).
@@ -111,6 +115,6 @@ Ces tournures sont fréquentes à l'oral et dans les courriels, mais elles sont 
     Choix : **pour** / de manière à ce qu'il
     Pourquoi : « Pour » + infinitif suffit ; « de manière à ce que » est lourd et critiqué.
 
-17. Ses idées sont [conséquentes → importantes] pour l'entreprise.
+17. Les économies réalisées sont [conséquentes → importantes] pour l'entreprise.
     Pourquoi : Au sens d'« important » : « importantes ».
     Aussi accepté : considérables

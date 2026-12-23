@@ -9,6 +9,14 @@ Résumé : Je viendrai ou je viendrais ? Passez à « nous ».
 - -rai | futur, « nous -rons » | Demain, je viend**rai**.
 - -rais | conditionnel, « nous -rions » | Si je pouvais, je viend**rais**.
 
+## En bref
+
+Avec « je », dites la phrase avec **nous** :
+- nous viend**rons** → futur → je viend**rai** ;
+- nous viend**rions** → conditionnel → je viend**rais**.
+> Demain, je serai là. → Demain, nous serons là ✔ → **-rai**
+> Si je pouvais, je viendrais. → Si nous pouvions, nous viendrions ✔ → **-rais**
+
 ## Fiche
 
 À la 1re personne du singulier, on confond souvent :
@@ -62,11 +70,11 @@ Résumé : Je viendrai ou je viendrais ? Passez à « nous ».
    - Quand j'aurai fini, je sortirai. → Futur
    Pourquoi : Nous serons, nous écrirons, nous sortirons → futur. Nous voudrions, nous partirions, nous aimerions → conditionnel.
 
-8. Quand tu [serais → seras] à la gare, appelle-moi.
-   Pourquoi : Fait à venir après « quand » : futur, « quand vous serez » → « tu seras ».
+8. Quand je [serais → serai] à la gare, envoie-moi l'adresse.
+   Pourquoi : Fait à venir après « quand » : futur, « quand nous serons » → « je serai ».
 
-9. Si j'avais le temps, je [lirai → lirais] davantage.
-   Pourquoi : Si + imparfait (si j'avais) → conditionnel : « nous lirions » → « je lirais ».
+9. Si les livres coûtaient moins cher, je [lirai → lirais] davantage.
+   Pourquoi : Si + imparfait (s'ils coûtaient) → conditionnel : « nous lirions » → « je lirais ».
 
 10. Demain matin, je [prendrais → prendrai] le premier train.
     Pourquoi : Fait à venir, certain : futur, « nous prendrons » → « je prendrai ».
@@ -79,8 +87,8 @@ Résumé : Je viendrai ou je viendrais ? Passez à « nous ».
 12. Je vous serais reconnaissant de bien vouloir me répondre.
    Pourquoi : Correct : formule polie au conditionnel (nous serions).
 
-13. Il m'a promis qu'il [viendra → viendrait] dès que possible.
-   Pourquoi : Dans un récit au passé, l'avenir s'exprime au conditionnel : « il m'a promis qu'il viendrait ».
+13. J'avais promis que je [viendrai → viendrais], mais j'ai raté le train.
+   Pourquoi : Dans un récit au passé, l'avenir s'exprime au conditionnel : « nous avions promis que nous viendrions » → « je viendrais ».
 
 14. Si j'avais su, je [serai → serais] venu plus tôt.
    Pourquoi : Si + plus-que-parfait → conditionnel passé : « nous serions venus » → « je serais venu ».

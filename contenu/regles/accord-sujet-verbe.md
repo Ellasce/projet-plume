@@ -31,8 +31,9 @@ Le verbe s'accorde avec son **sujet**. Pour le trouver, posez la question **« Q
 > Les enfants de ma voisine **jouent** dans le jardin. → Qui est-ce qui joue ? les enfants → pluriel.
 
 **Les pièges** :
-- Le sujet peut être **loin du verbe** : ne vous laissez pas tromper par le mot qui le précède juste avant.
-- **les, leur, lui, me, te, nous, vous** placés juste avant le verbe ne sont **pas** le sujet : je **les** vois, il **leur** parle.
+- Le sujet peut être **loin du verbe** : ne vous laissez pas tromper par le mot placé juste avant.
+- **les, leur, lui, me, te** placés juste avant le verbe ne sont **pas** le sujet : je **les** vois, il **leur** parle.
+- **nous** et **vous** sont parfois sujets (nous partons), parfois compléments : mes cousins **nous** **rendent** visite (ce sont les cousins qui rendent visite).
 - Le sujet peut être **après le verbe**, surtout dans les questions : où **sont** passées les clés ?
 - Plusieurs sujets donnent un **pluriel** : mon frère et ma sœur **viennent**.
 
@@ -74,13 +75,13 @@ Le verbe s'accorde avec son **sujet**. Pour le trouver, posez la question **« Q
     Choix : **miaule** / miaulent
     Pourquoi : Qui est-ce qui miaule ? « le chat » : singulier.
 
-11. Tri : quel est le sujet du verbe en majuscules ?
+11. Tri : le sujet du verbe en majuscules est-il au singulier ou au pluriel ?
     Colonnes : singulier | pluriel
     - Le prix des fruits AUGMENTE. → singulier
     - Les amis de Paul ARRIVENT. → pluriel
     - Je les ATTENDS. → singulier
     - Où SONT tes parents ? → pluriel
-    - La couleur des murs PLAÎT. → singulier
+    - La couleur des murs me PLAÎT. → singulier
     - Pierre et Lou CHANTENT. → pluriel
     Pourquoi : Le prix, je, la couleur sont singuliers ; les amis, tes parents, Pierre et Lou sont pluriels.
 

@@ -57,6 +57,7 @@ Niveau : collège.
 
 3. [Chaque → Chacun] doit ranger sa chaise.
    Pourquoi : Employé seul, sans nom : « chacun ».
+   Aussi accepté : Chacune
 
 4. Chaque enfant [ont → a] reçu un cadeau.
    Pourquoi : « Chaque » demande le singulier : « a ».
@@ -73,12 +74,12 @@ Niveau : collège.
 8. Chacun de nous [devons → doit] participer.
    Pourquoi : Le sujet est « chacun » : singulier, « doit ».
 
-9. Chaque matin, chacun prend son petit-déjeuner.
+9. Chaque matin, chacun prend son petit déjeuner.
    Pourquoi : Correct : « chaque matin » (devant un nom), « chacun » (seul).
 
-10. Ces billets valent vingt euros ___.
+10. Les trois cousins ont reçu ___ un livre.
     Choix : **chacun** / chaque
-    Pourquoi : Pas de nom après : « chacun ».
+    Pourquoi : « Un livre » a déjà son déterminant, « un » : il faut le pronom, « chacun ».
 
 11. Tri : chaque ou chacun ?
     Colonnes : chaque (devant un nom) | chacun (seul)
@@ -94,6 +95,7 @@ Niveau : collège.
 
 12. [Chaque → Chacun] d'entre vous recevra une lettre.
     Pourquoi : Pas de nom juste après : pronom, « chacun d'entre vous ».
+    Aussi accepté : Chacune
 
 13. Ces robes coûtent cinquante euros [chaque → chacune].
     Pourquoi : Pas de nom après, et « robes » est féminin : « chacune ».

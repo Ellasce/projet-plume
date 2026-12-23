@@ -18,8 +18,8 @@ Niveau : lycée.
 
 ## En bref
 
-Le préfixe **in-** (= pas) change devant certaines lettres, et la consonne se **double** :
-- devant **l** → **ill-** : **ill**égal ; devant **r** → **irr-** : **irr**éel ; devant **m** → **imm-** : **imm**obile ;
+Le préfixe **in-** (= pas) change devant certaines lettres :
+- la consonne est **double** devant **l** → **ill-** : **ill**égal ; devant **r** → **irr-** : **irr**éel ; devant **m** → **imm-** : **imm**obile ;
 - devant **b, p** → **im-** : **im**buvable, **im**possible ;
 - devant une **voyelle** : **in-** seul → **in**utile, **in**oubliable.
 
@@ -34,7 +34,7 @@ Le préfixe **in-** veut dire « pas, le contraire de ». Il s'adapte à la lett
 
 **Le test** : enlevez le préfixe. « légal » commence par l → **ill**égal.
 
-**Le piège** : devant une voyelle, un seul n : **in**oubliable, **in**espéré, **in**utile.
+**Le piège** : devant une voyelle, un seul n : **in**oubliable, **in**espéré, **in**utile. On n'en écrit deux que si le mot de base commence par n : nombrable → **inn**ombrable.
 
 ## Pour aller plus loin
 
@@ -82,7 +82,7 @@ Le préfixe **in-** veut dire « pas, le contraire de ». Il s'adapte à la lett
     - in + égal → pas de double consonne
     - in + mobile → consonne doublée
     - in + connu → pas de double consonne
-    Pourquoi : Devant l, r, m, la consonne double (illégal, irréel, immobile). Ailleurs, in- reste simple.
+    Pourquoi : Devant l, r, m, la consonne double (illégal, irréel, immobile). Dans inutile, inégal et inconnu, in- reste simple.
 
 ## Exercices avancés
 

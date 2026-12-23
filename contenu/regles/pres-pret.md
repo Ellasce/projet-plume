@@ -58,25 +58,25 @@ Niveau : collège.
 3. Viens t'asseoir [prêt → près] de moi.
    Pourquoi : À côté de moi : « près ».
 
-4. Tu es [près → prêt] à partir ?
+4. Karim, tu es [près → prêt] à partir ?
    Pourquoi : « Tu es préparé à partir ? » : « prêt ».
 
-5. Je suis [près → prêt] à t'aider.
+5. Mon cousin est [près → prêt] à garder notre chat.
    Pourquoi : Disposé à : « prêt ».
 
 6. Les tomates sont [près → prêtes] à être cueillies.
    Pourquoi : Préparées à : « prêt », accordé avec « tomates » : « prêtes ».
 
-7. Nous sommes [près → prêts] à recommencer.
+7. Les joueurs sont [près → prêts] à recommencer.
    Pourquoi : Disposés à : « prêt », accordé au pluriel : « prêts ».
 
 8. Elle est [prêt → prête] à partir.
    Pourquoi : « prêt » s'accorde avec « elle » : « prête ».
 
-9. Le repas est prêt et la gare est tout près.
-   Pourquoi : Correct : le repas est préparé (« prêt ») ; la gare n'est pas loin (« près »).
+9. Mon sac est prêt et la gare est tout près.
+   Pourquoi : Correct : le sac est préparé (« prêt ») ; la gare n'est pas loin (« près »).
 
-10. La boulangerie est tout ___ d'ici.
+10. L'arrêt de bus est tout ___ d'ici.
     Choix : **près** / prêt
     Pourquoi : Pas loin d'ici : « près ».
 

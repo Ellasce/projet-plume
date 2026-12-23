@@ -57,9 +57,11 @@ Ces verbes ont deux sens. Le participe passé ne s'accorde que lorsque le compl�
 
 1. Les trois cents euros que ce vélo m'a [coûtés → coûté] sont vite oubliés.
    Pourquoi : Un prix (combien ?) : ce n'est pas un COD, le participe reste invariable.
+   Aussi accepté : couté
 
 2. Les efforts que ce travail m'a [coûté → coûtés] étaient immenses.
    Pourquoi : Sens figuré : « que » (les efforts) est un COD placé avant : accord, « coûtés ».
+   Aussi accepté : coutés
 
 3. Les dangers qu'il a [couru → courus] l'ont rendu prudent.
    Pourquoi : Courir un danger (quoi ?) : COD placé avant, accord.
@@ -107,11 +109,11 @@ Ces verbes ont deux sens. Le participe passé ne s'accorde que lorsque le compl�
 14. Les risques que vous avez [couru → courus] étaient inutiles.
     Pourquoi : Courir un risque (quoi ?) : COD placé avant, accord.
 
-15. Toutes les larmes que cette rupture lui a coûtées n'y ont rien changé.
-    Pourquoi : Correct : sens figuré (cela lui a coûté quoi ? des larmes) : accord.
+15. Les sacrifices que cette victoire lui a coûtés en valaient la peine.
+    Pourquoi : Correct : sens figuré (elle lui a coûté quoi ? des sacrifices) : accord.
 
-16. Les trois heures qu'il a ___ pour réparer la voiture m'ont semblé longues.
-    Choix : **fallu** / fallues
+16. La patience qu'il lui a ___ pour finir ce puzzle est admirable.
+    Choix : **fallu** / fallue
     Pourquoi : « Il faut » est impersonnel : « fallu » reste invariable.
 
 17. Les deux heures qu'a [durées → duré] le film m'ont paru interminables.

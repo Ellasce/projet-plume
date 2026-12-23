@@ -62,7 +62,8 @@ Niveau : supérieur.
    Pourquoi : En français, les décimales s'écrivent avec une virgule.
 
 5. Les prix ont augmenté de 15 [pourcents → %].
-   Pourquoi : En chiffres, on écrit le symbole « % » après le nombre.
+   Pourquoi : En chiffres, on écrit le symbole « % » après le nombre ; en lettres, « pour cent » reste invariable, en deux mots.
+   Aussi accepté : pour cent
 
 6. La place coûte [€12 → 12 €].
    Pourquoi : Le symbole de l'euro se place après le nombre.
@@ -70,7 +71,7 @@ Niveau : supérieur.
 7. Nous sommes le [Lundi → lundi] 3 juin.
    Pourquoi : Les jours prennent une minuscule.
 
-8. En l'an [2.000 → 2000], tout le monde fêtait le nouveau millénaire.
+8. Ma sœur est née en l'an [2.000 → 2000].
    Pourquoi : Une année s'écrit sans espace ni point.
 
 9. Le 1er janvier 2025, la ville comptait 2 345 678 habitants.

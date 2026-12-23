@@ -36,9 +36,9 @@ Niveau : lycée.
 **2. La citation fondue** dans la phrase (sans deux-points) commence par une **minuscule** ; la ponctuation de la phrase reste **à l'extérieur** :
 > Il trouve ce film « vraiment génial ».
 
-**3. L'incise** : après les paroles, on inverse le sujet : « Je reviens », **dit-il**. La virgule se place après le guillemet fermant.
+**3. L'incise** : après les paroles, on inverse le sujet : « Je reviens », **dit-il**. La virgule se place après le guillemet fermant ; on n'en met pas si la citation finit par **?** ou **!** : « Tu viens ? » demanda-t-il.
 
-**4. Une citation dans une citation** prend les guillemets anglais **“ ”** :
+**4. Une citation dans une citation** prend le plus souvent les guillemets anglais **“ ”** :
 > Il raconte : « Elle m'a répondu “jamais”, puis elle est partie. »
 
 **Le test** : la citation est-elle une phrase complète annoncée par deux-points ? Majuscule, ponctuation dedans. Sinon, minuscule, ponctuation dehors.
@@ -53,7 +53,7 @@ Niveau : lycée.
 1. Il m'a dit : ["Je reviens." → « Je reviens. »]
    Pourquoi : En français, on emploie les guillemets « ».
 
-2. Elle a demandé : « [tu → Tu] viens ce soir ? »
+2. Elle a demandé : « [où → Où] est la sortie ? »
    Pourquoi : Une citation complète, annoncée par les deux-points, commence par une majuscule.
 
 3. Il trouve ce film « vraiment ___ ».
@@ -74,10 +74,10 @@ Niveau : lycée.
    Choix : **complètement** / Complètement
    Pourquoi : La citation est fondue dans la phrase : minuscule.
 
-8. « Viens vite ! », [cria-t'il → cria-t-il].
+8. « Viens vite ! » [cria-t'il → cria-t-il].
    Pourquoi : Dans l'incise, le « t » ajouté s'entoure de traits d'union : « cria-t-il ».
 
-9. Dans une citation à l'intérieur d'une autre, on emploie les guillemets ___.
+9. Dans une citation à l'intérieur d'une autre, on emploie le plus souvent les guillemets ___.
    Choix : **“ ”** / « » / ' '
    Pourquoi : Pour une citation dans une citation, on emploie les guillemets anglais “ ”.
 

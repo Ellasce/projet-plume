@@ -14,7 +14,7 @@ Cas de base
   3. mûr : adjectif = à point, prêt (un fruit mûr). mur : nom (le mur de la maison).
 Cas particuliers et pièges
   4. dû ne garde l'accent qu'au masculin singulier : due, dus, dues sans accent.
-  5. sûr et mûr gardent l'accent au féminin et au pluriel : sûre, sûrs, mûres.
+  5. sûr et mûr gardent l'accent au féminin et au pluriel (sûre, sûrs, mûres) ; sans accent, admis depuis 1990 : non exercé.
   6. Locutions : bien sûr, à coup sûr.
 Niveau : lycée.
 
@@ -45,7 +45,7 @@ Niveau : lycée.
 
 **Les pièges** :
 - **dû** perd son accent au féminin et au pluriel : la somme **due**, les impôts **dus**.
-- **sûr** et **mûr** gardent leur accent : elle est **sûre**, des fruits **mûrs**.
+- **sûr** et **mûr** gardent leur accent : elle est **sûre**, des fruits **mûrs**. Depuis 1990, on admet aussi **sure**, **surs**, **mure**, **murs** ; au masculin singulier, l'accent reste obligatoire.
 
 ## Pour aller plus loin
 
@@ -69,8 +69,8 @@ Niveau : lycée.
 5. Pose le vase [sûr → sur] la table.
    Pourquoi : Une position (« sur la table ») : « sur », sans accent.
 
-6. Ces bananes ne sont pas encore [mures → mûres].
-   Pourquoi : « À point » : « mûr », qui garde son accent au féminin pluriel, « mûres ».
+6. Cet avocat n'est pas encore [mur → mûr].
+   Pourquoi : « Il n'est pas encore à point » : « mûr », avec l'accent.
 
 7. Il a peint le [mûr → mur] en bleu.
    Pourquoi : Le nom « le mur » (la paroi) : sans accent.
@@ -81,9 +81,9 @@ Niveau : lycée.
 9. J'ai dû acheter du pain sur le chemin.
    Pourquoi : Correct : « dû » (devoir), « du pain » (article), « sur le chemin » (position).
 
-10. Elle est ___ de gagner.
-    Choix : **sûre** / sure / sur
-    Pourquoi : « Elle est certaine » : « sûr » au féminin, avec l'accent, « sûre ».
+10. Il est ___ de gagner.
+    Choix : **sûr** / sur
+    Pourquoi : « Il est certain de gagner » : « sûr », avec l'accent.
 
 11. Tri : avec ou sans accent ?
     Colonnes : avec accent (dû, sûr, mûr) | sans accent (du, sur, mur)
@@ -115,9 +115,9 @@ Niveau : lycée.
 17. À coup sûr, ce mur sera repeint.
     Pourquoi : Correct : « à coup sûr » (certainement), « ce mur » (le nom).
 
-18. Ces poires sont trop ___.
-    Choix : **mûres** / mures
-    Pourquoi : « À point » : « mûr » garde l'accent au féminin pluriel, « mûres ».
+18. Notre projet est enfin ___ : lançons-le !
+    Choix : **mûr** / mur
+    Pourquoi : Un projet bien réfléchi, prêt : « mûr », avec l'accent.
 
-19. Nous sommes [surs → sûrs] de notre choix.
-    Pourquoi : « Certains de notre choix » : « sûr » garde l'accent au pluriel, « sûrs ».
+19. Personne n'est [sur → sûr] de la réponse.
+    Pourquoi : « Personne n'est certain de la réponse » : « sûr », avec l'accent.

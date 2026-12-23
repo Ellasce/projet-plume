@@ -44,17 +44,17 @@ Niveau : lycée.
 
 ## Pour aller plus loin
 
-- Après un **mot de liaison** en tête de phrase : **Cependant,** il n'est pas venu. **Enfin,** nous sommes arrivés.
+- Après un **mot de liaison** en tête de phrase, on met d'ordinaire une virgule : **Cependant,** il n'est pas venu. **Enfin,** nous sommes arrivés.
 - Avant **mais** reliant deux propositions, la virgule est recommandée : il pleut**,** mais je sors quand même.
-- Pas de virgule entre un **verbe** et son **complément direct** : j'ai lu (,) ce livre.
+- Pas de virgule entre un **verbe** et son **complément direct** : ~~j'ai lu, ce livre~~ → ==j'ai lu ce livre==.
 
 ## Exercices essentiels
 
 1. Les élèves qui ont [fini, peuvent → fini peuvent] sortir.
    Pourquoi : Pas de virgule entre le sujet (les élèves qui ont fini) et le verbe (peuvent).
 
-2. Les enfants de ma [voisine, jouent → voisine jouent] dans le jardin.
-   Pourquoi : Pas de virgule entre le sujet (les enfants de ma voisine) et le verbe.
+2. Les amis de ma [sœur, arrivent → sœur arrivent] par le train de midi.
+   Pourquoi : Pas de virgule entre le sujet (les amis de ma sœur) et le verbe.
 
 3. [Paul → Paul,] mon voisin, est venu nous aider.
    Pourquoi : « Mon voisin » est une précision glissée dans la phrase : entre deux virgules.
@@ -72,10 +72,10 @@ Niveau : lycée.
    Pourquoi : Énumération : une virgule entre « ses clés » et « son téléphone ».
 
 8. [Cependant il → Cependant, il] n'est pas venu.
-   Pourquoi : Après un mot de liaison en tête de phrase : une virgule.
+   Pourquoi : Après un mot de liaison en tête de phrase, on met d'ordinaire une virgule.
 
 9. Le chat, qui dormait au soleil, s'est réveillé en sursaut.
-   Pourquoi : Correct : la précision est encadrée par deux virgules, et rien ne sépare le sujet du verbe.
+   Pourquoi : Correct : la précision est encadrée par deux virgules, une avant et une après.
 
 10. Je voudrais du pain ___ du fromage.
     Choix : **et** / , et
@@ -105,8 +105,8 @@ Niveau : lycée.
 15. Mon frère, qui habite à [Lyon viendra → Lyon, viendra] demain.
     Pourquoi : La précision « qui habite à Lyon » s'ouvre par une virgule : il faut aussi la fermer.
 
-16. [Enfin nous → Enfin, nous] sommes arrivés.
-    Pourquoi : Après un mot de liaison en tête de phrase : une virgule.
+16. Elle a ouvert la [porte posé → porte, posé] son sac et allumé la lumière.
+    Pourquoi : Énumération de trois actions : une virgule entre les deux premières, « et » devant la dernière.
 
 17. ___ viens ici !
     Choix : **Léa,** / Léa
@@ -115,5 +115,5 @@ Niveau : lycée.
 18. Ma tante, une excellente cuisinière, prépare le repas.
     Pourquoi : Correct : l'apposition « une excellente cuisinière » est entre deux virgules.
 
-19. Le [professeur, a → professeur a] corrigé nos copies.
-    Pourquoi : Pas de virgule entre le sujet et le verbe.
+19. Passons à [table les → table, les] enfants !
+    Pourquoi : On s'adresse aux enfants : une virgule sépare les mots qui les désignent.

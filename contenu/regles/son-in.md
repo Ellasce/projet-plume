@@ -54,8 +54,8 @@ Le son « **in** » s'écrit de plusieurs façons :
 3. Elle achète du [pin → pain] chez le boulanger.
    Pourquoi : Famille de « panier » : « ain » ; le « pin » est un arbre.
 
-4. Colle un [tinbre → timbre] sur l'enveloppe.
-   Pourquoi : Devant « b », on écrit « im » : « timbre ».
+4. Ma tante collectionne les [tinbres → timbres].
+   Pourquoi : Devant « b », on écrit « im » : « timbres ».
 
 5. Le seau est [plin → plein] d'eau.
    Pourquoi : Féminin « pleine » : « ein ».

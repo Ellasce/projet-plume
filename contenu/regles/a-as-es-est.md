@@ -94,8 +94,8 @@ Niveau : collège.
 12. [As → A]-t-il déjà mangé ?
     Pourquoi : Le sujet est « il » : « a-t-il ».
 
-13. Je ne crois pas qu'elle [a → ait] compris.
-    Pourquoi : « Je ne crois pas que » + subjonctif : « qu'elle ait ».
+13. Je doute qu'elle [a → ait] compris.
+    Pourquoi : « Je doute que » + subjonctif : « qu'elle ait ».
 
 14. [Ai → Aie] confiance en toi !
     Pourquoi : Impératif du verbe avoir : « aie ».

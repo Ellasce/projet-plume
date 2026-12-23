@@ -78,7 +78,7 @@ Niveau : collège.
 6. De toutes ces photos, [selle → celle]-ci est la plus réussie.
    Pourquoi : Avec des dessins, on dirait « celui-ci » : « celle-ci ».
 
-7. L'eau de mer contient du [celle → sel].
+7. L'eau de mer contient du [selle → sel].
    Pourquoi : L'eau de mer a un goût salé : « sel ».
 
 8. Cette selle est plus confortable que celle de mon ancien vélo.

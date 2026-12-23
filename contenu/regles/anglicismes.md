@@ -47,6 +47,7 @@ Ces expressions sont des **calques de l'anglais** : elles prennent un sens ou un
 ## Pour aller plus loin
 
 - L'anglicisme n'est pas toujours fautif : beaucoup de mots anglais sont entrés dans l'usage (week-end, parking). On critique surtout ceux qui remplacent sans raison un mot français précis.
+- Certains de ces emplois, comme **réaliser** au sens de « comprendre », figurent aujourd'hui dans les dictionnaires, mais restent critiqués : un écrit soigné les évite.
 
 ## Exercices essentiels
 
@@ -59,9 +60,11 @@ Ces expressions sont des **calques de l'anglais** : elles prennent un sens ou un
 
 3. Elle est [en charge du → chargée du] recrutement.
    Pourquoi : « En charge de » est un anglicisme : « chargée de ».
+   Aussi accepté : responsable du
 
 4. Il [supporte → soutient] le club de sa ville.
    Pourquoi : En français, « supporter » veut dire « endurer » : « soutenir ».
+   Aussi accepté : encourage
 
 5. J'ai soudain [réalisé → compris] mon erreur.
    Pourquoi : « Réaliser » au sens de comprendre est un anglicisme : « compris ».
@@ -98,15 +101,15 @@ Ces expressions sont des **calques de l'anglais** : elles prennent un sens ou un
 
 12. Nous devons [adresser → traiter] ce problème rapidement.
     Pourquoi : « Adresser un problème » est calqué sur l'anglais : « traiter ».
-    Aussi accepté : aborder, régler
+    Aussi accepté : aborder, régler, résoudre
 
 13. Je n'avais pas [réalisé → compris] qu'il était si tard.
     Pourquoi : Au sens de comprendre : « compris ».
     Aussi accepté : remarqué
 
-14. Cette loi va [impacter → toucher] les petites entreprises.
+14. Le gel a fortement [impacté → touché] les vergers de la région.
     Pourquoi : « Impacter » est un anglicisme : « toucher ».
-    Aussi accepté : affecter
+    Aussi accepté : affecté, endommagé, abîmé
 
 15. Ce supporter soutient son équipe depuis vingt ans.
     Pourquoi : Correct : le nom « supporter » est entré dans l'usage ; le verbe français est « soutenir ».
@@ -115,5 +118,5 @@ Ces expressions sont des **calques de l'anglais** : elles prennent un sens ou un
     Choix : **a du sens** / fait sens
     Pourquoi : « Faire sens » est un anglicisme : « avoir du sens ».
 
-17. Il faut saisir cette [opportunité → occasion].
-    Pourquoi : Au sens de « chance » : « occasion ».
+17. Merci de me donner l'[opportunité → occasion] de m'exprimer.
+    Pourquoi : Au sens de « moment favorable » : « occasion ».

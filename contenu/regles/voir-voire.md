@@ -37,11 +37,11 @@ Niveau : supérieur.
 
 **Les pièges** :
 - **voire** suit souvent une **virgule** et renchérit : utile, **voire** indispensable.
-- « **voire même** » est un pléonasme : **voire** veut déjà dire « et même ».
+- « **voire même** » est souvent critiqué comme pléonasme, car **voire** veut déjà dire « et même » : à l'écrit soigné, **voire** suffit.
 
 ## Pour aller plus loin
 
-- On écrit simplement : c'est risqué, **voire** dangereux (et non « voire même dangereux »).
+- On écrit simplement : c'est risqué, **voire** dangereux (plutôt que « voire même dangereux »).
 - **Fais voir**, **on verra**, **il faut voir** : expressions avec le verbe.
 
 ## Exercices essentiels
@@ -89,11 +89,11 @@ Niveau : supérieur.
 
 ## Exercices avancés
 
-12. Cette idée est utile, [voir → voire] indispensable.
-    Pourquoi : « Et même indispensable » : « voire ».
+12. Cette invention est originale, [voir → voire] révolutionnaire.
+    Pourquoi : « Et même révolutionnaire » : « voire ».
 
-13. On verra bien : il faut [voire → voir].
-    Pourquoi : Le verbe voir : « il faut voir ».
+13. Avant de louer cet appartement, il faut le [voire → voir].
+    Pourquoi : Le verbe voir, à l'infinitif après « il faut » : « il faut le voir ».
 
 14. Il est rare, [voir → voire] exceptionnel, qu'elle se trompe.
     Pourquoi : « Et même exceptionnel » : « voire ».
@@ -106,4 +106,4 @@ Niveau : supérieur.
     Pourquoi : Le verbe voir : « voir le directeur ».
 
 17. C'est risqué, [voire même → voire] dangereux.
-    Pourquoi : « Voire » veut déjà dire « et même » : « voire même » est un pléonasme.
+    Pourquoi : « Voire » veut déjà dire « et même » : « voire même » est critiqué comme pléonasme, « voire » suffit.

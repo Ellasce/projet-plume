@@ -38,7 +38,7 @@ Niveau : supérieur.
 ## Pour aller plus loin
 
 - **fonds** garde son s au singulier : un **fonds** de commerce.
-- **repère** vient de « repérer » : on repère un lieu grâce à un **repère**.
+- **repère** est de la même famille que **repérer** : on repère un lieu grâce à un **repère**.
 
 ## Exercices essentiels
 

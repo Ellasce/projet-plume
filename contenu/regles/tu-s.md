@@ -88,8 +88,8 @@ Trois verbes prennent un **x** : **tu peux, tu veux, tu vaux**.
 
 ## Exercices avancés
 
-12. Avec un peu d'entraînement, tu [pourrait → pourrais] gagner.
-    Pourquoi : Au conditionnel : « tu pourrais ».
+12. Avec un peu d'entraînement, tu [gagnerait → gagnerais] la course.
+    Pourquoi : Au conditionnel, « tu » demande un s : « tu gagnerais ».
 
 13. Le livre que tu [cherche → cherches] est sur l'étagère.
     Pourquoi : Le sujet de « cherches » est « tu » (et non « le livre ») : « tu cherches ».

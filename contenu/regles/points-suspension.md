@@ -29,7 +29,7 @@ Niveau : lycée.
 
 **Les points de suspension** (…) sont toujours **trois**. Ils marquent :
 - une énumération inachevée : des pommes, des poires, des cerises… ;
-- une hésitation ou une phrase interrompue : Je… je ne sais pas.
+- une hésitation, une attente ou une phrase interrompue : Je… je ne sais pas.
 
 Ils se collent au mot qui précède et sont suivis d'une espace.
 
@@ -73,7 +73,7 @@ Ils se collent au mot qui précède et sont suivis d'une espace.
 7. Je… je ne sais pas [quoi dire.... → quoi dire…]
    Pourquoi : Les points de suspension sont trois, jamais quatre.
 
-8. On trouve des fraises, des framboises, des myrtilles ___
+8. On trouve des fraises, des framboises, des myrtilles, ___
    Choix : **etc.** / etc.. / etc…
    Pourquoi : « Etc. » prend un seul point, qui sert aussi de point final.
 
@@ -96,7 +96,7 @@ Ils se collent au mot qui précède et sont suivis d'une espace.
 
 ## Exercices avancés
 
-12. Il cite : « Je pense, (…) donc je suis. »
+12. L'annonce dit : « Maison à vendre (…) avec un grand jardin. »
     Pourquoi : Correct : (…) signale un passage coupé dans une citation.
 
 13. Il y avait des tables, des chaises, [etc.… → etc.]
@@ -110,8 +110,8 @@ Ils se collent au mot qui précède et sont suivis d'une espace.
     Pourquoi : Correct : les points de suspension peuvent suivre un point d'interrogation.
 
 16. « Etc. » signifie « ___ ».
-    Choix : **et le reste** / et ainsi de suite jusqu'à la fin / en conclusion
+    Choix : **et le reste** / c'est-à-dire / en conclusion
     Pourquoi : « Et cetera », en latin, signifie « et le reste ».
 
-17. Il venait [d'arriver.. → d'arriver…] quand l'orage éclata.
-    Pourquoi : Les points de suspension sont trois, jamais deux.
+17. Et le gagnant du concours [est.. → est…] Karim !
+    Pourquoi : On fait attendre le nom du gagnant. Les points de suspension sont trois, jamais deux.

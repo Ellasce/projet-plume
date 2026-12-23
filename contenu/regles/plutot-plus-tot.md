@@ -64,7 +64,7 @@ Niveau : lycée.
    Pourquoi : « Assez calme » : « plutôt », en un mot.
 
 5. Ton idée est [plus tôt → plutôt] bonne.
-   Pourquoi : « Assez bon » : « plutôt », en un mot.
+   Pourquoi : « Assez bonne » : « plutôt », en un mot.
 
 6. Je prendrai le train [plus tôt → plutôt] que la voiture.
    Pourquoi : Une préférence (le train de préférence à la voiture) : « plutôt que ».
@@ -72,8 +72,8 @@ Niveau : lycée.
 7. Réponds-moi le [plutôt → plus tôt] possible.
    Pourquoi : « Le plus tôt possible » : le temps, en deux mots.
 
-8. Prends [plus tôt → plutôt] le train, c'est plus rapide.
-   Pourquoi : « Prends de préférence le train » : « plutôt ».
+8. Ne prends pas ce sac, prends [plus tôt → plutôt] le bleu.
+   Pourquoi : « Prends de préférence le bleu » : « plutôt ».
 
 9. Il est arrivé plus tôt que prévu, ce qui est plutôt rare.
    Pourquoi : Correct : « plus tôt que prévu » (le temps), puis « assez rare » (plutôt).
@@ -82,7 +82,7 @@ Niveau : lycée.
     Choix : plutôt / **plus tôt**
     Pourquoi : « Plus tard que d'habitude » fonctionne : c'est le temps.
 
-11. Je prendrai ___ un thé.
+11. Pas de café pour moi, je prendrai ___ un thé.
     Choix : **plutôt** / plus tôt
     Pourquoi : « De préférence un thé » : « plutôt ».
 

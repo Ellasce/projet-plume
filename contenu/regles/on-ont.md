@@ -96,7 +96,7 @@ Niveau : collège (cas 3 : lycée).
 
 ## Exercices avancés
 
-12. [On a → On n'a] plus de farine.
+12. [On a → On n'a] plus de farine, il faut en racheter.
     Pourquoi : Phrase négative (plus) : « il n'a plus de farine ». On entend le « n' » avec « il » : il faut l'écrire avec « on ».
 
 13. [On est → On n'est] jamais trop poli.

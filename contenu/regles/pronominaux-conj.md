@@ -45,8 +45,8 @@ Niveau : collège.
 
 ## Exercices essentiels
 
-1. Je [se → me] lève à sept heures.
-   Pourquoi : Avec « je », le pronom est « me ».
+1. Tu dois [se → te] préparer avant huit heures.
+   Pourquoi : L'infinitif garde le pronom du sujet « tu » : « te préparer ».
 
 2. Nous [se → nous] sommes promenés au parc.
    Pourquoi : Avec « nous », le pronom est « nous ».
@@ -60,8 +60,8 @@ Niveau : collège.
 5. Ils [s'ont → se sont] disputés.
    Pourquoi : Auxiliaire être : « ils se sont ».
 
-6. Vous [se → vous] êtes bien amusés ?
-   Pourquoi : Avec « vous », le pronom est « vous ».
+6. Vous [s'êtes → vous êtes] bien amusés ?
+   Pourquoi : Avec « vous », le pronom est « vous » : « vous vous êtes ».
 
 7. [Lève-te → Lève-toi], il est tard !
    Pourquoi : À l'impératif, « te » devient « toi » après le verbe.
@@ -101,9 +101,9 @@ Niveau : collège.
 15. Calme-toi et assieds-toi.
     Pourquoi : Correct : à l'impératif, « toi » suit le verbe.
 
-16. Nous allons ___ reposer un peu.
-    Choix : **nous** / se
-    Pourquoi : Le sujet est « nous » : « nous reposer ».
+16. Après le match, vous pourrez ___ reposer un peu.
+    Choix : **vous** / se
+    Pourquoi : Le sujet est « vous » : « vous reposer ».
 
 17. Je [m'ai → me suis] fait mal au genou.
     Pourquoi : Auxiliaire être : « je me suis fait mal ».

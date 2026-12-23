@@ -42,7 +42,7 @@ Niveau : supérieur.
 
 **Les pièges** :
 - **Après que** est suivi de l'indicatif : après qu'il **eut** fini (sans accent).
-- **Il eût été préférable**, **on eût dit** : langue soutenue pour « il aurait été », « on aurait dit », avec accent.
+- **Il eût été préférable**, **on eût dit** : langue soutenue pour « il aurait été », « on aurait dit », avec accent. De même : s'il **eût** su (« s'il avait su »).
 
 ## Pour aller plus loin
 
@@ -117,3 +117,4 @@ Niveau : supérieur.
 
 17. S'il [eut → eût] su, il ne serait pas venu.
     Pourquoi : Langue soutenue : « s'il eût su » = « s'il avait su », subjonctif plus-que-parfait, avec accent.
+    Aussi accepté : avait

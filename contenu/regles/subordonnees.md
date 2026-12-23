@@ -2,11 +2,11 @@
 
 Identifiant : subordonnees
 Niveau : lycée
-Résumé : Relative (qui, que, dont, où), complétive (que après un verbe), circonstancielle (quand, parce que, bien que) : reconnaitre la subordonnée.
+Résumé : Relative (qui, que, dont, où), complétive (que après un verbe), circonstancielle (quand, parce que, bien que) : reconnaître la subordonnée.
 
 ## Analyse
 
-Décision demandée : reconnaitre la nature d'une proposition subordonnée.
+Décision demandée : reconnaître la nature d'une proposition subordonnée.
 Cas de base
   1. Relative : introduite par un pronom relatif (qui, que, dont, où, lequel), elle complète
      un nom (l'antécédent) : le livre que je lis.
@@ -30,7 +30,7 @@ Niveau : lycée.
 
 ## Fiche
 
-Une **proposition subordonnée** dépend d'une proposition principale. On la reconnait au **mot qui l'introduit** et à **ce qu'elle complète**.
+Une **proposition subordonnée** dépend d'une proposition principale. On la reconnaît au **mot qui l'introduit** et à **ce qu'elle complète**.
 
 **1. La relative** commence par un pronom relatif (**qui, que, dont, où, lequel**) et complète un **nom**, son antécédent :
 > J'ai lu le **livre** que tu m'as prêté.
@@ -49,6 +49,7 @@ Une **proposition subordonnée** dépend d'une proposition principale. On la rec
 ## Pour aller plus loin
 
 - Une subordonnée peut en contenir une autre : je pense que le livre **que tu lis** est bon.
+- La circonstancielle exprime aussi le **but** (**pour que**), la **concession** (**bien que**) ou la **conséquence** (**si… que**) : il parle si bas **qu'on ne l'entend pas**.
 - La circonstancielle se déplace souvent : **Quand il pleut**, il reste chez lui.
 
 ## Exercices essentiels

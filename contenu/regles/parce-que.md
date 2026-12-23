@@ -82,12 +82,12 @@ Niveau : lycée.
 
 11. Tri : parce que ou par ce que ?
     Colonnes : parce que (car) | par ce que (par la chose que)
-    - Je me couvre ___ il fait froid. → parce que (car)
+    - Je me couvre ___ le vent est froid. → parce que (car)
     - Je suis ému ___ tu me confies. → par ce que (par la chose que)
     - Il rit ___ la blague est drôle. → parce que (car)
     - Commence ___ tu connais le mieux. → par ce que (par la chose que)
-    - Elle part ___ elle est pressée. → parce que (car)
-    - Je suis inquiet ___ tu m'annonces. → par ce que (par la chose que)
+    - Elle part ___ son train est à midi. → parce que (car)
+    - Je suis rassuré ___ tu m'annonces. → par ce que (par la chose que)
     Pourquoi : Si l'on peut dire « car », c'est « parce que ». Si l'on peut dire « par la chose que », c'est « par ce que ».
 
 ## Exercices avancés

@@ -25,7 +25,7 @@ Niveau : collège.
 
 ## Fiche
 
-- **dans** indique l'intérieur : le chat dort **dans** son panier. **d'en** est formé de **de** et **en** : il vient **d'en** parler ; les voisins **d'en** face ; elle descend **d'en** haut.
+- **dans** indique l'intérieur : le chat dort **dans** son panier. **d'en** est formé de **de** et **en** : il vient **d'en** parler ; les voisins **d'en** face ; le bruit vient **d'en** haut.
 - **tant** veut dire **tellement**, **autant** : j'ai **tant** de travail. Le **temps** est la durée ou la météo : le **temps** passe vite ; quel **temps** fait-il ? **t'en** est formé de **te** et **en** : tu **t'en** vas, va-**t'en**.
 - **quelquefois** (un mot) veut dire **parfois**. **quelques fois** (deux mots) veut dire **un petit nombre de fois**.
 
@@ -51,7 +51,7 @@ Niveau : collège.
    Pourquoi : Tellement de travail : « tant ».
 
 5. Tu [tant → t'en] vas déjà ?
-   Pourquoi : « Tu te vas de là » : te + en, « t'en ».
+   Pourquoi : « Je m'en vais », donc « tu t'en vas » : te + en, « t'en ».
 
 6. Je vais [quelques fois → quelquefois] à la piscine, mais pas souvent.
    Pourquoi : Parfois : « quelquefois », en un mot.
@@ -67,7 +67,7 @@ Niveau : collège.
 
 10. Il est ___ de partir.
     Choix : **temps** / tant / t'en
-    Pourquoi : « Il est temps de » : la durée, « temps ».
+    Pourquoi : « Il est temps de » (c'est le moment de) : le nom « temps ».
 
 11. Tri : tant ou temps ?
     Colonnes : tant (tellement) | temps (durée, météo)
@@ -77,25 +77,25 @@ Niveau : collège.
     - quel … fait-il ? → temps (durée, météo)
     - il a … mangé → tant (tellement)
     - de … en … → temps (durée, météo)
-    Pourquoi : Si l'on peut dire « tellement », c'est « tant ». La durée ou la météo : « temps ».
+    Pourquoi : Si l'on peut dire « tellement », c'est « tant ». La durée ou la météo : « temps ». « Tant pis » est une expression à retenir.
 
 ## Exercices avancés
 
 12. [Va-tant → Va-t'en] !
     Pourquoi : Impératif de « s'en aller » : « va-t'en » (t' = te).
 
-13. Elle descend [dans → d'en] haut.
+13. Un bruit étrange vient [dans → d'en] haut.
     Pourquoi : L'expression est « d'en haut » (de + en haut).
 
 14. Il a [temps → tant] mangé qu'il a mal au ventre.
     Pourquoi : Tellement mangé : « tant ».
 
 15. Il est temps d'en finir.
-    Pourquoi : Correct : « il est temps » (la durée), « d'en finir » (de + en).
+    Pourquoi : Correct : « il est temps » (c'est le moment), « d'en finir » (de + en).
 
-16. Je vais ___ au cinéma, mais rarement.
-    Choix : **quelquefois** / quelques fois
-    Pourquoi : Parfois : « quelquefois ».
+16. ___, le soir, un renard traverse le jardin.
+    Choix : **Quelquefois** / Quelques fois
+    Pourquoi : « Parfois, le soir » : « quelquefois », en un mot.
 
 17. Ne [tant → t'en] fais pas !
     Pourquoi : « Te » + « en » : « ne t'en fais pas ».

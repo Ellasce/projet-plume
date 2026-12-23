@@ -4,6 +4,14 @@ Identifiant : conj-groupes
 Niveau : collège
 Résumé : Chanter, finir, prendre : à quel groupe appartient un verbe ?
 
+## En bref
+
+- **1er groupe** : les verbes en **-er**, sauf **aller**.
+- **2e groupe** : les verbes en **-ir** qui font **-issons** avec « nous ».
+- **3e groupe** : tous les autres, et **aller**.
+> finir → nous finissons ✔ → 2e groupe
+> partir → nous partissons ✘ (nous partons) → 3e groupe
+
 ## Fiche
 
 On classe les verbes en **trois groupes**, selon leur infinitif et leur conjugaison.

@@ -9,32 +9,37 @@ Résumé : Deux adjectifs s'accordent tous les deux ; un mot employé comme adve
 Décision demandée : accorder les éléments d'un adjectif composé.
 Cas de base
   1. Deux adjectifs qui qualifient tous deux le nom : les deux s'accordent
-     (des personnes sourdes-muettes, des sauces aigres-douces, ivres morts).
+     (des chansons douces-amères, des sauces aigres-douces, ivres morts).
   2. Un élément employé comme adverbe (il modifie l'autre) : invariable
      (des enfants nouveau-nés = nouvellement nés ; des personnes haut placées ;
-     des jeunes filles court vêtues ; des enfants mort-nés).
-  3. Usage consacré : grand ouvert s'accorde (des fenêtres grandes ouvertes),
-     comme premier-né et dernier-né (les derniers-nés).
+     des guerriers court vêtus ; des projets mort-nés).
+  3. Usage consacré : grand ouvert s'accorde ou non (les deux sont admis : pas d'exercice),
+     premier-né et dernier-né s'accordent (les derniers-nés).
 Cas particuliers et pièges
-  4. nouveau suivi d'un participe pris comme nom s'accorde dans « les nouveaux venus » ;
-     non exercé.
+  4. nouveau suivi d'un participe pris comme nom s'accorde dans « les nouveaux venus »,
+     « les nouveaux mariés ».
+  5. Premier élément en -o (franco-, gréco-) : invariable.
 Niveau : supérieur.
 
 ## En bref
 
 - **Deux adjectifs** : les deux s'accordent → des sauces **aigres-douces**, des voyageurs **ivres morts**.
 - Un mot qui joue le rôle d'un **adverbe** reste **invariable** → des enfants **nouveau**-nés (= nouvellement nés), des personnes **haut** placées.
-- Par l'usage : des fenêtres **grandes** ouvertes, les **derniers**-nés.
+- Un premier élément en **-o** est **invariable** → des projets **franco**-allemands.
+- Par l'usage : les **derniers**-nés, des fenêtres **grandes** ouvertes.
 
 ## Fiche
 
 **Deux adjectifs** qui qualifient chacun le nom : **tous les deux s'accordent**.
-> des personnes sourd**es**-muet**tes**, des sauces aigre**s**-douce**s**, des voyageurs ivre**s** mort**s**
+> des chansons douce**s**-amère**s**, des sauces aigre**s**-douce**s**, des voyageurs ivre**s** mort**s**
 
 **Un élément employé comme adverbe** (il modifie l'autre adjectif ou le participe) : il reste **invariable**.
-> des enfants **nouveau**-nés (= nouvellement nés), des enfants **mort**-nés, des personnes **haut** placées, des jeunes filles **court** vêtues
+> des enfants **nouveau**-nés (= nouvellement nés), des projets **mort**-nés, des personnes **haut** placées, des guerriers **court** vêtus
 
-**L'usage** fait varier quelques mots : des fenêtres **grandes** ouvertes, les **derniers**-nés, les **premiers**-nés.
+**Un premier élément en -o** (franco-, gréco-, socio-) reste **invariable**.
+> des projets **franco**-allemands, des statues **gréco**-romaines
+
+**L'usage** fait varier quelques mots : les **derniers**-nés, les **premiers**-nés. Pour **grand ouvert**, les deux sont admis : des fenêtres **grandes** ouvertes ou **grand** ouvertes.
 
 **Le test** : peut-on remplacer le premier mot par un adverbe en -ment (nouvellement, hautement) ? → invariable.
 
@@ -51,8 +56,8 @@ Niveau : supérieur.
 2. Ils ont servi des sauces [aigre-douces → aigres-douces].
    Pourquoi : Deux adjectifs : les deux s'accordent.
 
-3. Les fenêtres étaient [grand ouvertes → grandes ouvertes].
-   Pourquoi : Par l'usage, « grand ouvert » s'accorde : « grandes ouvertes ».
+3. Les projets [francos-allemands → franco-allemands] se multiplient.
+   Pourquoi : Le premier élément se termine par -o : « franco » est invariable.
 
 4. Ce sont des personnes [hautes placées → haut placées].
    Pourquoi : « Haut » modifie « placées » (= hautement) : invariable.
@@ -60,10 +65,10 @@ Niveau : supérieur.
 5. On a retrouvé deux voyageurs [ivre morts → ivres morts].
    Pourquoi : Deux adjectifs : les deux s'accordent.
 
-6. Les jeunes filles étaient [courtes vêtues → court vêtues].
-   Pourquoi : « Court » modifie « vêtues » : invariable.
+6. Sur cette fresque, les guerriers sont [courts vêtus → court vêtus].
+   Pourquoi : « Court » modifie « vêtus » : invariable.
 
-7. Cette école accueille des enfants [sourd-muets → sourds-muets].
+7. Il écrit des chansons [douce-amères → douces-amères].
    Pourquoi : Deux adjectifs : les deux s'accordent.
 
 8. Voici les [dernier-nés → derniers-nés] de la portée.
@@ -80,29 +85,29 @@ Niveau : supérieur.
     Colonnes : accordé | invariable
     - des sauces (aigre)-douces → accordé
     - des enfants (nouveau)-nés → invariable
-    - des fenêtres (grand) ouvertes → accordé
+    - des chansons (doux)-amères → accordé
     - des personnes (haut) placées → invariable
     - des voyageurs (ivre) morts → accordé
-    - des filles (court) vêtues → invariable
+    - des guerriers (court) vêtus → invariable
     Pourquoi : Un adjectif qui qualifie le nom s'accorde ; un mot qui joue le rôle d'un adverbe reste invariable.
 
 ## Exercices avancés
 
-12. Les agneaux [morts-nés → mort-nés] ont été emportés.
+12. Les projets [morts-nés → mort-nés] sont nombreux dans ce secteur.
     Pourquoi : « Mort » modifie « nés » : invariable.
 
-13. Ses filles sont ses [première-nées → premières-nées].
+13. Ces jumelles sont les [première-nées → premières-nées] de la famille.
     Pourquoi : Par l'usage, « premier-né » s'accorde : « premières-nées ».
 
-14. Elle aime les pommes [aigre-douces → aigres-douces].
-    Pourquoi : Deux adjectifs : les deux s'accordent.
+14. Les députés [social-démocrates → sociaux-démocrates] ont voté contre.
+    Pourquoi : Deux adjectifs : les deux s'accordent, « sociaux-démocrates ».
 
-15. Les bébés nouveau-nés sont pesés chaque jour.
-    Pourquoi : Correct : « nouveau » reste invariable.
+15. Ce musée expose des statues gréco-romaines.
+    Pourquoi : Correct : « gréco », terminé par -o, est invariable ; « romaines » s'accorde.
 
 16. Ces fonctionnaires sont ___ placés.
     Choix : **haut** / hauts
     Pourquoi : « Haut » modifie « placés » : invariable.
 
-17. Les volets étaient [grand ouverts → grands ouverts].
-    Pourquoi : Par l'usage, « grand ouvert » s'accorde.
+17. Les [nouveau mariés → nouveaux mariés] partent en voyage demain.
+    Pourquoi : « Mariés » est ici un nom : « nouveau » s'accorde, « nouveaux mariés ».

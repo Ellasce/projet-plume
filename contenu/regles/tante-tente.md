@@ -66,7 +66,7 @@ Niveau : collège.
 3. Il [tante → tente] de réparer le grille-pain.
    Pourquoi : « Il tentait de réparer » : verbe « tenter », « il tente ».
 
-4. La [tente → tante] de Samir est infirmière.
+4. La [tente → tante] de Samir est pilote de ligne.
    Pourquoi : Une personne de la famille de Samir : « tante ».
 
 5. Au camping, Léa dort sous la ___ avec sa sœur.

@@ -42,13 +42,15 @@ Niveau : lycée.
 
 **Les pièges** :
 - Avec **nous** et **vous**, on garde **c'est** : **c'est** nous, **c'est** vous.
-- Avec **eux** et **elles**, on écrit **ce sont** : **ce sont** eux qui ont gagné.
+- Avec **eux** et **elles**, à l'écrit soigné, on écrit **ce sont** : **ce sont** eux qui ont gagné.
 - La règle vaut à tous les temps : **c'étaient** mes amis, **ce seront** les vacances.
+- À la forme négative : **ce n'est pas** mon sac, **ce ne sont pas** mes clés.
 
 ## Pour aller plus loin
 
 - Devant une **énumération de noms au singulier**, « c'est » est accepté : c'est le pain, le beurre et le lait qui manquent.
 - Devant une **préposition**, on garde « c'est » : **c'est** de ces livres que je parle (et non « ce sont de ces livres »).
+- Pour une **heure** ou une **somme** vue comme un tout, on garde « c'est » : **c'est** vingt euros.
 
 ## Exercices essentiels
 
@@ -71,7 +73,7 @@ Niveau : lycée.
    Pourquoi : Avec « nous », on garde toujours « c'est ».
 
 7. [C'est → Ce sont] eux qui ont tout organisé.
-   Pourquoi : Avec « eux », on écrit « ce sont ».
+   Pourquoi : Avec « eux », à l'écrit soigné : « ce sont ».
 
 8. [C'était → C'étaient] de bons souvenirs.
    Pourquoi : Devant un pluriel, à l'imparfait : « c'étaient ».
@@ -95,8 +97,8 @@ Niveau : lycée.
 
 ## Exercices avancés
 
-12. [C'est → Ce sont] les horaires d'été.
-    Pourquoi : Devant un pluriel : « ce sont ».
+12. Ce [n'est → ne sont] pas les bons horaires.
+    Pourquoi : Devant un pluriel (les bons horaires), à la forme négative : « ce ne sont pas ».
 
 13. [Ce sont → C'est] vous qui décidez.
     Pourquoi : Avec « vous », on garde toujours « c'est ».
@@ -112,7 +114,7 @@ Niveau : lycée.
 
 17. ___ elles qui ont raison.
     Choix : C'est / **Ce sont**
-    Pourquoi : Avec « elles », on écrit « ce sont ».
+    Pourquoi : Avec « elles », à l'écrit soigné : « ce sont ».
 
 18. [C'est → Ce sont] les élèves qui ont gagné le concours.
     Pourquoi : Devant un pluriel (les élèves) : « ce sont ».

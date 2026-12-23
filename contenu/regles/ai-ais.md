@@ -23,7 +23,7 @@ Avec **je**, on hésite entre **-ai** et **-ais**. Passez à **il** :
 - il jou**ait**, il jouer**ait** → je jou**ais**, je jouer**ais** (imparfait, conditionnel) ;
 - il jou**a**, il jouer**a** → je jou**ai**, je jouer**ai** (passé simple, futur).
 
-Et le verbe avoir s'écrit toujours **j'ai** (jamais « j'ais »).
+Et le verbe avoir, au présent, s'écrit **j'ai** (jamais « j'ais »).
 
 ## Fiche
 
@@ -47,8 +47,8 @@ Avec **je**, plusieurs temps se terminent par un son proche : **-ai** ou **-ais*
 1. Enfant, je [jouai → jouais] tous les jours dans la cour.
    Pourquoi : « Il jouait tous les jours » : imparfait d'habitude, « je jouais ».
 
-2. Je [connai → connais] bien ce quartier.
-   Pourquoi : « Il connaît » : présent du verbe connaître, « je connais ».
+2. Promis, je te [prêterais → prêterai] ce livre la semaine prochaine.
+   Pourquoi : « Il te prêtera » : futur, « je te prêterai ».
 
 3. Je pense que [j'ais → j'ai] réussi.
    Pourquoi : Verbe avoir à l'indicatif (il a réussi) : « j'ai ». « J'ais » n'existe pas.
@@ -71,19 +71,19 @@ Avec **je**, plusieurs temps se terminent par un son proche : **-ai** ou **-ais*
 9. J'ai faim, mais je mangerai plus tard.
    Pourquoi : Correct : « j'ai » (avoir), « je mangerai » (futur : il mangera).
 
-10. L'année dernière, je ___ tous les jours à la piscine.
+10. À cette époque, j'___ chaque mercredi à la piscine.
     Choix : allai / **allais**
     Pourquoi : Une habitude passée : imparfait (il allait), « j'allais ».
 
 11. Tri : -ai ou -ais ? Passez à « il ».
     Colonnes : -ai (il joua, il jouera) | -ais (il jouait, il jouerait)
-    - Hier, je (dormir) mal. → -ais (il jouait, il jouerait)
+    - À l'époque, je (dormir) mal. → -ais (il jouait, il jouerait)
     - Demain, je (chanter). → -ai (il joua, il jouera)
     - Si je pouvais, je (venir). → -ais (il jouait, il jouerait)
-    - Ce jour-là, je (entrer) et je (saluer). (récit) → -ai (il joua, il jouera)
+    - Soudain, je (pousser) un cri. (récit) → -ai (il joua, il jouera)
     - Enfant, je (lire) beaucoup. → -ais (il jouait, il jouerait)
     - J'(avoir) froid. → -ai (il joua, il jouera)
-    Pourquoi : Il dormait, il viendrait, il lisait → -ais. Il chantera, il entra, il a → -ai.
+    Pourquoi : Il dormait, il viendrait, il lisait → -ais. Il chantera, il poussa, il a → -ai.
 
 ## Exercices avancés
 
@@ -106,7 +106,7 @@ Avec **je**, plusieurs temps se terminent par un son proche : **-ai** ou **-ais*
     Choix : **trouvai** / trouvais
     Pourquoi : Récit au passé simple (il trouva) : « je trouvai ».
 
-18. Je pensais venir, mais je serai finalement en retard.
+18. Je pensais arriver à l'heure, mais je serai en retard.
     Pourquoi : Correct : « je pensais » (il pensait, imparfait) ; « je serai » (il sera, futur).
 
 19. Autrefois, je [travaillai → travaillais] dans une boulangerie.

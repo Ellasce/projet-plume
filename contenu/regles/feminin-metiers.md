@@ -47,7 +47,7 @@ Niveau : lycée.
 ## Pour aller plus loin
 
 - **ambassadeur** donne **ambassadrice**, **traducteur** donne **traductrice**, **conducteur** donne **conductrice**.
-- Une **adjointe** remplace la personne qui dirige : on ajoute un **e** à adjoint.
+- Une **adjointe** seconde la personne qui dirige : on ajoute un **e** à adjoint.
 - **la capitaine**, **la pilote**, **l'architecte** : ces noms finissent déjà par **e**, ils ne changent pas.
 - Quelques noms en **-e** changent pourtant : un maître d'école → une **maîtresse** d'école.
 - Quelques noms en **-eur** prennent simplement un **e** : ingénieur → **ingénieure**.

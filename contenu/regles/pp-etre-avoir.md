@@ -4,6 +4,25 @@ Identifiant : pp-etre-avoir
 Niveau : collège
 Résumé : Avec être, on accorde avec le sujet ; avec avoir, jamais avec le sujet.
 
+## Analyse
+
+Décision demandée : accorder ou non le participe passé selon l'auxiliaire.
+Cas de base
+  1. Avec être : accord avec le sujet (mes cousines sont arrivées), y compris à la voix passive (la décision a été prise).
+  2. Avec avoir : jamais d'accord avec le sujet (les enfants ont mangé).
+  3. Sans auxiliaire : accord comme un adjectif (des fenêtres ouvertes).
+Cas particuliers et pièges
+  4. Sujets masculin + féminin : masculin pluriel.
+  5. « Vous » : le contexte indique le genre et le nombre.
+Hors sujet : le COD placé avant (pp-cod-avant), les verbes pronominaux (pp-pronominaux).
+Niveau : collège.
+
+## En bref
+
+- Avec **être** : accord avec le **sujet** → mes cousines sont **arrivées**.
+- Avec **avoir** : **jamais** d'accord avec le sujet → les enfants ont **mangé**.
+- **Sans auxiliaire** : accord comme un adjectif → des fenêtres **ouvertes**.
+
 ## Fiche
 
 **Avec l'auxiliaire être**, le participe passé s'accorde en genre et en nombre avec le sujet.
@@ -51,8 +70,8 @@ Résumé : Avec être, on accorde avec le sujet ; avec avoir, jamais avec le suj
 8. Ma grand-mère est [venu → venue] nous voir.
    Pourquoi : Auxiliaire être : accord avec « ma grand-mère », féminin.
 
-9. Les enfants ont [mangés → mangé] leur goûter.
-   Pourquoi : Auxiliaire avoir et COD placé après (leur goûter) : participe invariable.
+9. Les élèves ont [rangés → rangé] leurs cahiers.
+   Pourquoi : Auxiliaire avoir et COD placé après (leurs cahiers) : participe invariable.
 
 10. La lettre a été [écrit → écrite] à la main.
     Pourquoi : « A été » : accord avec le sujet « la lettre » (féminin).

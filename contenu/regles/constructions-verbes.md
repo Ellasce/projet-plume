@@ -32,14 +32,16 @@ Chaque verbe a sa construction : **avec « à »**, **avec « de »** ou **sans 
 
 Chaque verbe se construit d'une façon précise. Le pronom en dépend.
 
-**Avec « à »** (pronoms **lui, leur**) : pardonner **à**, obéir **à**, nuire **à**, plaire **à**, ressembler **à**, téléphoner **à**, s'intéresser **à**.
+**Avec « à »** (pronoms **lui, leur** pour une personne) : pardonner **à**, obéir **à**, nuire **à**, plaire **à**, ressembler **à**, téléphoner **à**.
 > On pardonne à son ami → on **lui** pardonne.
+
+**S'intéresser à** se construit aussi avec « à », mais le pronom est **y** pour une chose : la musique, je m'**y** intéresse.
 
 **Sans préposition** (pronoms **le, la, les**) : aider, applaudir, écouter, rencontrer, remercier, se rappeler (quelque chose).
 > On aide sa voisine → on **l'**aide. On se rappelle **cette histoire**.
 
-**Avec « de »** : se souvenir **de**, avoir besoin **de**, se méfier **de**, profiter **de**.
-> On se souvient **de** cette histoire.
+**Avec « de »** (pronom **en** pour une chose) : se souvenir **de**, avoir besoin **de**, se méfier **de**, profiter **de**.
+> On se souvient **de** cette histoire → on s'**en** souvient.
 
 **Les pièges** :
 - ~~Je l'ai pardonné~~ → je ==lui== ai pardonné (pardonner **à** quelqu'un).
@@ -53,29 +55,29 @@ Chaque verbe se construit d'une façon précise. Le pronom en dépend.
 
 ## Exercices essentiels
 
-1. Elle a fini par [le → lui] pardonner.
-   Pourquoi : On pardonne À quelqu'un : « lui ».
+1. Son ami s'est excusé : elle a fini par [le → lui] pardonner.
+   Pourquoi : On pardonne À quelqu'un (à son ami) : « lui ».
 
-2. Ces enfants ? Ils [leur → les] ont applaudis à la fin du spectacle.
+2. Ces musiciens ? Le public [leur → les] a applaudis à la fin du concert.
    Pourquoi : On applaudit quelqu'un (sans « à ») : « les ».
 
 3. Mes parents ? Je [les → leur] obéis toujours.
    Pourquoi : On obéit À quelqu'un : « leur ».
 
-4. Ce professeur ? Je [lui → l'] écoute avec attention.
-   Pourquoi : On écoute quelqu'un (sans préposition) : « l' ».
+4. Ce professeur ? [Je lui écoute → Je l'écoute] avec attention.
+   Pourquoi : On écoute quelqu'un (sans préposition) : « je l'écoute ».
 
 5. Je me rappelle [de ce voyage → ce voyage] comme si c'était hier.
    Pourquoi : On se rappelle quelque chose, sans « de ».
 
-6. Le tabac [nuit la → nuit à la] santé.
-   Pourquoi : On nuit À quelque chose : « nuit à la santé ».
+6. Les élèves ? Le manque de sommeil [les → leur] nuit.
+   Pourquoi : On nuit À quelqu'un : « leur ».
 
 7. Je tiens à [lui → le] remercier pour son aide.
    Pourquoi : On remercie quelqu'un (sans « à ») : « le remercier ».
 
-8. Je me souviens [ce jour → de ce jour] comme si c'était hier.
-   Pourquoi : On se souvient DE quelque chose : « de ce jour ».
+8. Te souviens-tu [le nom → du nom] de ce restaurant ?
+   Pourquoi : On se souvient DE quelque chose : de + le nom = « du nom ».
 
 9. Je l'ai rencontrée hier et je lui ai pardonné.
    Pourquoi : Correct : rencontrer quelqu'un (COD, « l' ») ; pardonner À quelqu'un (« lui »).
@@ -96,20 +98,20 @@ Chaque verbe se construit d'une façon précise. Le pronom en dépend.
 
 ## Exercices avancés
 
-12. Mon frère ? Il [le → lui] ressemble beaucoup.
+12. Mon grand-père ? Je [le → lui] ressemble beaucoup.
     Pourquoi : On ressemble À quelqu'un : « lui ».
 
 13. Tu [manques à moi → me manques] beaucoup.
     Pourquoi : « Manquer à quelqu'un » : le pronom « me » se place devant le verbe, « tu me manques ».
 
-14. Je m'attends [qu'il → à ce qu'il] vienne.
-    Pourquoi : On s'attend À quelque chose : « je m'attends à ce qu'il vienne ».
+14. Je m'attends à ce que le train [sera → soit] en retard.
+    Pourquoi : « S'attendre à ce que » est suivi du subjonctif : « soit ».
 
-15. Il faut [se méfier les → se méfier des] rumeurs.
-    Pourquoi : On se méfie DE quelque chose : « se méfier des rumeurs ».
+15. Ces rumeurs ? Il faut s'[y → en] méfier.
+    Pourquoi : On se méfie DE quelque chose : le pronom est « en », « s'en méfier ».
 
-16. Elle s'intéresse [la → à la] peinture depuis l'enfance.
-    Pourquoi : On s'intéresse À quelque chose : « à la peinture ».
+16. La peinture ? Elle s'[en → y] intéresse depuis l'enfance.
+    Pourquoi : On s'intéresse À quelque chose : le pronom est « y », « elle s'y intéresse ».
 
 17. Le beau temps ? Nous ___ avons bien profité.
     Choix : **en** / l' / lui

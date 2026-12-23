@@ -48,7 +48,7 @@ Niveau : collège.
 ## Pour aller plus loin
 
 - Les questions avec inversion : **T'ont**-ils répondu ? **M'a**-t-elle reconnu ?
-- Ne pas confondre avec **ton / t'on** : « on t'a dit » s'écrit avec **t'a**.
+- Après **on**, le verbe avoir est au singulier : on **t'a** dit, on **m'a** prévenu (et non « on t'ont dit »).
 
 ## Exercices essentiels
 

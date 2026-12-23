@@ -4,6 +4,13 @@ Identifiant : conj-base-present
 Niveau : collège
 Résumé : Je chante, je finis, je prends : les terminaisons du présent.
 
+## En bref
+
+- **1er groupe** : **-e, -es, -e, -ons, -ez, -ent** → je chant**e**, tu chant**es**.
+- **2e groupe** : **-is, -is, -it, -issons, -issez, -issent** → il fin**it**, nous fin**issons**.
+- **3e groupe** : le plus souvent **-s, -s, -t** ou **-ds, -ds, -d** → je par**s**, il par**t**, il pren**d**.
+- À retenir : vous **êtes**, vous **faites**, vous **dites**.
+
 ## Fiche
 
 **1er groupe** : **-e, -es, -e, -ons, -ez, -ent**.
@@ -13,10 +20,10 @@ Attention : manger → nous mang**e**ons ; commencer → nous commen**ç**ons (p
 **2e groupe** : **-is, -is, -it, -issons, -issez, -issent**.
 > je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent
 
-**3e groupe** : le plus souvent **-s, -s, -t** (ou **-d** pour les verbes en -dre), puis **-ons, -ez, -ent**. Le radical change souvent.
+**3e groupe** : le plus souvent **-s, -s, -t** (ou **-d** pour la plupart des verbes en -dre), puis **-ons, -ez, -ent**. Le radical change souvent.
 > je pars, il part — je prends, il prend — ils viennent, ils vont
 
-**À retenir** : vous **faites**, vous **dites** (et non « faisez », « disez ») ; je **peux**, je **veux** (avec un x).
+**À retenir** : vous **êtes**, vous **faites**, vous **dites** (et non « faisez », « disez ») ; je **peux**, je **veux** (avec un x).
 
 ## Exercices essentiels
 

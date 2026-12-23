@@ -4,6 +4,14 @@ Identifiant : conj-passe-simple
 Niveau : supérieur
 Résumé : Le temps du récit, avec des formes souvent irrégulières.
 
+## En bref
+
+Le passé simple a trois grandes familles, à la 3e personne :
+- **-a, -èrent** : il chant**a**, ils all**èrent** ;
+- **-it, -irent** : il fin**it**, il vainqu**it**, il naqu**it** ;
+- **-ut, -urent** : il cour**ut**, il résol**ut**, il concl**ut**.
+Venir et tenir sont à part : il **vint**, ils **vinrent**.
+
 ## Fiche
 
 Le passé simple a trois familles de terminaisons :

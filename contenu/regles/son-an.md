@@ -34,7 +34,7 @@ Devant **m, b, p**, le n devient **m** : ch**am**bre, c**am**per, t**em**pête, 
 **Les repères sûrs** :
 - le participe présent et le gérondif finissent toujours par **-ant** : en chant**ant**, en mange**ant** ;
 - le préfixe **en-** ou **em-** au début d'un verbe : **en**lever, **en**fermer, **em**porter ;
-- les adverbes en **-ment** : lent**ement**, douc**ement**.
+- les adverbes en **-ment** : lente**ment**, douce**ment**.
 
 **Le test** : je cherche un mot de la même famille. ✔ v**en**t → v**en**teux ; ~~vant~~ → ==vent==.
 
@@ -51,7 +51,7 @@ Devant **m, b, p**, le n devient **m** : ch**am**bre, c**am**per, t**em**pête, 
 2. Le [vant → vent] souffle très fort ce soir.
    Pourquoi : Famille de « venteux » : « en », « vent ».
 
-3. La tortue avance [lantement → lentement].
+3. Parle plus [lantement → lentement], s'il te plaît.
    Pourquoi : Adverbe en « -ment » formé sur « lent » : « en ».
 
 4. Il marche en [chentant → chantant].
@@ -102,7 +102,7 @@ Devant **m, b, p**, le n devient **m** : ch**am**bre, c**am**per, t**em**pête, 
     Pourquoi : « Plante » s'écrit avec « an ».
 
 16. En entrant, il a senti une odeur de viande grillée.
-    Pourquoi : Correct : « en entrant » (préfixe « en- », gérondif en « -ant »), « senti » (en), « viande » (an).
+    Pourquoi : Correct : « entrant » (« en » au début, « -ant » à la fin du gérondif), « senti » (en), « viande » (an).
 
 17. Il a [rancontré → rencontré] son ami au marché.
     Pourquoi : « Rencontrer » s'écrit avec « en ».

@@ -92,7 +92,7 @@ Pour raconter au passé :
 
 ## Exercices avancés
 
-12. Comme il [a fait → faisait] froid, j'ai mis mon manteau.
+12. Comme la route [a été → était] bloquée, nous avons fait demi-tour.
     Pourquoi : La cause, la circonstance : imparfait.
 
 13. Il [traversait → a traversé] la rue, puis il a acheté du pain.

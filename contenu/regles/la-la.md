@@ -42,7 +42,7 @@ Niveau : collège.
 > Il est là. → Il est ici ✔ → **là**
 
 **Les pièges** :
-- Après **l'a**, il y a un participe passé : il l'a **fermé**, elle l'a **reçu**.
+- Après **l'a**, il y a presque toujours un participe passé : il l'a **fermé**, elle l'a **reçu**.
 - Dans une question : est-ce qu'il est **là** ? (est-ce qu'il est ici ?)
 
 ## Pour aller plus loin

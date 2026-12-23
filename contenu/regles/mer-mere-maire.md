@@ -54,7 +54,7 @@ Niveau : collège.
 1. La [mère → mer] est trop froide pour se baigner.
    Pourquoi : L'eau salée, l'océan : « mer ».
 
-2. Ma [mer → mère] prépare un gâteau au chocolat.
+2. Ma [mer → mère] joue au tennis le samedi.
    Pourquoi : Ma maman : « mère ».
 
 3. Le [mère → maire] a inauguré la nouvelle école.

@@ -73,10 +73,10 @@ Il exprime une action **terminée avant une autre action future** : quand tu **a
 8. Ils [ont → avaient] déjà vendu la maison quand nous l'avons visitée.
    Pourquoi : Avant un moment passé (quand nous l'avons visitée) : « avaient vendu ».
 
-9. Quand il aura fini, il rangera ce qu'il avait sorti.
-   Pourquoi : Correct : « aura fini » (avant « il rangera »), « avait sorti » (avant, dans le passé).
+9. Quand il aura lu ce roman, il me le rendra.
+   Pourquoi : Correct : la lecture sera terminée avant « il me le rendra » : futur antérieur, « aura lu ».
 
-10. Le train ___ déjà quand je suis arrivé à la gare.
+10. Quand je suis arrivé à la gare, le train ___ depuis cinq minutes.
     Choix : **était parti** / est parti / sera parti
     Pourquoi : Avant un moment passé : plus-que-parfait, « était parti ».
 
@@ -98,7 +98,7 @@ Il exprime une action **terminée avant une autre action future** : quand tu **a
 13. Dans un an, ils [ont → auront] terminé leurs études.
     Pourquoi : Fait accompli à une date future : « auront terminé ».
 
-14. Nous [sommes → serons] arrivés avant la nuit, je te le promets.
+14. Demain, nous [sommes → serons] arrivés avant la nuit, je te le promets.
     Pourquoi : Une promesse pour l'avenir : futur antérieur, « serons arrivés ».
 
 15. Elle avait oublié ses clés : elle a donc attendu dehors.

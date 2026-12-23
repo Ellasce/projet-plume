@@ -4,6 +4,25 @@ Identifiant : conj-futur
 Niveau : lycée
 Résumé : Deux r pour courir et mourir ; des radicaux qui changent.
 
+## Analyse
+
+Décision demandée : écrire le radical du futur et du conditionnel des verbes irréguliers, puis la bonne terminaison.
+Cas de base
+  1. Deux r : courir, mourir, acquérir, voir, pouvoir, envoyer.
+  2. Consonne doublée ou accent : appeler, jeter ; acheter.
+  3. -uyer, -oyer : y devient i (essuiera, nettoiera).
+Cas particuliers et pièges
+  4. Cueillir et accueillir en -erai ; conclure en -urai, sans e.
+  5. Recevoir : recevra. Asseoir : assiérai ou assoirai.
+  6. Futur en -rai, conditionnel en -rais.
+Niveau : lycée.
+
+## En bref
+
+- **Deux r** : je cou**rr**ai, il mou**rr**a, nous ve**rr**ons, j'enve**rr**ai.
+- **Radical modifié** : il appe**ll**era, ils je**tt**eront, j'essu**i**erai, nous ach**è**terons.
+- Avec « je » : **-rai** au futur, **-rais** au conditionnel.
+
 ## Fiche
 
 Le futur et le conditionnel se forment sur le **même radical**. Seule la terminaison change : je courr**ai** (futur), je courr**ais** (conditionnel).
@@ -11,12 +30,18 @@ Le futur et le conditionnel se forment sur le **même radical**. Seule la termin
 **Deux r** pour **courir, mourir, acquérir, voir, pouvoir, envoyer** :
 > je courrai, il mourra, j'acquerrai, nous verrons, je pourrai, j'enverrai
 
-**Le e muet de l'infinitif** se garde ou se change :
-- cueillir → je cueill**e**rai ; conclure → je conclu**rai** (pas de e)
-- appeler, jeter → **ll**, **tt** : il appellera, ils jetteront
-- essuyer, employer → **i** : j'essuierai
+**Les autres radicaux à surveiller** :
+- cueillir, accueillir → **-erai** : je cueill**e**rai ; conclure → je conclu**rai** (pas de e)
+- appeler, jeter → **ll**, **tt** : il appellera, ils jetteront ; acheter → **è** : nous achèterons
+- essuyer, nettoyer, employer → **i** : j'essuierai, tu nettoieras
+- recevoir → il **recevra** (pas de e entre le v et le r)
 
-**L'astuce** : on entend un seul son, mais on peut vérifier à l'oral la différence entre « il mourait » (imparfait, un r) et « il mourrait » (conditionnel, deux r).
+**L'astuce** : avec courir et mourir, le double r s'entend. Comparez à voix haute « il mourait » (imparfait, un r) et « il mourrait » (conditionnel, deux r).
+
+## Pour aller plus loin
+
+- **Asseoir** a deux futurs courants, tous deux corrects : j'**assiérai** ou j'**assoirai**. La forme « asseyerai » existe, mais elle est rare.
+- Pour choisir entre **-rai** et **-rais**, passez à « nous » : nous **courrons** (futur), nous **courrions** (conditionnel).
 
 ## Exercices essentiels
 
@@ -88,9 +113,9 @@ Le futur et le conditionnel se forment sur le **même radical**. Seule la termin
    Source : Verbiste
 
 14. asseoir · je · futur → assiérai
-   Pièges : asseoirai, assiérais
+   Pièges : assiérerai, assiérais
    Aussi accepté : asseyerai, assoirai
-   Pourquoi : « asseoir » au futur simple : j'assiérai, tu assiéras, il assiéra, nous assiérons, vous assiérez, ils assiéront.
+   Pourquoi : « asseoir » au futur simple : j'assiérai, tu assiéras, il assiéra, nous assiérons, vous assiérez, ils assiéront. On peut aussi écrire « j'assoirai ».
    Source : Verbiste
 
 15. accueillir · je · futur → accueillerai

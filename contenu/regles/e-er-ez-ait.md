@@ -37,12 +37,12 @@ Toutes ces terminaisons se prononcent presque pareil. On choisit grâce à des *
 - Avec **être**, il s'accorde avec le sujet : elles sont **arrivées**.
 
 **2. Pas d'auxiliaire, et le verbe suit une préposition ou un autre verbe ?**
-- → **infinitif** en -er (test : « prendre ») : il veut **manger** ; avant de **partir**.
+- → **infinitif** en -er (test : « prendre ») : il veut **manger** ; avant de **jouer**.
 
 **3. Le sujet est « vous » ?**
 - → **-ez** : vous **mangez**.
 
-**4. Le verbe est seul, conjugué, et raconte une action passée qui dure ?**
+**4. Le verbe est seul, conjugué, et raconte une action passée qui dure ou une habitude ?**
 - → **imparfait** : je **mangeais**, tu **mangeais**, il **mangeait**, ils **mangeaient**.
 - Test : remplacez le sujet par « nous » → nous **mangions** : c'est l'imparfait.
 
@@ -67,10 +67,10 @@ Toutes ces terminaisons se prononcent presque pareil. On choisit grâce à des *
    Choix : **regardait** / regardé / regarder
    Pourquoi : Pas d'auxiliaire : imparfait « regardait » (il prenait).
 
-4. Je [jouait → jouais] dehors quand il a plu.
+4. Je [dessinait → dessinais] quand le téléphone a sonné.
    Pourquoi : Avec « je », l'imparfait se termine par « -ais ».
 
-5. La fenêtre [fermer → fermée] laisse passer le froid.
+5. La fenêtre mal [fermer → fermée] laisse passer le froid.
    Pourquoi : Participe employé avec le nom « fenêtre » (féminin) : « fermée ».
 
 6. Vous ___ trop vite.
@@ -102,8 +102,8 @@ Toutes ces terminaisons se prononcent presque pareil. On choisit grâce à des *
 
 ## Exercices avancés
 
-12. Les lettres [envoyé → envoyées] hier sont arrivées.
-    Pourquoi : Participe employé avec le nom « lettres » (féminin pluriel) : « envoyées ».
+12. Les photos [envoyé → envoyées] par Lina sont magnifiques.
+    Pourquoi : Participe employé avec le nom « photos » (féminin pluriel) : « envoyées ».
 
 13. Tu [rêvait → rêvais] souvent de voyages.
     Pourquoi : Avec « tu », l'imparfait se termine par « -ais ».

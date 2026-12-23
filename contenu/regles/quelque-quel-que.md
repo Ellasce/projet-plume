@@ -4,6 +4,12 @@ Identifiant : quelque-quel-que
 Niveau : supérieur
 Résumé : Quels que soient vos choix… mais quelque cent personnes.
 
+## En bref
+
+- Devant **être** au subjonctif : **quel que**, en deux mots, et « quel » s'accorde → **quelle que** soit la raison.
+- Devant un **nom** (= plusieurs) : **quelques** → **quelques** articles.
+- Devant un **nombre** (= environ) : **quelque**, invariable → **quelque** cent personnes.
+
 ## Fiche
 
 - **Quel que** (en deux mots) s'emploie devant le verbe **être** au subjonctif (ou devoir, pouvoir + être). **Quel** s'accorde avec le sujet.
@@ -40,12 +46,12 @@ Résumé : Quels que soient vos choix… mais quelque cent personnes.
    Choix : quelque / **quelques** / quel que
    Pourquoi : Devant un nom pluriel (= plusieurs) : « quelques ».
 
-7. ___ la météo, la course aura lieu.
+7. ___ la réponse, prévenez-moi avant midi.
    Choix : Quelque soit / Quel que soit / **Quelle que soit**
-   Pourquoi : Devant « soit » : « quel que » en deux mots, accordé avec « la météo ».
+   Pourquoi : Devant « soit » : « quel que » en deux mots, accordé avec « la réponse ».
 
-8. Quelles que [soit → soient] les difficultés, nous continuerons.
-   Pourquoi : Le sujet « les difficultés » est au pluriel : « soient ».
+8. Quels que [soit → soient] vos horaires, nous trouverons une solution.
+   Pourquoi : Le sujet « vos horaires » est au pluriel : « soient ».
 
 ## Exercices avancés
 

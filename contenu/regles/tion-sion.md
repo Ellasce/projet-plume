@@ -33,6 +33,8 @@ Niveau : collège.
 - verbes en **-der, -dre, -ser** → **-sion** : décider → déci**sion**, comprendre → compréhen**sion**, diviser → divi**sion** ;
 - verbes en **-primer, -cuter** → **-ssion** : exprimer → expre**ssion**, discuter → discu**ssion**.
 
+**Les pièges** : beaucoup de verbes en **-iser** donnent **-isation** (organiser → organisa**tion**), et **exécuter** donne exécu**tion**.
+
 **Le test** : cherchez le verbe (« permettre », « décider »…) avant d'écrire la fin du mot.
 
 ## Pour aller plus loin
@@ -97,9 +99,9 @@ Niveau : collège.
 15. L'attention du public et la tension montent.
     Pourquoi : Correct : « attention » (-tion), « tension » (-sion).
 
-16. Ce câble supporte une ___ de 220 volts.
-    Choix : **tension** / tention
-    Pourquoi : « Tension » s'écrit avec -sion.
+16. Je reprendrais bien une ___ de gratin.
+    Choix : **portion** / porsion / porssion
+    Pourquoi : Mot à retenir : après le r, « portion » s'écrit avec -tion.
 
 17. La [répétission → répétition] commence à 18 heures.
     Pourquoi : « Répéter » donne « répétition » (-tion).

@@ -70,7 +70,7 @@ Niveau : collège.
 7. Ne fais pas de [mâle → mal] à ton frère.
    Pourquoi : Faire du mal (de la peine, de la douleur) : « mal ».
 
-8. Le canard [mal → mâle] a des plumes vertes.
+8. Le canard colvert [mal → mâle] a la tête verte.
    Pourquoi : Le contraire de « femelle » : « mâle ».
 
 9. Le chat mâle dort sur la vieille malle du grenier.
@@ -83,7 +83,7 @@ Niveau : collège.
 11. Tri : mal ou mâle ?
     Colonnes : mal | mâle
     - avoir … au ventre → mal
-    - un cerf … → mâle
+    - un tigre … → mâle
     - écrire … → mal
     - le … et la femelle → mâle
     - se faire … → mal

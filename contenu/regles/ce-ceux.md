@@ -33,7 +33,7 @@ Niveau : collège.
 
 ## Fiche
 
-- **ceux** est un pronom **pluriel** : il remplace des personnes ou des choses déjà citées. **Ceux** qui ont fini peuvent sortir. Mes enfants et **ceux** de mon frère.
+- **ceux** est un pronom **pluriel** : il désigne des personnes, ou des choses déjà citées. **Ceux** qui ont fini peuvent sortir. Mes enfants et **ceux** de mon frère.
 - **ce** se place devant un **nom** (**ce** livre) ou devant **qui, que, dont** pour dire « la chose » : **ce** qui compte, **ce** que tu dis.
 
 **Le test** : mettez au singulier.

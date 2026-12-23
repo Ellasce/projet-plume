@@ -13,6 +13,14 @@ Résumé : Six mots qui se prononcent presque pareil.
 - c'est | cela est | **C'est** vrai.
 - s'est | se + est | Il **s'est** trompé.
 
+## En bref
+
+- **ce** livre, **ces** livres : on montre. **ses** livres : les siens.
+- **se** devant un verbe : il **se** lave.
+- **c'est** = cela est ; **s'est** devant un participe passé : il **s'est** trompé.
+> C'est tard. → C'était tard ✔ → **c'est**
+> Il s'est perdu. → Je me suis perdu ✔ → **s'est**
+
 ## Fiche
 
 - **ce** : déterminant démonstratif devant un nom (ce livre) ou pronom (ce que tu dis).

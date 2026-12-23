@@ -33,17 +33,18 @@ Le nom complément se met au **pluriel** ou au **singulier** selon le **sens** :
 
 **Le test** : je me demande « combien ? ». ✔ Un collier de **perles** : plusieurs perles. ✔ Une robe de **soie** : de la soie, on ne la compte pas.
 
-**Le piège** : le premier nom peut être au pluriel sans changer le complément : des pots de **confiture**, des chiens de **chasse**. ~~des pots de confitures~~ → des pots de ==confiture==.
+**Le piège** : le premier nom peut être au pluriel sans changer le complément : des paquets de **farine**, des chiens de **chasse**. ~~des paquets de farines~~ → des paquets de ==farine==.
 
 ## Pour aller plus loin
 
 - **aux** veut dire « à les » : le complément est au pluriel (une tarte aux **pommes**).
-- Dans les noms composés figés, le complément reste au singulier : des pommes de **terre**, des moulins à **vent**, des chemises de **nuit**.
+- Pour les confitures et les compotes, l'usage hésite : une confiture de **fraises** ou de **fraise**.
+- Dans les noms composés figés, le complément ne change pas quand le premier nom est au pluriel : des pommes de **terre**, des moulins à **vent**, des chemises de **nuit**.
 
 ## Exercices essentiels
 
-1. Ma grand-mère prépare une confiture de [fraise → fraises].
-   Pourquoi : Il faut plusieurs fraises : pluriel.
+1. Ma grand-mère prépare une salade de [fruit → fruits].
+   Pourquoi : Il faut plusieurs fruits : pluriel.
 
 2. Il boit un verre de sirop de [menthes → menthe].
    Pourquoi : Le goût, la matière : singulier.
@@ -57,22 +58,22 @@ Le nom complément se met au **pluriel** ou au **singulier** selon le **sens** :
 5. Il m'offre un bouquet de [fleur → fleurs].
    Pourquoi : Plusieurs fleurs : pluriel.
 
-6. Nous mangeons une compote de ___ au goûter.
-   Choix : **pommes** / pomme / pommé
-   Pourquoi : Il faut plusieurs pommes : pluriel.
+6. Nous rapportons un panier de ___ du marché.
+   Choix : **pommes** / pomme
+   Pourquoi : Le panier contient plusieurs pommes : pluriel.
 
 7. Ce sont des chiens de ___ très obéissants.
-   Choix : **chasse** / chasses / chassé
+   Choix : **chasse** / chasses
    Pourquoi : L'activité (la chasse), qu'on ne compte pas : singulier, même si « chiens » est au pluriel.
 
-8. Il a acheté trois pots de [confitures → confiture].
-   Pourquoi : La matière : singulier, même si « pots » est au pluriel.
+8. Il a acheté trois paquets de [farines → farine].
+   Pourquoi : La matière : singulier, même si « paquets » est au pluriel.
 
 9. Ma sœur collectionne les boîtes d'allumettes et les sacs de billes.
    Pourquoi : Correct : une boîte contient plusieurs allumettes, un sac plusieurs billes.
 
 10. Elle porte un collier de ___.
-    Choix : **perles** / perle / perlé
+    Choix : **perles** / perle
     Pourquoi : Un collier compte plusieurs perles : pluriel.
 
 11. Tri : le complément est-il au singulier ou au pluriel ?
@@ -94,7 +95,7 @@ Le nom complément se met au **pluriel** ou au **singulier** selon le **sens** :
     Pourquoi : Nom composé figé : « pomme de terre », complément au singulier.
 
 14. Le pâtissier prépare une tarte aux ___.
-    Choix : **pommes** / pomme / pommé
+    Choix : **pommes** / pomme
     Pourquoi : « Aux » = « à les » : pluriel.
 
 15. Elle a mis ses chemises de [nuits → nuit] dans la valise.

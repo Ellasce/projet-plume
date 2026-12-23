@@ -2,11 +2,11 @@
 
 Identifiant : registres-langue
 Niveau : lycée
-Résumé : Bagnole, voiture, automobile : reconnaitre le registre d'un mot ou d'une tournure et choisir celui qui convient à l'écrit.
+Résumé : Bagnole, voiture, automobile : reconnaître le registre d'un mot ou d'une tournure et choisir celui qui convient à l'écrit.
 
 ## Analyse
 
-Décision demandée : reconnaitre le registre d'un mot ou d'une phrase, et choisir le
+Décision demandée : reconnaître le registre d'un mot ou d'une phrase, et choisir le
 registre adapté à la situation.
 Cas de base
   1. Familier : à l'oral, entre proches (bagnole, boulot, t'as vu ?, j'sais pas).
@@ -39,7 +39,7 @@ On ne parle pas à un ami comme on écrit à une administration. Le **registre**
 > Je ne dispose point du loisir nécessaire, accablé que je suis de labeur.
 
 **Le registre se voit** :
-- au **vocabulaire** : fric / argent / fortune ; bouquin / livre / ouvrage ;
+- au **vocabulaire** : baraque / maison / demeure ; bouquin / livre / ouvrage ;
 - à la **syntaxe** : « j'sais pas » (familier) / « je ne sais pas » (courant) / « je l'ignore » (soutenu) ; « t'as vu ? » / « tu as vu ? » / « as-tu vu ? ».
 
 **Le test** : pourriez-vous écrire ce mot dans une lettre à un inconnu ? Si non, il est familier.

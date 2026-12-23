@@ -81,10 +81,10 @@ Niveau : supérieur.
 
 11. Tri : quoique ou quoi que ?
     Colonnes : quoique (bien que) | quoi que (quelle que soit la chose que)
-    - ___ il soit tard, il travaille encore. → quoique (bien que)
+    - ___ la nuit soit tombée, il travaille encore. → quoique (bien que)
     - ___ tu choisisses, je serai d'accord. → quoi que (quelle que soit la chose que)
-    - ___ elle soit timide, elle a chanté. → quoique (bien que)
-    - ___ il arrive, reste calme. → quoi que (quelle que soit la chose que)
+    - ___ ma sœur soit timide, elle a chanté. → quoique (bien que)
+    - ___ tu entendes, reste calme. → quoi que (quelle que soit la chose que)
     - ___ le film soit long, il est passionnant. → quoique (bien que)
     - ___ vous pensiez, dites-le. → quoi que (quelle que soit la chose que)
     Pourquoi : Si l'on peut dire « bien que », c'est « quoique ». Sinon, « quoi que ».

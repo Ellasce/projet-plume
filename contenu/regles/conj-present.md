@@ -4,6 +4,23 @@ Identifiant : conj-present
 Niveau : lycée
 Résumé : Il prend, il peint, il résout, il vainc.
 
+## Analyse
+
+Décision demandée : écrire la bonne terminaison et le bon radical au présent des verbes en -dre, -indre, -soudre, -cre et de quelques autres verbes irréguliers.
+Cas de base
+  1. -dre : le d reste au singulier (il prend, il coud).
+  2. -indre et -soudre : s, s, t sans d (il peint, il résout) ; pluriel en -gn- et en -lv-.
+Cas particuliers et pièges
+  3. Vaincre : il vainc, nous vainquons.
+  4. Croire, acquérir, asseoir, battre, rompre.
+Niveau : lycée.
+
+## En bref
+
+- **-dre** : le **d** reste au singulier, je pren**ds**, il cou**d**.
+- **-indre** et **-soudre** : pas de d, je pein**s**, il pein**t**, il résou**t**.
+- **Vaincre** : il **vainc**, nous **vainquons**.
+
 ## Fiche
 
 **Verbes en -dre** (prendre, coudre, répondre…) : ils gardent le **d** au singulier.
@@ -13,9 +30,14 @@ Résumé : Il prend, il peint, il résout, il vainc.
 > je peins, il peint — je crains, il craint — je résous, il résout
 Au pluriel, -indre devient **-gn-** (nous peignons, ils craignent) et -soudre devient **-lv-** (nous résolvons).
 
-**Vaincre et convaincre** : il **vainc** (sans t), mais nous **vainquons** (qu devant une voyelle).
+**Vaincre et convaincre** : il **vainc** (sans t), mais nous **vainquons**, ils **vainquent** (qu devant o et e).
 
-**Autres pièges** : ils **croient** (pas « croyent »), j'**acquiers**, ils **acquièrent**, nous **cousons**.
+**Autres pièges** : ils **croient** (pas « croyent »), nous **cousons**, il **bat** (un seul t, mais nous **battons**), il **rompt** (avec un t après le p).
+
+## Pour aller plus loin
+
+- **Acquérir** : j'**acquiers**, il **acquiert**, nous **acquérons**, ils **acquièrent**.
+- **Asseoir** a deux conjugaisons correctes : il **assied**, sans t, ou il **assoit**.
 
 ## Exercices essentiels
 
@@ -94,7 +116,7 @@ Au pluriel, -indre devient **-gn-** (nous peignons, ils craignent) et -soudre de
 15. asseoir · il · présent → assied
    Pièges : assoie, assieds
    Aussi accepté : assoit
-   Pourquoi : « asseoir » au présent de l'indicatif : j'assieds, tu assieds, il assied, nous asseyons, vous asseyez, ils asseyent.
+   Pourquoi : « asseoir » au présent de l'indicatif : j'assieds, tu assieds, il assied, nous asseyons, vous asseyez, ils asseyent. On peut aussi écrire « il assoit ».
    Source : Verbiste
 
 16. battre · il · présent → bat

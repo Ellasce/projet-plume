@@ -30,10 +30,10 @@ Niveau : lycée.
 - **en** quand on est **dedans** : **en** voiture, **en** train, **en** avion, **en** bus.
 
 **Les lieux** :
-- **à** devant une **ville** : **à** Marseille, **à** Rome ;
+- **à** devant une **ville** : **à** Marseille, **à** Rome (« j'habite sur Marseille » est familier) ;
 - **en** devant un pays **féminin** ou qui commence par une **voyelle** : **en** France, **en** Espagne, **en** Iran ;
 - **au** devant un pays **masculin** : **au** Portugal, **au** Canada, **au** Japon ;
-- **aux** devant un pays **pluriel** : **aux** États-Unis, **aux** Antilles.
+- **aux** devant un pays ou un groupe d'îles au nom **pluriel** : **aux** États-Unis, **aux** Antilles.
 
 **L'appartenance** : on écrit **de** → la voiture **de** mon père (« la voiture à mon père » est familier).
 
@@ -42,6 +42,8 @@ Niveau : lycée.
 ## Pour aller plus loin
 
 - Pour certains moyens de transport, l'usage hésite (à moto ou en moto, à ski ou en ski).
+- « En vélo » s'entend souvent, mais « **à** vélo » reste préférable à l'écrit.
+- Quand le nom d'une ville commence par « Le », à + le devient **au** : Le Havre → **au** Havre.
 - **en** Israël, **en** Iran : devant une voyelle, **en**, même pour un pays masculin.
 
 ## Exercices essentiels
@@ -58,8 +60,8 @@ Niveau : lycée.
 4. Elle travaille [au → en] Espagne.
    Pourquoi : « L'Espagne » est féminin : « en Espagne ».
 
-5. Nous allons [en → à] Marseille.
-   Pourquoi : Devant une ville : « à ».
+5. Mon cousin habite [sur → à] Marseille depuis deux ans.
+   Pourquoi : Devant le nom d'une ville : « à » ; « sur Marseille » est familier.
 
 6. C'est la voiture [à → de] mon père.
    Pourquoi : L'appartenance s'exprime par « de » à l'écrit.
@@ -70,7 +72,7 @@ Niveau : lycée.
 8. Il est parti [au → aux] États-Unis.
    Pourquoi : « Les États-Unis » est pluriel : « aux ».
 
-9. Elle est allée à Rome en avion, puis à vélo jusqu'à l'hôtel.
+9. Elle est allée à Rome en avion et a visité la ville à vélo.
    Pourquoi : Correct : « à Rome » (ville), « en avion » (dedans), « à vélo » (dessus).
 
 10. Il vit ___ Canada.
@@ -93,7 +95,7 @@ Niveau : lycée.
     Pourquoi : « Le Japon » est masculin : « au Japon ».
 
 13. Il a fait tout le trajet [en → à] pied.
-    Pourquoi : « À pied » : la préposition « à ».
+    Pourquoi : On n'est pas dans un véhicule : « à pied », comme « à vélo » et « à cheval ».
 
 14. Elle a vécu deux ans [au → en] Iran.
     Pourquoi : Devant une voyelle, même pour un pays masculin : « en Iran ».
@@ -105,5 +107,5 @@ Niveau : lycée.
     Choix : **à** / en
     Pourquoi : On est sur le cheval : « à cheval ».
 
-17. Ils sont partis [à → aux] Antilles.
+17. Ils sont partis [au → aux] Antilles.
     Pourquoi : « Les Antilles » est pluriel : « aux ».

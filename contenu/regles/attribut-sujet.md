@@ -15,7 +15,7 @@ Cas particuliers et pièges
   3. Sujets masculin + féminin : masculin pluriel (Paul et Léa sont contents).
   4. avoir l'air + chose : accord avec le sujet (cette tarte a l'air délicieuse).
   5. Nom attribut : il prend aussi la marque du féminin et du pluriel quand il le peut
-     (elles sont devenues infirmières).
+     (elles sont devenues avocates).
 Hors sujet : adjectifs employés comme adverbes (règle « Adjectif ou adverbe »).
 Niveau : collège.
 
@@ -37,8 +37,10 @@ Les **verbes d'état** relient le sujet à un mot qui le décrit : **être, semb
 
 ## Pour aller plus loin
 
-- Un **nom** attribut prend aussi le féminin et le pluriel quand il le peut : mes cousines sont devenues **infirmières**.
+- Un **nom** attribut prend aussi le féminin et le pluriel quand il le peut : mes cousines sont devenues **avocates**.
 - **demeurer** suit la même règle : les résultats demeurent **incertains**.
+- **se sentir** relie aussi le sujet à un attribut : elles se sentent **seules**.
+- **avoir l'air** + une personne : les deux accords sont admis (elle a l'air **content** ou **contente**).
 
 ## Exercices essentiels
 
@@ -51,14 +53,14 @@ Les **verbes d'état** relient le sujet à un mot qui le décrit : **être, semb
 3. Ces fleurs restent [frais → fraîches].
    Pourquoi : Accord avec « ces fleurs » (féminin pluriel) : « fraîches ».
 
-4. Elle est devenue [célèbres → célèbre].
-   Pourquoi : Accord avec « elle » (singulier) : « célèbre ».
+4. Ces chanteuses sont devenues [célèbre → célèbres].
+   Pourquoi : Accord avec « ces chanteuses » (pluriel) : « célèbres ».
 
 5. Les rues paraissent [désert → désertes].
    Pourquoi : Accord avec « les rues » (féminin pluriel) : « désertes ».
 
-6. Mes parents sont [heureuse → heureux].
-   Pourquoi : Accord avec « mes parents » (masculin pluriel) : « heureux ».
+6. Mes parents sont [fier → fiers] de mon travail.
+   Pourquoi : Accord avec « mes parents » (masculin pluriel) : « fiers ».
 
 7. Cette tarte a l'air [délicieux → délicieuse].
    Pourquoi : « Avoir l'air » + une chose : accord avec « cette tarte » : « délicieuse ».
@@ -91,8 +93,8 @@ Les **verbes d'état** relient le sujet à un mot qui le décrit : **être, semb
 13. Elles se sentent [seul → seules].
     Pourquoi : Accord avec « elles » : « seules ».
 
-14. Cette solution semble [simples → simple].
-    Pourquoi : Accord avec « cette solution » (singulier) : « simple ».
+14. Ces deux solutions semblent [simple → simples].
+    Pourquoi : Accord avec « ces deux solutions » (pluriel) : « simples ».
 
 15. Les résultats demeurent incertains.
     Pourquoi : Correct : après « demeurer », accord avec « les résultats ».
@@ -101,5 +103,5 @@ Les **verbes d'état** relient le sujet à un mot qui le décrit : **être, semb
     Choix : **justes** / juste
     Pourquoi : Accord avec « tes idées » : « justes ».
 
-17. Mes cousines sont devenues [infirmier → infirmières].
-    Pourquoi : Le nom attribut prend le féminin pluriel : « infirmières ».
+17. Mes cousines sont devenues [avocate → avocates].
+    Pourquoi : Le nom attribut s'accorde avec « mes cousines » (féminin pluriel) : « avocates ».

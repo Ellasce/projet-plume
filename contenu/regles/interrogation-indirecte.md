@@ -39,6 +39,7 @@ Une **question rapportée** (après demander, savoir, dire, ignorer…) change d
 
 - Les autres mots interrogatifs ne changent pas : **où, quand, comment, pourquoi, qui, combien, quel** : dis-moi **quand** tu pars.
 - **si** devant **il** ou **ils** s'élide : **s'il**, **s'ils** (mais « si elle »).
+- Si la phrase principale est elle-même une question, le **point d'interrogation** revient : Sais-tu où il habite **?**
 
 ## Exercices essentiels
 
@@ -97,12 +98,12 @@ Une **question rapportée** (après demander, savoir, dire, ignorer…) change d
 15. Il m'a demandé [est-ce que → si] j'avais faim.
     Pourquoi : Question rapportée fermée : « si ».
 
-16. Je ne sais pas [qu'est-ce que → ce que] je vais offrir à ma mère.
-    Pourquoi : « Ce que » dans une question rapportée.
+16. Je ne sais pas quelle heure [est-il → il est].
+    Pourquoi : Pas d'inversion dans une question rapportée : « quelle heure il est ».
 
 17. Sais-tu ___ il habite ?
     Choix : **où** / où est-ce qu' / où qu'
-    Pourquoi : « Où » reste tel quel ; pas de « est-ce que » dans une question rapportée.
+    Pourquoi : « Où » reste tel quel, sans « est-ce que ». Le point d'interrogation vient de « sais-tu », qui pose une vraie question.
 
 18. Je me demande si le musée est ouvert le dimanche.
     Pourquoi : Correct : « si » pour une question fermée, sujet avant le verbe, point final.

@@ -37,7 +37,7 @@ D'autres écritures sont à retenir :
 - **k** dans des mots venus d'autres langues : **k**ilo, **k**oala, **k**iosque ;
 - **cc** : a**cc**ord, o**cc**asion, a**cc**ueil.
 
-**Le test** : regardez la voyelle qui suit. Devant e ou i, il faut **qu** pour garder le son « k ». Pour les mots savants (musique, sciences), pensez à **ch**.
+**Le test** : regardez la voyelle qui suit. Devant e ou i, il faut **qu** pour garder le son « k ». Pour les mots savants, comme ceux du chant ou des sciences, pensez à **ch**.
 
 ## Pour aller plus loin
 
@@ -55,8 +55,8 @@ D'autres écritures sont à retenir :
 3. Il écoute de la [musike → musique].
    Pourquoi : En fin de mot, le son « k » s'écrit souvent « -que ».
 
-4. Il a acheté un [kilot → kilo] de pommes.
-   Pourquoi : « Kilo » s'écrit avec un k et sans t.
+4. Il a acheté un [quilo → kilo] de pommes.
+   Pourquoi : « Kilo » s'écrit avec un k.
 
 5. L'[orkestre → orchestre] joue une valse.
    Pourquoi : Mot venu du grec : « ch », « orchestre ».
@@ -70,8 +70,8 @@ D'autres écritures sont à retenir :
 8. Je vais à la [banke → banque].
    Pourquoi : En fin de mot : « -que », « banque ».
 
-9. Le koala écoute la chorale chanter une musique douce.
-   Pourquoi : Correct : « koala » (k), « chorale » (ch), « musique » (-que).
+9. La chorale chante une musique douce, sans orchestre.
+   Pourquoi : Correct : « chorale » et « orchestre » (ch), « musique » (-que).
 
 10. Dans la grotte, il entend l'___ de sa voix.
     Choix : **écho** / éco / ékho
@@ -98,8 +98,8 @@ D'autres écritures sont à retenir :
 14. Le [kiosk → kiosque] à journaux est fermé.
     Pourquoi : Le mot se termine par « -que » : « kiosque ».
 
-15. Le technicien a remis le chronomètre au chef de chœur.
-    Pourquoi : Correct : « technicien », « chronomètre », « chœur » s'écrivent avec « ch ».
+15. Le technicien a réglé le micro du chef de chœur.
+    Pourquoi : Correct : « technicien » et « chœur » s'écrivent avec « ch », « micro » avec « c ».
 
 16. Le ___ a gagné la course.
     Choix : **jockey** / jokey / jocké

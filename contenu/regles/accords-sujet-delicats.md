@@ -4,6 +4,12 @@ Identifiant : accords-sujet-delicats
 Niveau : lycée
 Résumé : La plupart sont, c'est moi qui suis, chacun doit…
 
+## En bref
+
+- **La plupart des…** : verbe au **pluriel** → la plupart des élèves **sont** là.
+- **Chacun**, **plus d'un** : verbe au **singulier** → chacun **doit** venir.
+- **Qui** : le verbe s'accorde avec le mot que « qui » remplace → c'est moi qui **ai** gagné, c'est toi qui **as** raison.
+
 ## Fiche
 
 - **La plupart** (des…) : verbe au **pluriel**.
@@ -19,7 +25,7 @@ Résumé : La plupart sont, c'est moi qui suis, chacun doit…
 
 ## Pour aller plus loin
 
-- **Moins de deux** : pluriel. **Plus d'un** : singulier.
+- **Mon frère et moi** = nous : mon frère et moi **sommes** allés au cinéma.
 - C'est vous qui **avez**, c'est nous qui **sommes**.
 
 ## Exercices essentiels

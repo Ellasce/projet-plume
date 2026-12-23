@@ -66,14 +66,14 @@ Niveau : supérieur.
 6. Elle a rendu la copie [telle que → telle quelle].
    Pourquoi : Sans changement : « telle quelle ».
 
-7. [Une telle → Un tel] courage force le respect.
+7. Un [telle → tel] courage force le respect.
    Pourquoi : « Courage » est masculin : « un tel ».
 
 8. Le zoo abrite des animaux [telles → tels] que la girafe et l'éléphant.
    Pourquoi : Accord avec « animaux » (masculin pluriel) : « tels que ».
 
-9. De tels problèmes, tels que ceux-ci, demandent du temps.
-   Pourquoi : Correct : « tels » s'accorde avec « problèmes » et avec « ceux-ci ».
+9. Par un tel froid, des plantes telles que le basilic ne survivent pas.
+   Pourquoi : Correct : « tel » s'accorde avec « froid », « telles que » avec « plantes ».
 
 10. Je n'ai jamais eu une ___ chance.
     Choix : **telle** / tel

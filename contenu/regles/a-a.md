@@ -28,6 +28,14 @@ Couverture : chaque cas a au moins 2 exercices ; ~15 % de phrases correctes.
 - a | verbe avoir | Il **a** faim.
 - à | préposition | Il va **à** Paris.
 
+## En bref
+
+- **a** est le verbe **avoir** : il **a** faim, elle **a** mangé.
+- **à** est une préposition : il va **à** Paris, une machine **à** laver.
+
+> Elle a peur. → Elle avait peur ✔ → **a**
+> Je vais à la plage. → Je vais avait la plage ✘ → **à**
+
 ## Fiche
 
 - **a** (sans accent) est le verbe **avoir** : il a faim, elle a mangé.
@@ -49,8 +57,8 @@ Couverture : chaque cas a au moins 2 exercices ; ~15 % de phrases correctes.
 
 ## Pour aller plus loin
 
-- Après **qui**, **ça** ou **tout le monde**, c'est toujours le verbe : la voisine qui **a** peint ce tableau, ce gâteau **a** l'air délicieux, chacun **a** ses habitudes.
-- **Il n'y a qu'à**, **avoir à cœur**, **avoir à voir** : le verbe puis la préposition, collés.
+- Après **qui**, **ça** ou **chacun**, c'est presque toujours le verbe : la voisine qui **a** peint ce tableau, ça **a** marché, chacun **a** ses habitudes. Après **tout le monde**, faites le test : tout le monde **a** faim, mais tout le monde **à** table !
+- **Il n'y a qu'à**, **avoir à cœur**, **avoir à voir** : le verbe d'abord, la préposition ensuite.
 - Les expressions **à peine**, **à peu près**, **à nouveau** suivent souvent le verbe avoir : il **a à** peine mangé.
 - **À** en majuscule garde toujours son accent : **À** ton avis…
 
@@ -71,8 +79,8 @@ Couverture : chaque cas a au moins 2 exercices ; ~15 % de phrases correctes.
 5. Le cours commence [a → à] huit heures.
    Pourquoi : « Commence avait huit heures » ne veut rien dire : préposition « à » (le moment).
 
-6. J'ai mal [a → à] la tête depuis ce matin.
-   Pourquoi : « Mal avait la tête » ne veut rien dire : préposition « à ».
+6. J'ai mal [a → à] l'épaule depuis hier.
+   Pourquoi : « Mal avait l'épaule » ne veut rien dire : préposition « à ».
 
 7. Nous rentrons [a → à] vélo.
    Pourquoi : Expression « à vélo » : préposition.
@@ -96,8 +104,8 @@ Couverture : chaque cas a au moins 2 exercices ; ~15 % de phrases correctes.
 
 ## Exercices avancés
 
-11. Ma grand-mère [à → a] tricoté tout l'hiver.
-   Pourquoi : « Ma grand-mère avait tricoté » : auxiliaire avoir, « a ».
+11. Ma grand-mère [à → a] voyagé tout l'hiver.
+   Pourquoi : « Ma grand-mère avait voyagé » : auxiliaire avoir, « a ».
 
 12. Notre équipe [à → a] été qualifiée.
    Pourquoi : « Notre équipe avait été qualifiée » : auxiliaire avoir, « a ».

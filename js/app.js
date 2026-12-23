@@ -1191,8 +1191,9 @@
     var q = { exo: exo };
     if (exo.t === "choix") {
       q.mode = "choix";
-      q.options = exo.o.slice();
-      q.bonne = exo.a;
+      // Ordre au hasard : dans les fichiers, la bonne réponse est souvent écrite en premier.
+      q.options = melanger(exo.o.slice());
+      q.bonne = q.options.indexOf(exo.o[exo.a]);
     } else if (exo.t === "tri") {
       q.mode = "tri";
       q.reponses = {};
@@ -1593,7 +1594,8 @@
   /* --- Dictée : des phrases déjà corrigées du parcours, lues par le navigateur --- */
   // Règles dont la difficulté ne s'entend pas ou porte sur la typographie.
   var HORS_DICTEE = ["virgule", "ponctuation-fin", "deux-points", "points-suspension", "guillemets", "espaces-ponctuation", "abreviations",
-    "dates-nombres", "majuscules", "majuscules-accentuees", "rectifications-1990", "registres-langue", "classes-mots", "subordonnees"];
+    "dates-nombres", "majuscules", "majuscules-accentuees", "rectifications-1990", "registres-langue", "classes-mots", "subordonnees",
+    "apposition", "titres-sigles", "pluriel-sigles", "parentheses-tirets", "ecrire-dialogue", "langage-messages", "prefixes-trait-union", "ecrire-courriel", "lettre-motivation"];
 
   function texteDictee(exo) {
     return exo.s.replace(/\{[^>}]*>([^}]*)\}/, "$1");

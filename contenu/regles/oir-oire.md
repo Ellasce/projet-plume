@@ -36,7 +36,7 @@ Le **genre du nom** guide l'écriture :
 
 ## Pour aller plus loin
 
-- Beaucoup d'exceptions en **-oire** sont des lieux savants en **-atoire** : laborat**oire**, observat**oire**, conservat**oire**.
+- Beaucoup d'exceptions en **-oire** sont des noms de lieux en **-atoire** : laborat**oire**, observat**oire**, conservat**oire**.
 - Les noms tirés d'un verbe en **-oir** gardent **-oir** : le dev**oir**, le pouv**oir**, le sav**oir**.
 
 ## Exercices essentiels
@@ -93,7 +93,7 @@ Le **genre du nom** guide l'écriture :
 14. Cette solution est [provisoir → provisoire].
     Pourquoi : Adjectif : « -oire », même au masculin.
 
-15. Le réfectoire et l'auditoire sont pleins ce matin.
+15. La directrice salue son auditoire dans le réfectoire.
     Pourquoi : Correct : deux exceptions masculines en « -oire ».
 
 16. Il a un ___ de maths pour demain.

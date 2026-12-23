@@ -91,7 +91,7 @@ Niveau : collège.
     - Elle ___ habitue peu à peu. → s'y
     - Il est ___ gentil ! → si
     - On ___ perd facilement. → s'y
-    - Je me demande ___ il viendra. → si
+    - Dis-moi ___ tu as faim. → si
     - Ils ___ sont installés l'an dernier. → s'y
     Pourquoi : Si l'on peut dire « m'y » en changeant de personne, c'est « s'y ». Sinon, « si ».
 

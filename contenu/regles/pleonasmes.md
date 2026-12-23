@@ -32,11 +32,11 @@ Les mots entre parenthèses sont **en trop**.
 
 Un **pléonasme** est une répétition inutile : le second mot dit la même chose que le premier.
 - **monter** (en haut), **descendre** (en bas), **sortir** (dehors), **reculer** (en arrière) : la direction est déjà dans le verbe ;
-- **réunir**, **unir** (ensemble), **s'entraider** (mutuellement) : l'idée de « ensemble » est déjà là ;
+- **réunir**, **unir**, **collaborer** (ensemble), **s'entraider** (mutuellement) : l'idée de « ensemble » est déjà là ;
 - **puis** (ensuite), **comme** (par exemple) : on choisit l'un ou l'autre ;
 - une **panacée** (universelle) : une panacée est déjà un remède universel ;
 - un (faux) **prétexte** : un prétexte est déjà une fausse raison ;
-- **importer** (de l'étranger), **devoir** (obligatoirement).
+- **prévoir** (à l'avance), **importer** (de l'étranger), **devoir** (obligatoirement).
 
 **Le test** : enlevez le mot qui vous semble en trop. Si la phrase garde exactement le même sens, c'était un pléonasme.
 
@@ -47,7 +47,7 @@ Un **pléonasme** est une répétition inutile : le second mot dit la même chos
 
 ## Exercices essentiels
 
-1. Il faut [monter en haut → monter] pour voir la vue.
+1. Il faut [monter en haut → monter] pour admirer la vue.
    Pourquoi : « Monter » contient déjà l'idée « en haut ».
 
 2. Les enfants sont [sortis dehors → sortis] jouer.
@@ -61,6 +61,7 @@ Un **pléonasme** est une répétition inutile : le second mot dit la même chos
 
 5. Il a mangé, [puis ensuite → puis] il est parti.
    Pourquoi : « Puis » et « ensuite » disent la même chose : un seul suffit.
+   Aussi accepté : ensuite
 
 6. Ce remède n'est pas une [panacée universelle → panacée].
    Pourquoi : Une panacée est déjà un remède universel.
@@ -70,6 +71,7 @@ Un **pléonasme** est une répétition inutile : le second mot dit la même chos
 
 8. J'aime les fruits rouges, [comme par exemple → comme] les fraises.
    Pourquoi : « Comme » et « par exemple » disent la même chose.
+   Aussi accepté : par exemple
 
 9. Il est descendu à la cave chercher du vin.
    Pourquoi : Correct : « à la cave » apporte une information nouvelle.
@@ -85,8 +87,8 @@ Un **pléonasme** est une répétition inutile : le second mot dit la même chos
     - sortir dehors → pléonasme
     - sortir du magasin → correct
     - puis ensuite → pléonasme
-    - ensuite → correct
-    Pourquoi : « En haut », « dehors », « ensuite » répètent une idée déjà présente. « À l'étage », « du magasin » ajoutent une information.
+    - puis le lendemain → correct
+    Pourquoi : « En haut », « dehors », « ensuite » répètent une idée déjà présente. « À l'étage », « du magasin », « le lendemain » ajoutent une information.
 
 ## Exercices avancés
 
@@ -100,7 +102,7 @@ Un **pléonasme** est une répétition inutile : le second mot dit la même chos
     Pourquoi : « Importer » veut déjà dire faire venir de l'étranger.
 
 15. Nous avons collaboré pendant deux ans.
-    Pourquoi : Correct : « pendant deux ans » ajoute une information (et pas « ensemble »).
+    Pourquoi : Correct : « pendant deux ans » ajoute une information ; « collaborer ensemble », en revanche, serait un pléonasme.
 
 16. Ils ___ leurs efforts.
     Choix : **ont uni** / ont uni ensemble

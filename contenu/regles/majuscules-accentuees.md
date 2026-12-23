@@ -29,7 +29,7 @@ Une majuscule **garde son accent** et **sa cédille**. Ne pas les écrire est un
 Cela vaut aussi pour les mots écrits **tout en capitales** :
 > ENTR**É**E, **É**COLE, MOYEN **Â**GE.
 
-**Le test** : écrivez le mot en minuscules. S'il a un accent (à, été, ça), la majuscule le garde.
+**Le test** : écrivez le mot en minuscules. S'il a un accent ou une cédille (à, été, ça), la majuscule les garde.
 
 **Le piège** : n'ajoutez pas d'accent qui n'existe pas : **A**près, **E**mma, **E**xemple.
 
@@ -61,8 +61,8 @@ Cela vaut aussi pour les mots écrits **tout en capitales** :
 7. [A → À] partir de demain, le magasin ferme à midi.
    Pourquoi : « À partir de » : la préposition garde son accent.
 
-8. [Evidemment → Évidemment], tu as raison.
-   Pourquoi : « Évidemment » garde l'accent de la majuscule.
+8. [Evidemment → Évidemment], nous garderons ton chat cet été.
+   Pourquoi : « Évidemment » garde son accent en majuscule.
 
 9. Émilie et Éric sont partis à Évreux.
    Pourquoi : Correct : les majuscules gardent leurs accents.
@@ -77,7 +77,7 @@ Cela vaut aussi pour les mots écrits **tout en capitales** :
     - …mma (Emma) → sans accent
     - … demain (à demain) → avec accent
     - …près (après) → sans accent
-    - …a marche (ça marche) → avec accent
+    - …toile (étoile) → avec accent
     - …xemple (exemple) → sans accent
     Pourquoi : La majuscule garde l'accent seulement si le mot en a un en minuscules.
 
@@ -95,9 +95,9 @@ Cela vaut aussi pour les mots écrits **tout en capitales** :
 15. « ÉCOLE PRIMAIRE » est écrit au-dessus de la porte.
     Pourquoi : Correct : en capitales, l'accent se garde.
 
-16. Le panneau indique « ___ INTERDITE ».
-    Choix : **ENTRÉE** / ENTREE
-    Pourquoi : L'accent se garde en capitales.
+16. Le panneau indique « ___ COUVERT ».
+    Choix : **MARCHÉ** / MARCHE
+    Pourquoi : L'accent se garde en capitales : « MARCHÉ ». Sans lui, on lirait « marche ».
 
 17. [Ecoute → Écoute]-moi bien.
     Pourquoi : « Écoute » garde son accent en majuscule.

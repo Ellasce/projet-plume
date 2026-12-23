@@ -23,7 +23,7 @@ Niveau : collège.
 
 - **être** : je **suis**, j'**étais**, je **serai**, il **fut**, je **serais**, que je **sois** ;
 - **avoir** : j'**ai**, j'**avais**, j'**aurai**, il **eut**, j'**aurais**, que j'**aie**.
-Avec **nous**, la fin est **-ons** (nous serons) ; avec **ils**, elle est **-ont** (ils seront).
+Au futur, avec **nous**, la fin est **-ons** (nous serons) ; avec **ils**, elle est **-ont** (ils seront).
 
 ## Fiche
 

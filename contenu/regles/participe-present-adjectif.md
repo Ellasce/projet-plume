@@ -4,6 +4,13 @@ Identifiant : participe-present-adjectif
 Niveau : supérieur
 Résumé : Fatiguant ou fatigant ? Convainquant ou convaincant ?
 
+## En bref
+
+- **Participe présent** : une action, toujours en **-ant**, **invariable** → en négli**geant** un détail.
+- **Adjectif verbal** : une qualité, il **s'accorde**, et son orthographe change parfois → des élèves négli**gents**.
+> Un travail fatigant. → Un travail très fatigant ✔ → adjectif
+> En fatiguant ses yeux. → En très fatiguant ses yeux ✘ → participe présent
+
 ## Fiche
 
 - Le **participe présent** exprime une action. Il est **invariable** et se termine toujours en **-ant**. Il peut avoir un complément.
@@ -19,7 +26,8 @@ Résumé : Fatiguant ou fatigant ? Convainquant ou convaincant ?
 
 ## Pour aller plus loin
 
-- **équivalant** (participe) / **équivalent** (adjectif) ; **influant** / **influent**.
+- Autres paires : vaquant / **vacant**, suffoquant / **suffocant**.
+- Ne pas confondre **fabriquant** (participe présent) et **un fabricant** (nom).
 
 ## Exercices essentiels
 
@@ -58,14 +66,14 @@ Résumé : Fatiguant ou fatigant ? Convainquant ou convaincant ?
 
 ## Exercices avancés
 
-9. En le convainquant de rester, tu nous as rendu service.
-   Pourquoi : Correct : participe présent (action, avec complément) : « convainquant ».
+9. Ne négligeant aucun détail, elle a relu son texte deux fois.
+   Pourquoi : Correct : participe présent (action, avec le complément « aucun détail ») : « négligeant ».
 
 10. Nous avons eu une discussion fatigante.
    Pourquoi : Correct : adjectif verbal accordé avec « discussion ».
 
-11. Les chiffres [équivalant → équivalents] sont présentés en annexe.
-   Pourquoi : Qualité (des chiffres équivalents) : adjectif « équivalents », avec e.
+11. Ces deux diplômes sont [équivalants → équivalents].
+   Pourquoi : Qualité : adjectif « équivalents », avec e, accordé avec « diplômes ».
 
 12. Il a reçu une somme [équivalent → équivalant] à trois mois de salaire.
    Pourquoi : Action avec complément (équivaloir à trois mois) : participe présent « équivalant ».

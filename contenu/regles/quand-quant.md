@@ -76,8 +76,8 @@ Niveau : lycée.
 8. [Quant → Quand] partez-vous en vacances ?
    Pourquoi : « À quel moment partez-vous » : le temps, « quand ».
 
-9. Quand il pleut, je reste chez moi ; quant à lui, il sort.
-   Pourquoi : Correct : « lorsqu'il pleut » (temps), puis « en ce qui le concerne » (quant à).
+9. Quand le réveil sonne, je me lève ; quant à lui, il se rendort.
+   Pourquoi : Correct : « lorsque le réveil sonne » (temps), puis « en ce qui le concerne » (quant à).
 
 10. ___ à votre question, j'y répondrai demain.
     Choix : Quand / **Quant**
@@ -108,8 +108,8 @@ Niveau : lycée.
 15. Et toi, [quand → qu'en] penses-tu ?
     Pourquoi : « Que penses-tu de cela ? » : « que » + « en », « qu'en ».
 
-16. [Quand → Qu'en] pensez-vous ?
-    Pourquoi : « Que pensez-vous de cela ? » : « qu'en ».
+16. Ce vélo est trop petit : [quand → qu'en] faire ?
+    Pourquoi : « Que faire de ce vélo ? » : « que » + « en », « qu'en ».
 
 17. Je n'ai aucun doute [quand → quant] à sa sincérité.
     Pourquoi : « Au sujet de sa sincérité » : « quant à », après un nom.

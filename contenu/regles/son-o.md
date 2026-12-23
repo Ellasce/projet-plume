@@ -38,7 +38,7 @@ Le son « **o** » s'écrit le plus souvent :
 
 ## Pour aller plus loin
 
-- **au** peut aussi finir un mot, suivi d'une lettre muette : ch**au**d, crap**au**d, ét**au**.
+- **au** peut aussi finir un mot, souvent suivi d'une lettre muette : ch**au**d, crap**au**d, mais ét**au**.
 - Les dérivés gardent le **eau** : b**eau** → b**eau**té.
 
 ## Exercices essentiels

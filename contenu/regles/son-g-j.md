@@ -27,13 +27,13 @@ Niveau : collège.
 
 La lettre **g** se prononce de deux façons :
 - « **j** » devant **e, i, y** : **g**irafe, **g**entil ;
-- « **g** » devant **a, o, u** : **g**âteau, **g**omme, **g**uidon (le u se lit avec le i).
+- « **g** » devant **a, o, u** : **g**âteau, **g**omme, lé**g**ume.
 
 Pour avoir le **son « g » devant e ou i**, on ajoute un **u** : **gu**itare, **gu**erre, **gu**êpe, **gu**ide.
 
 Pour avoir le **son « j » devant a ou o**, on ajoute un **e** : pi**ge**on, na**ge**oire, ven**ge**ance, bour**ge**on.
 
-**Le test** : prononcez la lettre qui suit le g. Devant e ou i, g se dit « j » ; ajoutez **u** pour « g ». Devant a ou o, g se dit « g » ; ajoutez **e** pour « j ».
+**Le test** : regardez la lettre qui suit le g. Devant e ou i, g se dit « j » ; ajoutez **u** pour « g ». Devant a ou o, g se dit « g » ; ajoutez **e** pour « j ».
 
 **Le piège** : à la fin d'un mot, le son « g » s'écrit souvent **-gue** : ba**gue**, lan**gue**, fi**gue**.
 
@@ -87,8 +87,8 @@ Pour avoir le **son « j » devant a ou o**, on ajoute un **e** : pi**ge**on, na
 
 ## Exercices avancés
 
-12. Il a reçu une [guifle → gifle].
-    Pourquoi : Son « j » devant i : g suffit, « gifle ».
+12. Il porte un [guilet → gilet] en laine.
+    Pourquoi : Son « j » devant i : g suffit, « gilet ».
 
 13. Ce [plongon → plongeon] était parfait.
     Pourquoi : Son « j » devant o : « ge », « plongeon ».

@@ -107,7 +107,7 @@ Niveau : collège.
     Pourquoi : Le mot qui suit (« énorme ») commence par une voyelle : « cet ».
 
 16. [Cet → Ce] héros est très courageux.
-    Pourquoi : « Héros » commence par un h aspiré (on dit « le héros », sans liaison) : « ce ».
+    Pourquoi : « Héros » commence par un h aspiré (on dit « le héros », et non « l'héros ») : « ce ».
 
 17. ___ espèce d'oiseau est rare.
     Choix : **Cette** / Cet

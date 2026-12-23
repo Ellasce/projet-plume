@@ -56,12 +56,12 @@ Dans un groupe nominal, **le déterminant et l'adjectif prennent le genre et le 
    Pourquoi : « Voisins » est masculin pluriel : « nouveaux ».
 
 4. J'ai trouvé une [bon → bonne] idée.
-   Pourquoi : « Idée » est un nom féminin, même s'il se termine par -ée comme « musée » : « bonne ».
+   Pourquoi : « Idée » est un nom féminin (une idée), alors que « musée » est masculin : « bonne ».
 
 5. Ces fleurs [blanc → blanches] sentent bon.
    Pourquoi : « Fleurs » est féminin pluriel : « blanches ».
 
-6. Il porte une veste et un pantalon [noires → noirs].
+6. Sa veste et son pantalon sont [noires → noirs].
    Pourquoi : L'adjectif se rapporte aux deux noms ; l'un est masculin, donc masculin pluriel : « noirs ».
 
 7. [Ce → Ces] livres sont à moi.
@@ -92,8 +92,8 @@ Dans un groupe nominal, **le déterminant et l'adjectif prennent le genre et le 
 12. Ces routes de montagne, étroites et [sinueux → sinueuses], sont dangereuses.
     Pourquoi : L'adjectif est loin du nom, mais il se rapporte à « routes » (féminin pluriel) : « sinueuses ».
 
-13. La facture est [cher → chère] ce mois-ci.
-    Pourquoi : « Facture » est féminin : « chère », avec un accent et un e.
+13. Cette montre est trop [cher → chère] pour moi.
+    Pourquoi : « Montre » est féminin : « chère », avec un accent et un e.
 
 14. C'est une école [public → publique].
     Pourquoi : Le féminin de « public » est « publique ».
@@ -101,11 +101,11 @@ Dans un groupe nominal, **le déterminant et l'adjectif prennent le genre et le 
 15. Le linge est déjà [sèche → sec].
     Pourquoi : « Linge » est masculin : « sec ». Le féminin est « sèche ».
 
-16. Il a écrit des [belle → belles] lettres à sa grand-mère.
+16. Il a écrit de [belle → belles] lettres à sa grand-mère.
     Pourquoi : « Lettres » est féminin pluriel : « belles ».
 
-17. Une jupe et un pull ___.
-    Choix : neuves / **neufs** / neuf
+17. Pour la fête, elle porte une jupe et un pull ___.
+    Choix : neuves / **neufs** / neuve
     Pourquoi : Deux noms, dont un masculin : masculin pluriel, « neufs ».
 
 18. La nouvelle bibliothèque et le vieux musée sont fermés le lundi.

@@ -41,6 +41,7 @@ Le participe passé se termine souvent par une **lettre muette** : pris, mis, di
 - Les participes en **-u** : vu, cru, su, lu, bu (féminin : vue, crue, sue, lue, bue).
 - Les verbes en **-ir** du 2e groupe ont un participe en **-i** : fini, choisi, réussi, grandi.
 - Quelques participes courants : **conduit** (conduite), **inclus** (incluse), **conclu** (conclue), **acquis** (acquise).
+- Le test du féminin ne marche pas avec **dissous** (dissoute) et **absous** (absoute), qui s'écrivent traditionnellement avec un **s**. L'orthographe de 1990 admet « dissout » et « absout ».
 
 ## Exercices essentiels
 
@@ -59,8 +60,8 @@ Le participe passé se termine souvent par une **lettre muette** : pris, mis, di
 5. Ils ont [écris → écrit] une chanson.
    Pourquoi : Une chanson « écrite » : « écrit ».
 
-6. Nous avons [finit → fini] de ranger le garage.
-   Pourquoi : Une tâche « finie » : « fini ».
+6. Cette plante a beaucoup [grandit → grandi] cet été.
+   Pourquoi : Après « a », le participe ; au féminin, « grandie », on n'entend pas de consonne : « grandi ».
 
 7. J'ai enfin [comprit → compris] l'exercice.
    Pourquoi : Une chose « comprise » : « compris ».
@@ -96,8 +97,8 @@ Le participe passé se termine souvent par une **lettre muette** : pris, mis, di
 14. Tu as [conduis → conduit] toute la nuit.
     Pourquoi : Une voiture « conduite » : « conduit ».
 
-15. Ses parents lui ont [permit → permis] de sortir.
-    Pourquoi : Une chose « permise » : « permis ».
+15. Le boulanger a déjà [cuis → cuit] le pain.
+    Pourquoi : Une tarte « cuite » : « cuit ».
 
 16. Le service est [inclu → inclus] dans le prix.
     Pourquoi : Une boisson « incluse » : « inclus ».

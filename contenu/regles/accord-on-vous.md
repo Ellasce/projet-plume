@@ -41,6 +41,7 @@ Niveau : lycée.
 ## Pour aller plus loin
 
 - **on** indéfini : masculin singulier (quand on est **jeune**).
+- Quand « on » veut dire « nous », on rencontre aussi le singulier (« on est parti »), mais le pluriel est l'usage le plus courant.
 - Le **nous de modestie** (un auteur qui parle de lui-même) : l'adjectif est au singulier : « nous sommes **convaincu** que… », écrit un auteur.
 
 ## Exercices essentiels
@@ -60,8 +61,8 @@ Niveau : lycée.
 5. Mes parents et moi, on est [allé → allés] au cinéma.
    Pourquoi : « On » = mes parents et moi : pluriel, « allés ».
 
-6. Vous [est → êtes] bien aimable, Monsieur.
-   Pourquoi : Avec « vous », même de politesse, le verbe est au pluriel : « êtes ».
+6. Avec mes cousins, on [sont → est] arrivés en avance.
+   Pourquoi : Avec « on », le verbe reste au singulier, même si « on » veut dire « nous » : « est ».
 
 7. Avec Paul, on s'est [perdu → perdus] dans la forêt.
    Pourquoi : « On » = Paul et moi : pluriel, « perdus ».
@@ -94,15 +95,15 @@ Niveau : lycée.
 13. Dans notre famille, on est tous [blond → blonds].
     Pourquoi : « On » = les membres de la famille (tous) : pluriel, « blonds ».
 
-14. Mademoiselle, vous êtes [convoquées → convoquée] demain matin.
-    Pourquoi : « Vous » de politesse, une seule femme : « convoquée ».
+14. Chère collègue, vous êtes [invitées → invitée] à la réunion de demain.
+    Pourquoi : « Vous » de politesse, une seule femme : « invitée ».
 
 15. Mesdames, vous êtes priées de patienter.
     Pourquoi : Correct : « vous » désigne plusieurs femmes : féminin pluriel, « priées ».
 
-16. Ma mère et ma tante disent : « On est ___ du concert ravies. »
+16. Ma mère et ma tante disent : « On est ___ ravies du concert. »
     Choix : **rentrées** / rentré
     Pourquoi : « On » = deux femmes : participe au féminin pluriel, « rentrées ».
 
-17. Monsieur, vous [sont → êtes] le bienvenu.
-    Pourquoi : Avec « vous », le verbe est au pluriel : « êtes ».
+17. Monsieur, vous êtes [les bienvenus → le bienvenu].
+    Pourquoi : « Vous » de politesse, un seul homme : « le bienvenu ».

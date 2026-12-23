@@ -2,7 +2,7 @@
 
 Identifiant : discours-indirect
 Niveau : lycée
-Résumé : Il dit : « Je viendrai demain. » → Il dit qu'il viendra le lendemain : pronoms, temps et indicateurs de temps changent.
+Résumé : Il a dit : « Je viendrai demain. » → Il a dit qu'il viendrait le lendemain : pronoms, temps et indicateurs de temps changent.
 
 ## Analyse
 
@@ -44,7 +44,7 @@ Niveau : lycée.
 - passé composé → **plus-que-parfait** : « J'ai fini » → il a dit qu'il **avait fini** ;
 - futur → **conditionnel présent** : « Je viendrai » → il a dit qu'il **viendrait**.
 
-**3. Les repères de temps et de lieu changent** : demain → **le lendemain** ; hier → **la veille** ; aujourd'hui → **ce jour-là** ; ici → **là**.
+**3. Les repères de temps et de lieu changent** : demain → **le lendemain** ; hier → **la veille** ; aujourd'hui → **ce jour-là** ; ici → **là** ou **là-bas**.
 
 **4. Questions et ordres** :
 - « Est-ce que tu viens ? » → il demande **si** je viens ;
@@ -84,6 +84,7 @@ Niveau : lycée.
 
 7. Le mois dernier, il a annoncé qu'il viendrait [demain → le lendemain].
    Pourquoi : Au discours indirect passé, « demain » devient « le lendemain ».
+   Aussi accepté : le jour suivant
 
 8. L'an passé, elle a dit : « Je l'ai vu hier. » → Elle a dit qu'elle l'avait vu ___.
    Choix : **la veille** / hier / demain
@@ -104,16 +105,17 @@ Niveau : lycée.
     - Elle demande si je viens. → discours indirect
     - Il crie : « Arrête ! » → discours direct
     - Il me crie d'arrêter. → discours indirect
-    Pourquoi : Le discours direct cite les paroles entre guillemets ; le discours indirect les intègre dans une subordonnée.
+    Pourquoi : Le discours direct cite les paroles entre guillemets ; le discours indirect les intègre dans la phrase, sans guillemets.
 
 ## Exercices avancés
 
-12. Il a dit : « Je reviendrai ici. » → Il a dit qu'il reviendrait ___.
-    Choix : **là** / ici
-    Pourquoi : Au discours indirect, « ici » devient « là ».
+12. Léa m'a écrit du Japon : « Je me plais ici. » → Léa m'a écrit qu'elle se plaisait ___.
+    Choix : **là-bas** / ici
+    Pourquoi : La personne qui rapporte les paroles n'est pas au Japon : « ici » devient « là-bas ».
 
 13. Il y a un an, elle m'a dit qu'elle avait terminé son travail [aujourd'hui → ce jour-là].
     Pourquoi : Au discours indirect passé, « aujourd'hui » devient « ce jour-là ».
+    Aussi accepté : le jour même
 
 14. Il dit qu'il ___ fatigué en ce moment.
     Choix : **est** / était / serait

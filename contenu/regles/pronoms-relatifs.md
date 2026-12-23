@@ -52,12 +52,14 @@ Niveau : lycée.
 
 1. C'est la ville [que → où] je suis né.
    Pourquoi : Un lieu : « où ».
+   Aussi accepté : dans laquelle
 
 2. Voici la collègue [que → avec qui] je travaille.
    Pourquoi : On travaille AVEC quelqu'un : « avec qui ».
+   Aussi accepté : avec laquelle
 
-3. Je ne comprends pas la raison [que → pour laquelle] il est parti.
-   Pourquoi : Il est parti POUR une raison : « pour laquelle ».
+3. Je ne comprends pas la raison [que → pour laquelle] tu es parti.
+   Pourquoi : Tu es parti POUR une raison : « pour laquelle ».
 
 4. Le livre [qui → que] je lis est passionnant.
    Pourquoi : Je lis le livre (complément direct) : « que ».
@@ -70,6 +72,7 @@ Niveau : lycée.
 
 7. C'est l'ami [que → à qui] j'ai prêté ma voiture.
    Pourquoi : On prête quelque chose À quelqu'un : « à qui ».
+   Aussi accepté : auquel
 
 8. Voici le stylo [que → avec lequel] j'ai signé le contrat.
    Pourquoi : On signe AVEC un stylo : « avec lequel ».
@@ -77,7 +80,7 @@ Niveau : lycée.
 9. La maison où j'ai grandi et que mes parents ont vendue me manque.
    Pourquoi : Correct : « où » (lieu), puis « que » (ils ont vendu la maison).
 
-10. C'est l'entreprise ___ elle travaille depuis dix ans.
+10. C'est l'entreprise ___ ma mère travaille depuis dix ans.
     Choix : que / **où** / qui
     Pourquoi : Un lieu : « où » (ou « dans laquelle »).
 
@@ -93,7 +96,7 @@ Niveau : lycée.
 
 ## Exercices avancés
 
-12. Les questions [que → auxquelles] il a répondu étaient difficiles.
+12. Les questions [que → auxquelles] tu as répondu étaient difficiles.
     Pourquoi : On répond À des questions : à + lesquelles = « auxquelles ».
 
 13. C'est un projet [que → auquel] je tiens beaucoup.
@@ -101,9 +104,11 @@ Niveau : lycée.
 
 14. Les amies [avec lesquels → avec lesquelles] je pars sont sympathiques.
     Pourquoi : « Lequel » s'accorde avec « amies » (féminin pluriel) : « lesquelles ».
+    Aussi accepté : avec qui
 
 15. C'est la fille [que je sors avec → avec qui je sors].
     Pourquoi : La préposition se place devant le pronom : « avec qui je sors ».
+    Aussi accepté : avec laquelle je sors
 
 16. Le parc près [de qui → duquel] nous habitons est magnifique.
     Pourquoi : Pour une chose, après « près de » : de + lequel = « duquel ».
@@ -117,3 +122,4 @@ Niveau : lycée.
 
 19. L'époque [que → où] nous vivons est passionnante.
     Pourquoi : Un moment (une époque) : « où ».
+    Aussi accepté : à laquelle, dans laquelle

@@ -44,6 +44,7 @@ Niveau : lycée.
 ## Pour aller plus loin
 
 - **Sitôt dit, sitôt fait** : aussitôt dit, aussitôt fait.
+- **Pas de sitôt** (en un mot) veut dire « pas avant longtemps » : il ne reviendra **pas de sitôt**.
 - **Sitôt** peut se construire avec un nom et un participe : **sitôt** la nuit tombée.
 
 ## Exercices essentiels
@@ -75,13 +76,13 @@ Niveau : lycée.
 9. Sitôt levé, il est parti, bien tôt pour un dimanche.
    Pourquoi : Correct : « sitôt » (dès que), « bien tôt » (très tôt).
 
-10. À ___, les amis !
+10. Le repas est ___ prêt, mettez la table.
     Choix : **bientôt** / bien tôt
     Pourquoi : Dans peu de temps : « bientôt ».
 
 11. Tri : en un mot ou en deux mots ?
     Colonnes : un mot (sitôt, bientôt) | deux mots (si tôt, bien tôt)
-    - … arrivé, il dormit. (dès que) → un mot (sitôt, bientôt)
+    - … couché, il s'endort. (dès que) → un mot (sitôt, bientôt)
     - Il est venu … ce matin. (très tôt) → deux mots (si tôt, bien tôt)
     - À … ! → un mot (sitôt, bientôt)
     - Pourquoi pars-tu … ? (tellement tôt) → deux mots (si tôt, bien tôt)
@@ -100,7 +101,7 @@ Niveau : lycée.
 14. Il partira [bien tôt → bientôt], dans quelques jours.
     Pourquoi : Dans peu de temps : « bientôt ».
 
-15. Je ne pensais pas qu'il partirait si tôt.
+15. Le soleil se couche si tôt en décembre !
     Pourquoi : Correct : tellement tôt (« si tard » fonctionne), en deux mots.
 
 16. ___ la nuit tombée, les étoiles apparurent.

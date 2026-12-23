@@ -71,9 +71,9 @@ Niveau : supérieur.
 9. Les vieilles gens sont souvent prudents.
    Pourquoi : Correct : « vieilles » (avant gens, féminin), « prudents » (après, masculin).
 
-10. Quelque chose de ___ m'attend.
-    Choix : **nouveau** / nouvelle
-    Pourquoi : « Quelque chose » est masculin : « nouveau ».
+10. J'ai trouvé quelque chose d'___ dans le grenier.
+    Choix : **ancien** / ancienne
+    Pourquoi : « Quelque chose » est masculin : « ancien ».
 
 11. Tri : masculin ou féminin ?
     Colonnes : masculin | féminin
@@ -99,9 +99,9 @@ Niveau : supérieur.
 15. Cet orgue est le plus ancien de la région.
     Pourquoi : Correct : « orgue » au singulier est masculin.
 
-16. Il a joué sur les ___ orgues de la cathédrale.
-    Choix : **grandes** / grands
-    Pourquoi : Un seul grand instrument, au pluriel : féminin.
+16. Ces gens sont très ___ avec les visiteurs.
+    Choix : **accueillants** / accueillantes
+    Pourquoi : Adjectif placé après « gens » : masculin, « accueillants ».
 
 17. Quelque chose de [nouvelle → nouveau] se prépare.
     Pourquoi : « Quelque chose » est masculin : « nouveau ».

@@ -41,7 +41,7 @@ En français, les espaces autour de la ponctuation suivent une règle simple.
 **Les parenthèses et les crochets** : une espace **à l'extérieur**, **aucune à l'intérieur**.
 > Le musée (fermé le lundi) ouvre à 9 h.
 
-**Le test** : le signe a-t-il deux parties (; : ! ? « »)  ? Alors il prend une espace des deux côtés.
+**Le test** : le signe a-t-il deux parties (; : ! ? « ») ? Alors il prend une espace des deux côtés.
 
 **L'espace insécable** : l'espace placée avant ; : ! ? » (et après «) doit être insécable, pour que le signe ne passe pas seul à la ligne suivante.
 
@@ -53,9 +53,9 @@ En français, les espaces autour de la ponctuation suivent une règle simple.
 
 ## Exercices essentiels
 
-1. Pour poser la question à un ami, on écrit : ___
-   Choix : **Tu viens ?** / Tu viens? / Tu viens ?!
-   Pourquoi : Le point d'interrogation est un signe double : une espace avant.
+1. Pour inviter un ami avec enthousiasme : ___
+   Choix : **Tu viens ? Super !** / Tu viens? Super! / Tu viens ? Super!
+   Pourquoi : « ? » et « ! » sont des signes doubles : une espace avant chacun.
 
 2. Pour saluer Paul dans un message : ___
    Choix : **Bonjour, Paul.** / Bonjour , Paul . / Bonjour ,Paul.
@@ -65,7 +65,7 @@ En français, les espaces autour de la ponctuation suivent une règle simple.
    Pourquoi : En français, on emploie les guillemets « », avec une espace à l'intérieur.
 
 4. Sur le panneau du chantier, on lit : ___
-   Choix : **Attention !** / Attention! / Attention !!
+   Choix : **Attention !** / Attention!
    Pourquoi : Le point d'exclamation est un signe double : une espace avant.
 
 5. Pour renvoyer le lecteur à une page : ___

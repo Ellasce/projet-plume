@@ -104,7 +104,7 @@ def pronom(temps, personne, forme):
     if temps == "impératif présent":
         return "(" + personne + ")"
     pr = personne
-    if pr == "je" and forme[:1].lower() in "aâàeéèêiîoôuûyh":
+    if pr == "je" and forme[:1].lower() in "aâàeéèêiîoôuûyh" and forme[:3].lower() not in ("haï", "hai"):  # h aspiré : je hais
         pr = "j'"
     if temps == "subjonctif présent":
         pr = ("qu'" if pr in ("il", "ils") else "que ") + pr

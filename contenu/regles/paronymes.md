@@ -4,6 +4,27 @@ Identifiant : paronymes
 Niveau : supérieur
 Résumé : Conjecture ou conjoncture ? Éminent ou imminent ?
 
+## Analyse
+
+Décision demandée : choisir entre deux mots proches par la forme mais de sens différent.
+Cas de base
+  1. conjecture (hypothèse) / conjoncture (situation d'ensemble).
+  2. éminent (remarquable) / imminent (tout proche dans le temps).
+  3. perpétrer (commettre) / perpétuer (faire durer).
+  4. infecter (contaminer) / infester (envahir) ; infliger (imposer) / affliger (attrister).
+  5. effraction (entrée en forçant) / infraction (violation d'une règle).
+Cas particuliers et pièges
+  6. acception (sens d'un mot) / acceptation ; inclinaison (pente) / inclination (goût).
+  7. précepteur / percepteur ; collision / collusion ; induire en erreur / enduire.
+Niveau : supérieur.
+
+## En bref
+
+- la **conjoncture** économique (la situation) / une **conjecture** (une hypothèse) ;
+- un départ **imminent** (très proche) / un chercheur **éminent** (remarquable) ;
+- **perpétrer** un crime (le commettre) / **perpétuer** une tradition (la faire durer) ;
+- une **effraction** (entrer en forçant) / une **infraction** (ne pas respecter une règle).
+
 ## Fiche
 
 Les paronymes sont des mots qui se ressemblent mais n'ont pas le même sens.
@@ -47,8 +68,8 @@ Les paronymes sont des mots qui se ressemblent mais n'ont pas le même sens.
 7. Les voleurs sont entrés par [infraction → effraction].
    Pourquoi : Entrer en forçant : « effraction ».
 
-8. Les experts analysent la [conjecture → conjoncture] économique.
-   Pourquoi : La situation économique d'ensemble : « conjoncture ». Une « conjecture » est une supposition.
+8. Sans preuve, votre explication n'est qu'une [conjoncture → conjecture].
+   Pourquoi : Une supposition, une hypothèse : « conjecture ». La « conjoncture » est une situation d'ensemble.
 
 ## Exercices avancés
 

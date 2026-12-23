@@ -4,6 +4,26 @@ Identifiant : pp-cod-avant
 Niveau : lycée
 Résumé : Avoir + COD placé avant le verbe = accord avec ce COD.
 
+## Analyse
+
+Décision demandée : accorder ou non le participe passé employé avec avoir.
+Cas de base
+  1. COD placé avant le verbe : accord avec ce COD (la lettre que j'ai écrite).
+  2. COD placé après, ou pas de COD : invariable (elle a écrit une lettre).
+  Test : poser la question « quoi ? » ou « qui ? » après le participe.
+Cas particuliers et pièges
+  3. COD placé avant dans une question : quelle robe, combien de pages.
+  4. « En » et « dont » : pas d'accord.
+  5. Complément de durée ou de prix, verbe impersonnel : pas d'accord.
+Hors sujet : participe suivi d'un infinitif (pp-infinitif), verbes pronominaux (pp-pronominaux).
+Niveau : lycée. Prérequis : pp-etre-avoir.
+
+## En bref
+
+Avec **avoir**, cherchez le **COD** : « … quoi ? » ou « … qui ? ».
+- COD placé **avant** : accord → la lettre que j'ai **écrite**.
+- COD placé **après**, ou pas de COD : invariable → elle a **écrit** une lettre.
+
 ## Fiche
 
 Avec **avoir**, le participe passé s'accorde avec le **complément d'objet direct (COD)** seulement si celui-ci est **placé avant** le verbe.
@@ -12,7 +32,7 @@ Avec **avoir**, le participe passé s'accorde avec le **complément d'objet dire
 - La réponse est **avant** le verbe → accord.
 - La réponse est **après**, ou il n'y en a pas → invariable.
 
-Le COD placé avant est souvent un pronom : **que**, **l'**, **la**, **les**, **me**, **te**, **nous**, **vous**.
+Le COD placé avant est souvent un pronom : **que**, **l'**, **la**, **les**, **me**, **te**, **nous**, **vous**. Ce peut être aussi un groupe avec **quel** ou **combien de** : quelle robe as-tu **choisie** ?
 
 > La lettre que j'ai écrite. (écrit quoi ? « que » = la lettre, placé avant → accord)
 > Ces erreurs, je les ai corrigées.
@@ -22,6 +42,7 @@ Le COD placé avant est souvent un pronom : **que**, **l'**, **la**, **les**, **
 
 - Le pronom **en** ne provoque pas d'accord : des pommes, j'en ai mangé.
 - Un complément de durée ou de prix n'est pas un COD : les deux heures qu'il a dormi.
+- Le pronom **dont** n'est pas un COD : les amies dont je t'ai parlé.
 - Verbe impersonnel : la chaleur qu'il a fait.
 
 ## Exercices essentiels

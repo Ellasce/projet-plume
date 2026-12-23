@@ -45,17 +45,18 @@ Niveau : lycée.
 ## Pour aller plus loin
 
 - **Points cardinaux** : minuscule pour une direction (au **n**ord de Lyon), majuscule pour une région (le **N**ord, l'Amérique du **S**ud).
+- Un mot de nationalité placé après **être**, sans déterminant, s'emploie comme un adjectif : elle est **f**rançaise. Mais on écrit : c'est une **F**rançaise.
 - **Institutions et périodes historiques** : l'**É**tat, la **R**évolution française, le **M**oyen **Â**ge.
 
 ## Exercices essentiels
 
-1. Les [français → Français] sont souvent fiers de leur cuisine.
+1. Les [français → Français] élisent leur président tous les cinq ans.
    Pourquoi : Il s'agit de personnes (les habitants) : majuscule, « Français ».
 
 2. Le [Français → français] est-il difficile à apprendre ?
    Pourquoi : Il s'agit de la langue : minuscule.
 
-3. Ton [Français → français] a fait des progrès.
+3. Tu as fait de gros progrès en [Français → français].
    Pourquoi : La langue : minuscule.
 
 4. Il parle [Espagnol → espagnol] et portugais.
@@ -70,10 +71,10 @@ Niveau : lycée.
 7. Nous avons dîné dans un restaurant [Italien → italien].
    Pourquoi : Adjectif de nationalité : minuscule.
 
-8. Les [italiens → Italiens] et les Français aiment la bonne cuisine.
+8. Des [italiens → Italiens] ont remporté la course de relais.
    Pourquoi : Des personnes (les habitants de l'Italie) : majuscule.
 
-9. Les Espagnols parlent espagnol et adorent l'été.
+9. Des Espagnols rencontrés cet été m'ont appris à compter en espagnol.
    Pourquoi : Correct : « Espagnols » (des personnes) avec majuscule ; la langue et la saison avec minuscule.
 
 10. Mon voisin est un ___ très sympathique.
@@ -98,8 +99,8 @@ Niveau : lycée.
 13. Il a voyagé en Amérique du [sud → Sud].
     Pourquoi : « L'Amérique du Sud » est un nom de région : majuscule.
 
-14. Le [moyen âge → Moyen Âge] a duré environ mille ans.
-    Pourquoi : Nom de période historique : majuscules (avec l'accent sur le Â).
+14. La [renaissance → Renaissance] italienne a transformé la peinture.
+    Pourquoi : Nom de période historique : majuscule, « la Renaissance ».
 
 15. [A → À] quelle heure part le car ?
     Pourquoi : L'accent se garde sur la majuscule : « À ».

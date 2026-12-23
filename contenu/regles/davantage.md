@@ -84,7 +84,7 @@ Niveau : supérieur.
     - Il faut lire ___. → davantage (plus)
     - Ce contrat a beaucoup ___. → d'avantages (de bénéfices)
     - Travaille ___ ! → davantage (plus)
-    - Il y a plus ___ que d'inconvénients. → d'avantages (de bénéfices)
+    - La carte annuelle offre plus ___. → d'avantages (de bénéfices)
     - J'ai besoin de ___ de calme. → davantage (plus)
     - Ce choix a peu ___. → d'avantages (de bénéfices)
     Pourquoi : « Plus » → davantage. « De bénéfices » → d'avantages.
@@ -103,9 +103,9 @@ Niveau : supérieur.
 15. Je ne t'en demande pas davantage.
     Pourquoi : Correct : « je ne t'en demande pas plus » : « davantage ».
 
-16. Il y a plus ___ que d'inconvénients.
+16. Quel trajet présente le plus ___ ?
     Choix : **d'avantages** / davantage
-    Pourquoi : « Plus de bénéfices que d'inconvénients » : « d'avantages ».
+    Pourquoi : « Le plus de bénéfices » : de + nom, « d'avantages ».
 
 17. [D'avantage → Davantage] de personnes sont venues cette année.
     Pourquoi : « Plus de personnes » : « davantage de ».

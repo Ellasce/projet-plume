@@ -31,11 +31,11 @@ Quand un nom se termine par le son « **i** », « **u** » ou « **ou** », son
 
 **Exceptions masculines** (avec -ie) : le paraplu**ie**, l'incend**ie**, le gén**ie**, le sos**ie**.
 
-**Le test** : mettez « la » ou « le » devant. « La » → **e** muet. « Le » → pas de e, sauf les exceptions.
+**Le test** : mettez « la » ou « le » devant. « La » → **e** muet. « Le » → pas de e. Les exceptions, dans les deux cas, sont à retenir.
 
 ## Pour aller plus loin
 
-- Les féminins en **-té** et **-tié** n'ont pas de e : voir « Noms en -ée, -té, -tié ».
+- Les féminins en **-té** et **-tié** n'ont pas de e : voir « Les noms en -é, -ée, -té, -tié ».
 - Beaucoup de noms masculins ont une lettre muette au lieu du e : le tapi**s**, le li**t**, le frui**t** (voir « Lettres muettes »).
 
 ## Exercices essentiels
@@ -92,7 +92,7 @@ Quand un nom se termine par le son « **i** », « **u** » ou « **ou** », son
 14. Cette [tribue → tribu] vit dans la forêt.
     Pourquoi : Exception : « tribu » est féminin mais n'a pas de e.
 
-15. Sa grand-mère avait la toux et un gros souci.
+15. Grâce au miel, sa toux n'est plus un souci.
     Pourquoi : Correct : « toux » (exception féminine en -oux) ; « souci » (masculin, sans e).
 
 16. Mon frère est un vrai ___ des maths.

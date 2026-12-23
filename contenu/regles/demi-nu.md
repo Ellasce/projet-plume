@@ -43,20 +43,21 @@ Niveau : lycée.
 
 - **mi** et **semi** sont toujours invariables et suivis d'un trait d'union : à **mi**-chemin, la **mi**-temps, des **semi**-remorques.
 - **à demi** + adjectif est invariable, sans trait d'union : une porte **à demi** ouverte.
+- **la demie** (= la demi-heure) est un nom féminin : l'horloge sonne la **demie**.
 
 ## Exercices essentiels
 
 1. Patiente une [demie-heure → demi-heure], j'arrive.
    Pourquoi : « Demi » est placé avant le nom, avec un trait d'union : invariable.
 
-2. Le film a commencé il y a une [demie-heure → demi-heure].
-   Pourquoi : Avant le nom, « demi » ne s'accorde pas.
+2. Il a acheté deux [demies-baguettes → demi-baguettes].
+   Pourquoi : Avant le nom, « demi » ne s'accorde ni en genre ni en nombre.
 
 3. Le train part à huit heures [et demi → et demie].
    Pourquoi : Après le nom, « demi » s'accorde en genre avec « heure » (féminin) : « et demie ».
 
-4. Le magasin ferme à sept heures [et demi → et demie].
-   Pourquoi : « Heure » est féminin : « et demie ».
+4. La réunion a duré une journée et [demi → demie].
+   Pourquoi : « Journée » est féminin : « et demie ».
 
 5. Il marche [pieds nu → pieds nus] sur la plage.
    Pourquoi : « Nu » est placé après le nom : il s'accorde avec « pieds », « nus ».
@@ -70,8 +71,8 @@ Niveau : lycée.
 8. J'ai acheté trois kilos et [demie → demi] de pommes.
    Pourquoi : « Kilo » est masculin : « et demi ».
 
-9. Elle a pris un demi-litre de lait et deux heures et demie de repos.
-   Pourquoi : Correct : « demi- » avant le nom est invariable ; « et demie » s'accorde avec « heures » (féminin).
+9. La recette demande un demi-litre de lait et une heure et demie de cuisson.
+   Pourquoi : Correct : « demi- » avant le nom est invariable ; « et demie » s'accorde avec « heure » (féminin).
 
 10. Le train part à midi et ___.
     Choix : **demi** / demie
@@ -89,8 +90,8 @@ Niveau : lycée.
 
 ## Exercices avancés
 
-12. Ils se sont arrêtés à [mie-chemin → mi-chemin].
-    Pourquoi : « Mi » est toujours invariable et suivi d'un trait d'union.
+12. Ils se sont arrêtés à [mi chemin → mi-chemin].
+    Pourquoi : « Mi » est toujours invariable et relié au nom par un trait d'union.
 
 13. Des [semis-remorques → semi-remorques] bloquaient l'autoroute.
     Pourquoi : « Semi » est toujours invariable.

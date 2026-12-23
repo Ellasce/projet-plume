@@ -91,9 +91,9 @@ Niveau : collège.
     - Elles … parties. → sont (= étaient)
     - Il promène … chien. → son (= mon)
     - Où … les verres ? → sont (= étaient)
-    - Ce … des erreurs. → sont (= étaient)
-    - Elle cherche … téléphone. → son (= mon)
-    Pourquoi : Mon frère, mon chien, mon téléphone → « son ». Elles étaient parties, où étaient les verres, c'étaient des erreurs → « sont ».
+    - Ce … mes voisins. → sont (= étaient)
+    - Elle ferme … sac. → son (= mon)
+    Pourquoi : Mon frère, mon chien, mon sac → « son ». Elles étaient parties, où étaient les verres, c'étaient mes voisins → « sont ».
 
 ## Exercices avancés
 

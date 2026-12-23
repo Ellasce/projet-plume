@@ -84,9 +84,9 @@ Niveau : collège.
     Choix : **leur** / leurs
     Pourquoi : « Je lui téléphone » : pronom devant le verbe, jamais de s.
 
-11. Les enfants rangent ___ jouets.
+11. Les oiseaux nourrissent ___ petits.
     Choix : leur / **leurs**
-    Pourquoi : Devant le nom « jouets », au pluriel.
+    Pourquoi : Devant le nom « petits », au pluriel.
 
 12. Tri : « leur » ou « leurs » ? Regardez le mot qui suit.
     Colonnes : leur (sans s) | leurs (avec s)

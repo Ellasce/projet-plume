@@ -32,7 +32,7 @@ En début de phrase : **Personne ne** vient, **Rien n'**est prêt.
 > ~~Je sais pas.~~ → Je ==ne== sais pas.
 > ~~Il vient plus.~~ → Il ==ne== vient plus.
 
-Devant une voyelle, **ne** devient **n'** : je **n'**aime pas.
+Devant une voyelle ou un h muet, **ne** devient **n'** : je **n'**aime pas, il **n'**habite plus ici.
 
 **Les pièges** :
 - Avec **personne**, **rien**, **aucun** au début de la phrase, il faut aussi **ne** : **Personne n'**est venu. **Rien ne** bouge. **Aucun** élève **n'**a répondu.
@@ -69,13 +69,14 @@ Devant une voyelle, **ne** devient **n'** : je **n'**aime pas.
 
 8. [C'est pas → Ce n'est pas] grave.
    Pourquoi : À l'écrit : « ce n'est pas ».
+   Aussi accepté : Ça n'est pas
 
 9. Je ne sais pas ce que nous ferons demain.
    Pourquoi : Correct : la négation a ses deux parties, « ne… pas ».
 
-10. Il ___ mange jamais de viande.
-    Choix : **ne** / n'
-    Pourquoi : « Ne… jamais » ; « mange » commence par une consonne : « ne ».
+10. Il ___ de viande.
+    Choix : **ne mange jamais** / mange jamais / mange pas
+    Pourquoi : « Ne… jamais » : il faut les deux parties, « il ne mange jamais ».
 
 11. Tri : la phrase est-elle correcte à l'écrit ?
     Colonnes : correcte | il manque « ne »
@@ -84,8 +85,8 @@ Devant une voyelle, **ne** devient **n'** : je **n'**aime pas.
     - Rien ne bouge. → correcte
     - Personne est venu. → il manque « ne »
     - Il n'y a plus de pain. → correcte
-    - J'en veux pas. → il manque « ne »
-    Pourquoi : « On n'a pas », « personne n'est venu », « je n'en veux pas » : la négation a toujours ses deux parties à l'écrit.
+    - Elle mange rien. → il manque « ne »
+    Pourquoi : « On n'a pas », « personne n'est venu », « elle ne mange rien » : la négation a toujours ses deux parties à l'écrit.
 
 ## Exercices avancés
 
@@ -98,15 +99,15 @@ Devant une voyelle, **ne** devient **n'** : je **n'**aime pas.
 14. Il [boit que → ne boit que] de l'eau.
     Pourquoi : « Ne… que » (seulement) a aussi deux parties : « il ne boit que ».
 
-15. Rentrons avant qu'il ne pleuve.
+15. Ferme les volets avant qu'il ne fasse trop chaud.
     Pourquoi : Correct : ici, « ne » est explétif (sans sens négatif) ; il est facultatif.
 
 16. Il [boit ni → ne boit ni] thé ni café.
     Pourquoi : « Ne… ni… ni » : il faut « ne ».
 
-17. Je ___ ai rien dit.
-    Choix : **n'** / ne
-    Pourquoi : « Ne… rien » ; devant la voyelle de « ai », « ne » devient « n' » : « je n'ai rien dit ».
+17. ___ dit à ton frère.
+    Choix : **Je n'ai rien** / J'ai rien / Je n'ai pas rien
+    Pourquoi : « Ne… rien » : il faut « n' » devant « ai », et on n'ajoute pas « pas » : « je n'ai rien dit ».
 
 18. [J'en veux pas → Je n'en veux pas], merci.
     Pourquoi : À l'écrit : « je n'en veux pas » (ne + en devient « n'en »).

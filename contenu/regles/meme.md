@@ -33,7 +33,7 @@ Niveau : lycée.
 
 **Le test** : remplacez par « aussi » ou « y compris ».
 > Même les enfants ont compris. → Y compris les enfants ✔ → adverbe, **même**.
-> Nous avons les mêmes chaussures. → les pareilles ✔ → adjectif, **mêmes**.
+> Nous avons les mêmes chaussures. → des chaussures pareilles ✔ → adjectif, **mêmes**.
 
 **Les pièges** :
 - **eux-mêmes, elles-mêmes, nous-mêmes** : pluriel, avec un s.
@@ -41,6 +41,7 @@ Niveau : lycée.
 
 ## Pour aller plus loin
 
+- **vous-même** pour une seule personne (politesse), **vous-mêmes** pour plusieurs.
 - Après un nom, au sens de « exactement » : ce sont les paroles **mêmes** de son père (accord).
 - **ils ont même oublié** : l'adverbe porte sur le verbe, il reste invariable.
 

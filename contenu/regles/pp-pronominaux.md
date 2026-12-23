@@ -4,6 +4,31 @@ Identifiant : pp-pronominaux
 Niveau : supérieur
 Résumé : Elles se sont lavées, mais elles se sont lavé les mains.
 
+## Analyse
+
+Décision demandée : accorder ou non le participe passé d'un verbe pronominal.
+Cas de base
+  1. Verbes toujours pronominaux : accord avec le sujet (elle s'est souvenue).
+  2. « Se » est COD : accord (elle s'est lavée).
+  3. Le COD est placé après : invariable (elle s'est lavé les mains).
+  4. « Se » est COI : invariable (ils se sont parlé).
+  Test : remplacer être par avoir et chercher le COD.
+Cas particuliers et pièges
+  5. Se rendre compte, se permettre de : invariables.
+  6. COD placé avant, autre que « se » : accord avec ce COD (la montre qu'elle s'est offerte).
+  7. « Se » non analysable (se révéler, se former) : accord avec le sujet.
+Hors sujet : se faire + infinitif (pp-infinitif).
+Niveau : supérieur. Prérequis : pp-cod-avant.
+
+## En bref
+
+Remplacez **être** par **avoir** et cherchez le COD :
+- elle s'est **lavée** (elle a lavé qui ? « se », placé avant) → accord ;
+- elle s'est **lavé** les mains (lavé quoi ? « les mains », placé après) → invariable ;
+- ils se sont **parlé** (on parle **à** quelqu'un) → invariable.
+
+Verbes toujours pronominaux : accord avec le sujet → elle s'est **souvenue**.
+
 ## Fiche
 
 **1. Verbes toujours pronominaux** (s'évanouir, se souvenir, s'enfuir, s'absenter…) : accord avec le sujet.
@@ -16,12 +41,13 @@ Résumé : Elles se sont lavées, mais elles se sont lavé les mains.
 **3. Quand « se » est un COI** (parler à quelqu'un, sourire à quelqu'un), il n'y a pas d'accord.
 > Ils se sont parlé. Elles se sont souri.
 
-Ces participes restent toujours invariables : **parlé, souri, succédé, plu, déplu, nui, ressemblé, menti, téléphoné, suffi**.
+Avec « se », ces participes restent donc invariables : **parlé, souri, succédé, plu, déplu, nui, ressemblé, menti, téléphoné, suffi**.
 
 ## Pour aller plus loin
 
 - **Se rendre compte** : participe invariable (ils se sont rendu compte).
-- **Se permettre** : on permet À quelqu'un, invariable (elles se sont permis).
+- **Se permettre** : on permet À quelqu'un, invariable (elles se sont permis de partir).
+- Quand « se » n'est ni COD ni COI (**se révéler** utile, **se former** peu à peu), on accorde en général avec le sujet : ces outils se sont **révélés** utiles.
 
 ## Exercices essentiels
 
@@ -58,9 +84,9 @@ Ces participes restent toujours invariables : **parlé, souri, succédé, plu, d
 
 ## Exercices avancés
 
-9. Les présidents qui se sont ___ ont tous promis des réformes.
-   Choix : **succédé** / succédés
-   Pourquoi : Succéder À quelqu'un : invariable.
+9. Les deux voisines se sont ___ en se croisant dans l'escalier.
+   Choix : **souri** / souries / sourit
+   Pourquoi : On sourit À quelqu'un : « se » est COI, « souri » reste invariable.
 
 10. Elles se sont ___ dès le premier regard.
    Choix : **plu** / plues
@@ -72,8 +98,8 @@ Ces participes restent toujours invariables : **parlé, souri, succédé, plu, d
 12. Ils se sont [rendus → rendu] compte de leur erreur.
    Pourquoi : Dans « se rendre compte », le participe reste invariable (le COD est « compte »).
 
-13. Relis la lettre qu'elle s'est [écrit → écrite].
-   Pourquoi : Elle a écrit quoi ? « que » (la lettre), placé avant : accord au féminin, « écrite ».
+13. La montre qu'elle s'est [offert → offerte] est magnifique.
+   Pourquoi : Elle a offert quoi ? « qu' » (la montre), placé avant : accord au féminin, « offerte ».
 
 14. Les orages se sont [succédés → succédé] toute la nuit.
     Pourquoi : Succéder À quelque chose : « se » est COI, « succédé » reste invariable.

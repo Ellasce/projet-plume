@@ -34,7 +34,7 @@ Quelques mots très courants sont souvent mal écrits. Les plus fréquents :
 
 **Des lettres dans le bon ordre** :
 - **rémunérer**, **rémunération** (rien à voir avec « numéro » : le **m** vient avant le **n**) ;
-- **aéroport** (aéro- comme avion) ;
+- **aéroport** (aéro- comme dans « aérien ») ;
 - **infarctus**.
 
 **Des consonnes doubles** : **occurrence** (cc, rr), **connexion** (nn), **dilemme** (mm), **apparemment** (pp, mm).
@@ -44,7 +44,7 @@ Quelques mots très courants sont souvent mal écrits. Les plus fréquents :
 ## Pour aller plus loin
 
 - **Quatre** ne prend jamais de s : les **quatre** saisons ; dans « quatre-vingts », le s appartient à « vingt ».
-- **À l'envi** (= à qui mieux mieux) s'écrit sans e final, contrairement à « l'envie » : ils se sont disputés **à l'envi**.
+- **À l'envi** (= à qui mieux mieux) s'écrit sans e final, contrairement à « l'envie » : ils la félicitaient **à l'envi**.
 - **Langage** s'écrit sans u, contrairement à « langue ».
 
 ## Exercices essentiels
@@ -92,13 +92,13 @@ Quelques mots très courants sont souvent mal écrits. Les plus fréquents :
 
 ## Exercices avancés
 
-12. Il a fait un [infractus → infarctus] l'an dernier.
+12. L'[infractus → infarctus] se soigne de mieux en mieux.
     Pourquoi : On écrit « infarctus » : -farc-, et non -frac-.
 
 13. Il a [apparament → apparemment] oublié le rendez-vous.
     Pourquoi : « Apparemment » vient de « apparent » (-ent → -emment) : deux p, deux m.
 
-14. Nous avons étudié le [language → langage] des signes.
+14. Son [language → langage] est toujours très poli.
     Pourquoi : « Langage » s'écrit sans u, contrairement à « langue ».
 
 15. Il n'est pas d'accord, [néamoins → néanmoins] il signera.

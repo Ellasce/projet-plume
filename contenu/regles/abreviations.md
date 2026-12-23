@@ -49,7 +49,7 @@ Niveau : supérieur.
 1. [Mr → M.] Dupont vous attend à l'accueil.
    Pourquoi : « Monsieur » s'abrège en « M. » ; « Mr » est l'abréviation anglaise.
 
-2. Il habite au [no. → n°] 12 de la rue.
+2. Il habite au [no. → n°] 12 de la rue Haute.
    Pourquoi : « Numéro » s'abrège en « n° ».
    Aussi accepté : no
 
@@ -65,13 +65,13 @@ Niveau : supérieur.
 6. C'est la [1ère → 1re] fois que je viens.
    Pourquoi : « Première » s'abrège en « 1re ».
 
-7. Il a parcouru dix [kms → km].
+7. Il a parcouru 10 [kms → km].
    Pourquoi : Les symboles d'unités ne prennent pas de s : « km ».
 
 8. Le [Dr. → Dr] Durand reçoit le lundi.
    Pourquoi : « Dr » garde la dernière lettre de « Docteur » : pas de point.
 
-9. M. et Mme Leroy habitent au n° 5 de la rue.
+9. M. et Mme Leroy habitent au n° 5 de la rue des Lilas.
    Pourquoi : Correct : « M. » avec un point, « Mme » sans point, « n° ».
 
 10. Rendez-vous au ___ étage.
@@ -99,7 +99,7 @@ Niveau : supérieur.
 14. Il pèse 80 [kgs → kg].
     Pourquoi : Les symboles d'unités ne prennent pas de s : « kg ».
 
-15. Voir p. 12 et cf. le chapitre 3.
+15. Ce mot est expliqué p. 12 (cf. aussi le chapitre 3).
     Pourquoi : Correct : « p. » et « cf. » coupent le mot avant sa fin, d'où le point.
 
 16. Le rendez-vous est à ___.

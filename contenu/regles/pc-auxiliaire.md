@@ -29,11 +29,12 @@ Niveau : collège.
 ## Fiche
 
 - La plupart des verbes se conjuguent avec **avoir** : j'**ai** mangé, il **a** fini, nous **avons** couru.
-- Une quinzaine de verbes prennent **être** : aller, venir, revenir, arriver, partir, entrer, sortir, monter, descendre, tomber, rester, retourner, naître, mourir, devenir, passer.
+- Une quinzaine de verbes prennent **être** : aller, venir, revenir, arriver, partir, entrer, sortir, monter, descendre, tomber, rester, rentrer, retourner, naître, mourir, devenir, passer.
 > elle **est** partie, ils **sont** restés, je **suis** tombé
 - Les verbes **pronominaux** (se lever, se tromper, s'amuser…) prennent **toujours être** : je **me suis** levé.
 
 **Les pièges** :
+- **courir** et **marcher** sont des verbes de mouvement, mais ils prennent **avoir** : nous **avons** couru.
 - On entend souvent « il a tombé » ou « je m'ai trompé » : il faut dire **il est tombé**, **je me suis trompé**.
 - **être** et **avoir** eux-mêmes se conjuguent avec avoir : j'**ai** été malade, j'**ai** eu peur.
 
@@ -54,8 +55,8 @@ Niveau : collège.
 3. Elle [a → est] restée chez elle toute la journée.
    Pourquoi : « Rester » se conjugue avec être.
 
-4. Nous [sommes → avons] mangé une pizza.
-   Pourquoi : « Manger » se conjugue avec avoir, comme la plupart des verbes.
+4. Nous [sommes → avons] couru jusqu'à l'arrêt de bus.
+   Pourquoi : « Courir » est un verbe de mouvement, mais il se conjugue avec avoir : « nous avons couru ».
 
 5. Ils [ont → sont] partis en vacances hier.
    Pourquoi : « Partir » se conjugue avec être.
@@ -66,11 +67,11 @@ Niveau : collège.
 7. Vous [êtes → avez] fini vos devoirs ?
    Pourquoi : « Finir » se conjugue avec avoir.
 
-8. Les enfants se [ont → sont] bien amusés.
-   Pourquoi : Verbe pronominal (s'amuser) : avec être.
+8. Les enfants [s'ont → se sont] bien amusés.
+   Pourquoi : Verbe pronominal (s'amuser) : toujours avec être, « ils se sont amusés ».
 
-9. Il est arrivé en retard, mais il a vite rattrapé son retard.
-   Pourquoi : Correct : « arriver » prend être ; « rattraper » prend avoir.
+9. Il est parti en retard, mais il a vite rattrapé le groupe.
+   Pourquoi : Correct : « partir » prend être ; « rattraper » prend avoir.
 
 10. Elle ___ venue me voir.
     Choix : a / **est**
@@ -100,8 +101,8 @@ Niveau : collège.
 15. [Je suis → J'ai] été très malade l'hiver dernier.
     Pourquoi : « Être » se conjugue avec avoir : « j'ai été ».
 
-16. Nous [sommes → avons] eu de la chance.
-    Pourquoi : « Avoir » se conjugue avec avoir : « nous avons eu ».
+16. Nous [sommes → avons] monté les courses au deuxième étage.
+    Pourquoi : « Monter » a un complément (les courses) : avec avoir.
 
 17. Ils ___ passé leurs vacances en Bretagne.
     Choix : **ont** / sont

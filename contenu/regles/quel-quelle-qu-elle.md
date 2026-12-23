@@ -10,6 +10,13 @@ Résumé : Le test : remplacer par « qu'il ».
 - quelle | avec un nom féminin | **Quelle** heure est-il ?
 - qu'elle | que + elle, « qu'il » | Je crois **qu'elle** viendra.
 
+## En bref
+
+Remplacez par **qu'il** ou **qu'ils** :
+> Je crois qu'elle dort. → Je crois qu'il dort ✔ → **qu'elle**
+> Quelle heure est-il ? → Qu'il heure est-il ✘ → **quelle**
+**Quel** s'accorde avec son nom : **quel** jour, **quelle** heure, **quels** livres, **quelles** idées.
+
 ## Fiche
 
 - **quel, quels, quelle, quelles** : s'accorde avec le nom auquel il se rapporte. On l'emploie pour poser une question ou s'exclamer.
@@ -31,8 +38,8 @@ Résumé : Le test : remplacer par « qu'il ».
 1. Je pense [quelle → qu'elle] a raison.
    Pourquoi : « Je pense qu'il a raison » : on écrit « qu'elle ».
 
-2. [Qu'elle → Quelle] belle journée !
-   Pourquoi : Exclamation portant sur « journée » (féminin) : « quelle ».
+2. [Qu'elle → Quelle] bonne nouvelle !
+   Pourquoi : Exclamation portant sur « nouvelle » (féminin) : « quelle ».
 
 3. [Quel → Quelles] sont vos disponibilités ?
    Pourquoi : Accord avec « disponibilités », féminin pluriel : « quelles ».
@@ -51,11 +58,11 @@ Résumé : Le test : remplacer par « qu'il ».
 7. [Quelle → Quels] films avez-vous vus ?
    Pourquoi : Accord avec « films », masculin pluriel : « quels ».
 
-8. Je crois [quelle → qu'elle] viendra demain.
-   Pourquoi : « Je crois qu'il viendra » : « qu'elle ».
+8. Depuis [quelles → qu'elles] habitent ici, mes cousines prennent le train.
+   Pourquoi : « Depuis qu'ils habitent ici » : « qu'elles », au pluriel comme « mes cousines ».
 
-9. [Qu'elles → Quelles] sont vos couleurs préférées ?
-   Pourquoi : Question portant sur « couleurs » (féminin pluriel) : « Quelles ».
+9. [Qu'elles → Quelles] belles photos tu as prises !
+   Pourquoi : Exclamation portant sur « photos » (féminin pluriel) : « quelles ».
 
 ## Exercices avancés
 
@@ -78,6 +85,6 @@ Résumé : Le test : remplacer par « qu'il ».
 15. Dis-moi [qu'elle → quelle] est ton adresse.
     Pourquoi : « Qu'il est ton adresse » ne veut rien dire : c'est « quelle », accordé avec « adresse ».
 
-16. ___ surprise de te voir ici !
+16. ___ drôle d'idée de peindre la cuisine en noir !
     Choix : Quel / **Quelle** / Qu'elle
-    Pourquoi : Exclamation sur « surprise », féminin singulier : « Quelle ».
+    Pourquoi : Exclamation portant sur « idée », féminin singulier : « quelle ».

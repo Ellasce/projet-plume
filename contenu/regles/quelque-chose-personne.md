@@ -83,12 +83,12 @@ Mais le **nom** « **une** personne » est féminin : une personne est ven**ue**
 
 11. Tri : accord au masculin ou au féminin ?
     Colonnes : masculin | féminin
-    - quelque chose de beau… → masculin
-    - une personne est venu… → féminin
-    - personne n'est venu… → masculin
-    - cette chose est belle… → féminin
-    - rien n'est perdu… → masculin
-    - la personne est partie… → féminin
+    - quelque chose de (beau) → masculin
+    - une personne est (venu) → féminin
+    - personne n'est (venu) → masculin
+    - cette chose est (beau) → féminin
+    - rien n'est (perdu) → masculin
+    - la personne est (parti) → féminin
     Pourquoi : Les pronoms (quelque chose, personne, rien) sont masculins ; les noms (une personne, une chose) sont féminins.
 
 ## Exercices avancés
@@ -110,5 +110,5 @@ Mais le **nom** « **une** personne » est féminin : une personne est ven**ue**
     Choix : **sortie** / sorti
     Pourquoi : « Aucune personne » : « personne » est ici un nom, féminin : « sortie ».
 
-17. Quelque chose m'a [parue → paru] bizarre.
-    Pourquoi : « Quelque chose » est masculin : « paru ».
+17. Quelque chose est [tombée → tombé] de l'étagère.
+    Pourquoi : « Quelque chose » est masculin singulier : « tombé ».

@@ -71,8 +71,8 @@ Niveau : collège.
 8. Raconte-moi tout, avec les [détaux → détails].
    Pourquoi : « Détail » suit la règle générale des noms en -ail : un s.
 
-9. Ces deux montres ont le même prix.
-   Pourquoi : Correct : « prix » se termine par x, il ne change pas.
+9. Ma cousine a remporté deux prix au concours de dessin.
+   Pourquoi : Correct : « prix » se termine par x, il ne change pas au pluriel.
 
 10. Il y a beaucoup de ___ dans le port.
     Choix : bateaus / **bateaux**

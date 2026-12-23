@@ -39,6 +39,7 @@ Niveau : collège.
 
 ## Pour aller plus loin
 
+- **en** remplace aussi un lieu d'où l'on vient (revenir **de** Rome) : Rome ? J'**en** reviens.
 - **s'intéresser à** → je m'**y** intéresse ; **être fier de** → il **en** est fier.
 - **répondre à** une lettre → j'**y** ai répondu ; **répondre à** quelqu'un → je **lui** ai répondu.
 
@@ -62,8 +63,8 @@ Niveau : collège.
 6. Ce film ? Tout le monde [y → en] parle.
    Pourquoi : « Parler de ce film » : « en ».
 
-7. Mon frère ? Je [y → lui] téléphone chaque soir.
-   Pourquoi : Une personne (téléphoner à mon frère) : « lui ».
+7. Mon frère ? [J'y → Je lui] téléphone chaque soir.
+   Pourquoi : Une personne (téléphoner à mon frère) : « je lui téléphone ».
 
 8. Le jardin ? Elle [en → y] travaille tous les jours.
    Pourquoi : Un lieu (travailler dans le jardin) : « y ».

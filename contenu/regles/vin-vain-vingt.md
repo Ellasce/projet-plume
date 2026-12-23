@@ -78,7 +78,7 @@ Niveau : collège.
 9. Mon grand-père garde vingt bouteilles de vin dans sa cave.
    Pourquoi : Correct : « vingt » (20) ; « vin » (la boisson).
 
-10. Les vignerons récoltent le raisin pour faire le ___.
+10. Cette sauce se prépare avec un peu de ___ blanc.
     Choix : **vin** / vain / vingt
     Pourquoi : La boisson : « vin ».
 
@@ -100,9 +100,9 @@ Niveau : collège.
 13. Le lendemain, il [vainc → vint] nous rendre visite.
     Pourquoi : Verbe « venir » au passé simple : « il vint ».
 
-14. Ce n'est pas un ___ mot : il tient toujours ses promesses.
+14. Pour lui, l'amitié n'est pas un ___ mot.
     Choix : **vain** / vin / vingt
-    Pourquoi : Une parole inutile, sans effet : « un vain mot ».
+    Pourquoi : Un mot vide, sans valeur : « un vain mot ».
 
 15. Ils ont bu deux verres de [vain → vin] au repas.
     Pourquoi : La boisson : « vin ».
@@ -110,6 +110,6 @@ Niveau : collège.
 16. Ma tante a cherché en vain la bouteille de vin.
     Pourquoi : Correct : « en vain » (pour rien) ; « vin » (la boisson).
 
-17. Chaque fois, notre équipe ___ ses adversaires.
+17. À la fin du conte, le chevalier ___ le dragon.
     Choix : **vainc** / vint / vain
-    Pourquoi : Verbe « vaincre » au présent : « elle vainc ».
+    Pourquoi : Verbe « vaincre » au présent (il bat le dragon) : « il vainc ».

@@ -93,7 +93,7 @@ Niveau : lycée.
 ## Exercices avancés
 
 12. dissoudre · — · participe passé → dissous
-    Pièges : dissout, dissolu
+    Pièges : dissolu, dissoudu
     Aussi accepté : dissout
     Source : Verbiste
 
@@ -101,7 +101,7 @@ Niveau : lycée.
     Pièges : joindîmes, joignions
     Source : Verbiste
 
-14. Nous [craindions → craignions] l'orage toute la nuit.
+14. Quand nous étions petits, nous [craindions → craignions] l'orage.
     Pourquoi : Devant une voyelle, radical « craign- » : « craignions ».
 
 15. Le sucre s'est dissous dans le café.

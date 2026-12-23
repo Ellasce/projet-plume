@@ -38,22 +38,22 @@ Quand le verbe principal est **au passé**, le verbe qui suit change de temps :
 - Action **antérieure** → **plus-que-parfait** : il a dit qu'il **avait** fini.
 - Action **postérieure** → **conditionnel présent** : il a dit qu'il **viendrait**.
 
-**Le piège** : on entend souvent « il m'a dit qu'il viendra ». À l'écrit, après un verbe au passé, on écrit « qu'il **viendrait** ».
+**Le piège** : on entend souvent « il m'a dit qu'il viendra ». Ce futur n'est possible que si le fait est encore à venir au moment où l'on parle. Dans un récit au passé, on écrit « qu'il **viendrait** », qui convient dans les deux cas.
 
 ## Pour aller plus loin
 
-- Une **vérité générale** reste au présent : le professeur a expliqué que l'eau **bout** à cent degrés.
+- Une **vérité générale** reste d'ordinaire au présent (l'imparfait se rencontre aussi) : le professeur a expliqué que l'eau **bout** à cent degrés.
 - Avec le **subjonctif**, l'usage courant garde le présent : je voulais qu'il **vienne**. L'imparfait du subjonctif (qu'il **vînt**) appartient à la langue littéraire.
 
 ## Exercices essentiels
 
-1. Il m'a dit qu'il [viendra → viendrait] demain.
+1. Il m'avait dit qu'il [viendra → viendrait], mais il a oublié.
    Pourquoi : Verbe principal au passé, action postérieure : conditionnel, « viendrait ».
 
 2. Je pensais que tu [es → étais] malade.
    Pourquoi : Verbe principal au passé, même moment : imparfait, « étais ».
 
-3. Elle a dit qu'elle [a → avait] perdu ses clés.
+3. Ce soir-là, elle a dit qu'elle [a → avait] perdu ses clés.
    Pourquoi : Verbe principal au passé, action antérieure : plus-que-parfait, « avait perdu ».
 
 4. Il croyait que le train [partira → partirait] à midi.
@@ -65,7 +65,7 @@ Quand le verbe principal est **au passé**, le verbe qui suit change de temps :
 6. Nous espérions que vous [pourrez → pourriez] venir.
    Pourquoi : Verbe principal au passé, action postérieure : conditionnel, « pourriez ».
 
-7. On m'a annoncé que la réunion [est → était] annulée.
+7. À mon arrivée, on m'a annoncé que la réunion [est → était] annulée.
    Pourquoi : Verbe principal au passé, même moment : imparfait, « était ».
 
 8. Elle a compris qu'il [est → était] parti sans elle.
@@ -74,7 +74,7 @@ Quand le verbe principal est **au passé**, le verbe qui suit change de temps :
 9. Je sais qu'il viendra et qu'il a déjà réservé son billet.
    Pourquoi : Correct : le verbe principal est au présent, on garde le futur et le passé composé.
 
-10. Il a promis qu'il ___ à l'heure.
+10. Il avait promis qu'il ___ à l'heure, mais il est en retard.
     Choix : sera / **serait**
     Pourquoi : Verbe principal au passé, action postérieure : conditionnel.
 
@@ -82,7 +82,7 @@ Quand le verbe principal est **au passé**, le verbe qui suit change de temps :
     Colonnes : imparfait ou plus-que-parfait | conditionnel
     - Il a dit qu'il (être) fatigué. → imparfait ou plus-que-parfait
     - Il a dit qu'il (venir) demain. → conditionnel
-    - Elle pensait que tu (finir) déjà. → imparfait ou plus-que-parfait
+    - Elle pensait que tu (déjà finir). → imparfait ou plus-que-parfait
     - Je croyais qu'il (pleuvoir) le lendemain. → conditionnel
     - Il savait qu'elle (mentir). → imparfait ou plus-que-parfait
     - Elle a annoncé qu'elle (partir) en mai. → conditionnel
@@ -90,10 +90,11 @@ Quand le verbe principal est **au passé**, le verbe qui suit change de temps :
 
 ## Exercices avancés
 
-12. Le professeur a expliqué que l'eau [bouillait → bout] à cent degrés.
-    Pourquoi : Une vérité générale reste au présent : « bout ».
+12. Le professeur a expliqué que la Terre [tournerait → tourne] autour du Soleil.
+    Pourquoi : C'est une vérité générale, et non un fait à venir : on garde le présent, « tourne ».
+    Aussi accepté : tournait
 
-13. Il a affirmé qu'il [aura → aurait] fini avant midi.
+13. Ce matin-là, il a affirmé qu'il [aura → aurait] fini avant midi.
     Pourquoi : Action postérieure à un passé : conditionnel passé, « aurait fini ».
 
 14. Je me demandais si tu [viendras → viendrais].
@@ -109,8 +110,8 @@ Quand le verbe principal est **au passé**, le verbe qui suit change de temps :
     Choix : sommes arrivés / **étions arrivés**
     Pourquoi : Action antérieure à un passé : plus-que-parfait.
 
-18. On m'a dit que tu [déménages → déménageais] le mois prochain.
-    Pourquoi : Après un verbe au passé, à l'écrit soigné : imparfait (ou conditionnel, « déménagerais »).
+18. Je croyais que tu [déménages → déménageais] le mois prochain.
+    Pourquoi : Après un verbe au passé (« je croyais ») : imparfait (ou conditionnel, « déménagerais »).
     Aussi accepté : déménagerais
 
 19. Il pensait que personne ne le [verra → verrait].

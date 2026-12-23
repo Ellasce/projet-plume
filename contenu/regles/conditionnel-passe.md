@@ -61,8 +61,8 @@ On l'entend comme le futur antérieur (j'**aurai** fini). Passez à **nous** : n
 5. Zut, [j'aurai → j'aurais] dû prendre un parapluie !
    Pourquoi : Un regret : « j'aurais dû ».
 
-6. Si j'avais su, je [serai → serais] venu plus tôt.
-   Pourquoi : Hypothèse non réalisée : « nous serions venus » → « je serais ».
+6. Si le bus était passé, je [serai → serais] arrivé avant vous.
+   Pourquoi : Hypothèse non réalisée : « nous serions arrivés » → « je serais ».
 
 7. Demain à midi, [j'aurais → j'aurai] fini mon rapport.
    Pourquoi : Un fait à venir, certain : futur antérieur (nous aurons fini) → « j'aurai ».
@@ -73,7 +73,7 @@ On l'entend comme le futur antérieur (j'**aurai** fini). Passez à **nous** : n
 9. Tu aurais dû me le dire, j'aurais compris.
    Pourquoi : Correct : un reproche puis une hypothèse non réalisée, au conditionnel passé.
 
-10. À ta place, je ___ refusé.
+10. À ta place, j'___ refusé.
     Choix : aurai / **aurais**
     Pourquoi : Hypothèse (à ta place) : conditionnel passé, « j'aurais refusé ».
 
@@ -89,8 +89,8 @@ On l'entend comme le futur antérieur (j'**aurai** fini). Passez à **nous** : n
 
 ## Exercices avancés
 
-12. J'avoue que [j'aurai → j'aurais] dû relire ma lettre.
-    Pourquoi : Un regret : « j'aurais dû ».
+12. Je crois que [j'aurai → j'aurais] mieux fait de relire ma lettre.
+    Pourquoi : Un regret : « nous aurions mieux fait » → « j'aurais ».
 
 13. [Si j'aurais → Si j'avais] su, je ne serais pas venu.
     Pourquoi : Après « si », on emploie le plus-que-parfait : « si j'avais su ».
@@ -98,8 +98,8 @@ On l'entend comme le futur antérieur (j'**aurai** fini). Passez à **nous** : n
 14. Elle [aurait → serait] partie si elle avait pu.
     Pourquoi : « Partir » se conjugue avec être : « elle serait partie ».
 
-15. Imagine ce que [tu auras → tu aurais] pu manquer !
-    Pourquoi : Une possibilité passée qui ne s'est pas réalisée : « tu aurais pu ».
+15. Sans ton réveil, [tu auras → tu aurais] manqué le train ce matin.
+    Pourquoi : Le train n'a pas été manqué : hypothèse non réalisée, « tu aurais manqué ».
 
 16. Il se [serai → serait] trompé de route.
     Pourquoi : Avec « il », le conditionnel passé s'écrit « il se serait ».

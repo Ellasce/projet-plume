@@ -4,6 +4,12 @@ Identifiant : tout
 Niveau : lycée
 Résumé : Déterminant, pronom ou adverbe : tout ne s'accorde pas toujours.
 
+## En bref
+
+- Avec un **nom** : accord → **tous** les jours, **toute** la nuit, **toutes** les filles.
+- Au sens de **« très, entièrement »** : invariable → ils sont **tout** étonnés.
+- Exception : devant un adjectif **féminin** qui commence par une **consonne** ou un **h aspiré**, accord → elle est **toute** rouge.
+
 ## Fiche
 
 **Tout déterminant ou pronom** s'accorde avec le nom qu'il accompagne ou remplace.
@@ -15,12 +21,14 @@ Résumé : Déterminant, pronom ou adverbe : tout ne s'accorde pas toujours.
 **Exception** : devant un adjectif féminin qui commence par une **consonne** ou un **h aspiré**, l'adverbe s'accorde (pour l'oreille).
 > Elle est toute rouge. Elles sont toutes honteuses.
 
-Devant une voyelle ou un h muet, il reste invariable : elles sont tout heureuses.
+Devant une voyelle ou un h muet, il reste invariable : elle est tout heureuse.
 
 ## Pour aller plus loin
 
 - **Toute autre** solution (= n'importe quelle autre) ≠ une **tout autre** affaire (= complètement différente).
 - De **tous** côtés.
+- « Elles sont **tout** heureuses » (= très heureuses) ≠ « elles sont **toutes** heureuses » (= toutes le sont).
+- Pronom au sens de « toute chose », **tout** reste au singulier : elle a **tout** compris.
 
 ## Exercices essentiels
 
@@ -30,15 +38,15 @@ Devant une voyelle ou un h muet, il reste invariable : elles sont tout heureuses
 2. Elle était [tout → toute] rouge de honte.
    Pourquoi : Adverbe devant un adjectif féminin commençant par une consonne : accord, « toute ».
 
-3. [Toute → Tous] les invités sont arrivés.
+3. [Tout → Tous] les invités sont arrivés.
    Pourquoi : Déterminant accordé avec « les invités » : « tous ».
 
 4. Les filles sont [tout → toutes] fières de leur victoire.
    Pourquoi : Adverbe devant un adjectif féminin commençant par une consonne (f) : « toutes ».
 
-5. Elles sont ___ heureuses de te revoir.
-   Choix : **tout** / toutes
-   Pourquoi : Adverbe devant un h muet : invariable, « tout heureuses ».
+5. Elle est ___ heureuse de te revoir.
+   Choix : **tout** / toute
+   Pourquoi : Adverbe devant un h muet : invariable, « tout heureuse ».
 
 6. Il lit ___ les soirs avant de dormir.
    Choix : tout / **tous**
@@ -66,7 +74,7 @@ Devant une voyelle ou un h muet, il reste invariable : elles sont tout heureuses
 ## Exercices avancés
 
 11. Ils sont tout étonnés de la nouvelle.
-   Pourquoi : Correct : adverbe (= très) devant une voyelle, invariable.
+   Pourquoi : Correct : adverbe (= très), toujours invariable devant un adjectif masculin.
 
 12. Elle est tout aussi compétente que lui.
    Pourquoi : Correct : « tout » modifie l'adverbe « aussi », il est invariable.

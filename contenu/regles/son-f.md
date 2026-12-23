@@ -36,7 +36,7 @@ Le son « **f** » s'écrit de trois façons :
 ## Pour aller plus loin
 
 - **ff** se retrouve dans les verbes : sou**ff**ler, o**ff**rir, e**ff**acer, a**ff**irmer.
-- **ph** au milieu ou en fin de mot : or**ph**elin, para**ph**e, géogra**ph**e.
+- **ph** au milieu ou en fin de mot : or**ph**elin, catastro**ph**e, géogra**ph**e.
 
 ## Exercices essentiels
 
@@ -86,8 +86,8 @@ Le son « **f** » s'écrit de trois façons :
 12. Le juge étudie cette [afaire → affaire].
     Pourquoi : Mot qui commence par « a- » : deux f, « affaire ».
 
-13. Ce petit [orfelin → orphelin] vit chez sa tante.
-    Pourquoi : « Orphelin » s'écrit avec « ph ».
+13. Un gâteau brûlé, ce n'est pas une [catastrofe → catastrophe].
+    Pourquoi : Mot venu du grec : « ph », « catastrophe ».
 
 14. Elle a [souflé → soufflé] les bougies.
     Pourquoi : Verbe « souffler » : deux f.

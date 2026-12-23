@@ -72,7 +72,7 @@ Un **mot de liaison** relie deux idées et dit **quel lien** les unit :
    Choix : **mais** / car / donc
    Pourquoi : Deux idées qui s'opposent : « mais ».
 
-9. Il neigeait ; pourtant, nous sommes sortis, car le soleil brillait.
+9. Il faisait froid ; pourtant, nous sommes sortis, car le soleil brillait.
    Pourquoi : Correct : « pourtant » (opposition) ; « car » (cause).
 
 10. Tu as bien travaillé ; ___, tu peux aller jouer.
