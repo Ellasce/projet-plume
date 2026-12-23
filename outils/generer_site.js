@@ -18,6 +18,7 @@
 const fs = require("fs");
 const path = require("path");
 const vm = require("vm");
+const crypto = require("crypto");
 
 const racine = path.join(__dirname, "..");
 const sortie = path.join(racine, "publication");
@@ -46,7 +47,19 @@ Object.entries(STRUCTURE.liens || {}).forEach(([a, autres]) => autres.forEach((b
 const gabarit = lire("gabarit.html");
 const pages = []; // { chemin, indexable }
 
+// Les navigateurs gardent les styles et les scripts plusieurs heures. Leur adresse porte donc une
+// empreinte de leur contenu (« /js/app.js?v=1a2b3c4d ») : modifiés, ils sont rechargés tout de suite.
+const empreintes = {};
+function avecEmpreintes(html) {
+  return html.replace(/(<script src|<link rel="stylesheet" href)="(\/[^"?]+)"/g, (_, debut, adresse) => {
+    empreintes[adresse] = empreintes[adresse]
+      || crypto.createHash("sha256").update(fs.readFileSync(path.join(racine, adresse))).digest("hex").slice(0, 8);
+    return debut + '="' + adresse + "?v=" + empreintes[adresse] + '"';
+  });
+}
+
 function ecrire(fichier, contenu) {
+  if (fichier.endsWith(".html")) contenu = avecEmpreintes(contenu);
   const cible = path.join(sortie, fichier);
   fs.mkdirSync(path.dirname(cible), { recursive: true });
   fs.writeFileSync(cible, contenu);

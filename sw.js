@@ -1,6 +1,6 @@
 /* Projet Plume — mode hors ligne (GPL-3.0-or-later).
  * Changez VERSION à chaque mise à jour pour rafraîchir le cache. */
-var VERSION = "plume-v23";
+var VERSION = "plume-v24";
 var FICHIERS = [
   "/",
   "/css/style.css",
@@ -16,7 +16,10 @@ var FICHIERS = [
 ];
 
 self.addEventListener("install", function (e) {
-  e.waitUntil(caches.open(VERSION).then(function (c) { return c.addAll(FICHIERS); }));
+  e.waitUntil(caches.open(VERSION).then(function (c) { 
+    // « reload » : toujours la version du site, jamais une copie gardée par le navigateur.
+    return c.addAll(FICHIERS.map(function (f) { return new Request(f, { cache: "reload" }); }));
+  }));
   self.skipWaiting();
 });
 
@@ -36,11 +39,12 @@ self.addEventListener("fetch", function (e) {
     fetch(e.request).then(function (rep) {
       if (rep.ok && new URL(e.request.url).origin === location.origin) {
         var copie = rep.clone();
-        caches.open(VERSION).then(function (c) { c.put(e.request, copie); });
+        caches.open(VERSION).then(function (c) { c.put(new URL(e.request.url).pathname, copie); });
       }
       return rep;
     }).catch(function () {
-      return caches.match(e.request).then(function (r) {
+      // ignoreSearch : les scripts sont demandés avec une empreinte (« ?v=… »), mais rangés sans.
+      return caches.match(e.request, { ignoreSearch: true }).then(function (r) {
         return r || (e.request.mode === "navigate" ? caches.match("/") : undefined);
       });
     })
