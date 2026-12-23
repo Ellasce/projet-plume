@@ -18,6 +18,12 @@ Cas particuliers et pièges
 À éviter dans les exercices : « leur fils » (le nom ne montre pas son nombre).
 Niveau : collège.
 
+## Cartes
+
+- leur | devant un verbe, « lui » | Je **leur** parle.
+- leur | devant un nom singulier | **Leur** maison.
+- leurs | devant un nom pluriel | **Leurs** enfants.
+
 ## En bref
 
 - Devant un **verbe**, **leur** ne prend **jamais de s** : je **leur** parle. On peut dire **lui**.

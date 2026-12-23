@@ -21,6 +21,11 @@ Cas particuliers et pièges
 Hors sujet : ce / se / c'est / s'est (autre règle).
 Niveau : lycée.
 
+## Cartes
+
+- c'est | devant un singulier | **C'est** mon frère.
+- ce sont | devant un pluriel | **Ce sont** mes frères.
+
 ## En bref
 
 - Devant un **singulier** : **c'est** mon ami.

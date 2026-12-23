@@ -23,6 +23,11 @@ Hors sujet (autres règles) : « as » (tu as), « ah ! », « à » / « où »
 Niveau : collège (mais erreur encore fréquente chez les adultes).
 Couverture : chaque cas a au moins 2 exercices ; ~15 % de phrases correctes.
 
+## Cartes
+
+- a | verbe avoir | Il **a** faim.
+- à | préposition | Il va **à** Paris.
+
 ## Fiche
 
 - **a** (sans accent) est le verbe **avoir** : il a faim, elle a mangé.

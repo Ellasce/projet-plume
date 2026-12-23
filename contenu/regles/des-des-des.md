@@ -17,6 +17,12 @@ Cas particuliers et pièges
   6. Au singulier, le nom s'écrit « dé » (un dé à coudre).
 Niveau : collège.
 
+## Cartes
+
+- des | article | **Des** pommes.
+- dès | à partir de | **Dès** demain.
+- dés | pluriel de « dé » | Lancer les **dés**.
+
 ## En bref
 
 - **des** : article, devant un nom au pluriel : **des** pommes, le bruit **des** voitures ;

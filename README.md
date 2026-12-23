@@ -57,14 +57,15 @@ Cinq onglets. Ils sont en haut de la page sur ordinateur, en bas de l'écran sur
 | Onglet | Contenu |
 |---|---|
 | 🏠 **Accueil** | Bouton « Continuer » (prochaine règle du parcours choisi), révisions du jour, série de jours, test de positionnement, et quatre parcours au choix : **Collège**, **Lycée**, **Supérieur**, ou **Mon parcours**, construit d'après le test (les règles des sous-thèmes où il a révélé une erreur) ; bilan de fin de parcours |
-| 📚 **Cours** | Les thèmes (Homophones, Accords, Conjugaison, Bien écrire), puis leurs sous-thèmes et leurs règles avec la progression. On peut s'entraîner sur une règle, une sous-catégorie ou un thème entier. |
-| 📖 **Règles** | Toutes les fiches à consulter **sans exercices** : sommaire, recherche dans le texte des fiches, règles précédente et suivante, règles liées |
+| 📚 **Cours** | Six thèmes repliables (Homophones, Accords, Conjugaison, Orthographe d'usage, Grammaire, Bien écrire), avec toutes les règles et la progression. Chaque fiche a son bouton d'entraînement ; on peut aussi s'entraîner sur un sous-thème ou un thème entier. |
+| ℹ️ **Le projet** | Présentation du projet, données, licences, contact |
 | 🔁 **Réviser** | Révisions dues, « Mes erreurs » (exercices ratés à refaire), dictée, entraînement mélangé par thème |
-| 📊 **Progrès** | Progression par thème et sous-thème, test de positionnement, sauvegarde (export, import, remise à zéro), page « À propos » |
+| 📊 **Progrès** | Progression par thème et sous-thème, test de positionnement, sauvegarde (export, import, remise à zéro) |
 
 Partout :
-- un **filtre de niveau** (Tous, Lycée, Supérieur) ;
-- une **recherche** qui ignore les accents et les majuscules ;
+- un **filtre de niveau** (Tous, Collège, Lycée, Supérieur) ;
+- une **recherche** classée par pertinence, qui accepte les accents oubliés et les petites fautes de frappe ;
+- un **affichage clair ou sombre**, au choix ;
 - un **fil d'Ariane** ;
 - une **adresse propre à chaque page** (par exemple `/cours/accords` ou `/regles/tout`), ce qui permet d'utiliser le bouton Retour et de partager un lien.
 
@@ -88,7 +89,7 @@ S'y ajoutent les **choix multiples** rédigés à la main et les exercices de **
 - **Fiche par règle**, consultable avant l'exercice et depuis la correction.
 - **Répétition espacée** : chaque exercice a une « boîte » (0 à 6). Une bonne réponse le fait monter d'une boîte et l'espace davantage (1, 3, 7, 14, 30, 60 jours). Une erreur le renvoie à zéro : il revient plus loin dans la même session, présenté autrement.
 - **Règle acquise** quand le socle essentiel (8 à 12 exercices) a été réussi deux fois de suite ; les exercices avancés se font ensuite depuis la fiche (« Aller plus loin »).
-- **Test de positionnement** : 15 questions au plus, une par sous-thème (règle tirée au hasard), pour ne pas refaire ce qu'on sait déjà. Chaque règle réussie est marquée « Validée au test ».
+- **Test de positionnement** : 15 questions au plus, une par sous-thème (règle tirée au hasard), pour ne pas refaire ce qu'on sait déjà. Les questions sont de formes variées. Chaque règle réussie sort du parcours, puis une question de confirmation revient quelques jours plus tard.
 - **Dictée** : 6 phrases des règles du parcours, lues à voix haute par la synthèse vocale du navigateur (aucun service extérieur). La saisie est comparée mot à mot, sans tenir compte des majuscules ni de la ponctuation, et les mots fautifs sont signalés.
 - **Bilan de fin de parcours** : 20 questions tirées dans tout le parcours (de préférence parmi les exercices avancés), avec le résultat par thème et les règles à reprendre.
 - **Clavier** : `1`, `2`, `3` pour les choix ; `A` pour « Aucune faute » ; `Entrée` pour valider et continuer.

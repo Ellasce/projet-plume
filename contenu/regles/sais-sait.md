@@ -17,6 +17,13 @@ Cas particuliers et pièges
   5. « je ne sais pas », « je ne sais quoi », « on ne sait jamais ».
 Niveau : collège.
 
+## Cartes
+
+- sais | savoir : je, tu | Tu **sais** nager.
+- sait | savoir : il, elle, on | Elle **sait** nager.
+- c'est | cela est | **C'est** facile.
+- s'est | se + est | Il **s'est** levé.
+
 ## En bref
 
 - **sais** et **sait** sont le verbe **savoir** : je **sais**, tu **sais**, il **sait**. On peut dire **savait**.

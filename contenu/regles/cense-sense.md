@@ -17,6 +17,11 @@ Cas particuliers et pièges
   5. sensé vient de « sens » (bon sens) ; censé vient du latin censere (estimer).
 Niveau : supérieur.
 
+## Cartes
+
+- censé | supposé | Il est **censé** venir.
+- sensé | plein de bon sens | Un choix **sensé**.
+
 ## En bref
 
 - **censé** = **supposé**, suivi d'un verbe : il est **censé** venir → il est **supposé** venir.

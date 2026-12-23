@@ -17,6 +17,11 @@ Cas particuliers et pièges
   6. « plutôt » pour corriger ce qu'on vient de dire (ou plutôt…).
 Niveau : lycée.
 
+## Cartes
+
+- plutôt | de préférence | **Plutôt** un thé.
+- plus tôt | contraire de « plus tard » | Viens **plus tôt**.
+
 ## En bref
 
 - **plus tôt** (deux mots) est le contraire de **plus tard** : il est arrivé **plus tôt**.

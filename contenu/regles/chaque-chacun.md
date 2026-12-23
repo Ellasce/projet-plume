@@ -18,6 +18,11 @@ Cas particuliers et pièges
 Hors sujet : « chacun son / leur » après un sujet pluriel (deux usages admis).
 Niveau : collège.
 
+## Cartes
+
+- chaque | devant un nom | **Chaque** élève.
+- chacun | sans nom derrière | **Chacun** son tour.
+
 ## En bref
 
 - **chaque** est suivi d'un **nom** : **chaque** élève, **chaque** jour.

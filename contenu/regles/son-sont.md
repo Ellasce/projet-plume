@@ -17,6 +17,11 @@ Cas particuliers et pièges
   6. Question avec inversion : « où sont », « sont-ils ».
 Niveau : collège.
 
+## Cartes
+
+- son | possessif, comme « mon » | Il range **son** sac.
+- sont | verbe être | Les sacs **sont** lourds.
+
 ## En bref
 
 - **son** indique à qui est la chose : son vélo (le sien). On peut dire **mon**.

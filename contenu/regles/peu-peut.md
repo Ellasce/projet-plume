@@ -16,6 +16,12 @@ Cas particuliers et pièges
   5. « peut-être » (adverbe, avec trait d'union = sans doute) / « peut être » (verbe pouvoir + être).
 Niveau : collège.
 
+## Cartes
+
+- peu | pas beaucoup | Un **peu** de sel.
+- peut | pouvoir : il, elle, on | Il **peut** venir.
+- peux | pouvoir : je, tu | Tu **peux** venir.
+
 ## En bref
 
 - **peut** est le verbe **pouvoir** : il **peut** venir. On peut dire **pouvait**.

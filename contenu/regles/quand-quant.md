@@ -18,6 +18,12 @@ Cas particuliers et pièges
 Hors sujet : « camp », « Caen ».
 Niveau : lycée.
 
+## Cartes
+
+- quand | le temps, « lorsque » | **Quand** il pleut.
+- quant | suivi de « à », « au », « aux » | **Quant** à moi.
+- qu'en | que + en | Ce **qu'en** dit Léa.
+
 ## En bref
 
 - **quand** indique le temps. On peut dire **lorsque** : **quand** il pleut.

@@ -26,7 +26,9 @@
   <link rel="icon" href="/img/icone-96.png" type="image/png" sizes="96x96">
   <link rel="icon" href="/img/icone.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="preload" href="/polices/literata-600.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/theme.js"></script>
 </head>
 <body>
   <header class="barre">
@@ -37,11 +39,11 @@
     <nav id="onglets" class="onglets" aria-label="Navigation principale">
       <a href="/">Accueil</a>
       <a href="/cours">Cours</a>
-      <a href="/regles">Règles</a>
       <a href="/reviser">Réviser</a>
       <a href="/progres">Progrès</a>
       <a href="/projet">Le projet</a>
     </nav>
+    <button id="theme" class="bouton-theme" type="button" hidden></button>
     <span id="serie" class="serie" title="Jours d'entraînement consécutifs"></span>
   </header>
 

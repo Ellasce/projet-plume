@@ -4,6 +4,15 @@ Identifiant : ce-se-ces-ses
 Niveau : collège
 Résumé : Six mots qui se prononcent presque pareil.
 
+## Cartes
+
+- ce | pour montrer | **Ce** livre.
+- se | devant un verbe | Il **se** lave.
+- ces | pluriel de « ce » | **Ces** livres-là.
+- ses | possessif, les siens | **Ses** livres.
+- c'est | cela est | **C'est** vrai.
+- s'est | se + est | Il **s'est** trompé.
+
 ## Fiche
 
 - **ce** : déterminant démonstratif devant un nom (ce livre) ou pronom (ce que tu dis).

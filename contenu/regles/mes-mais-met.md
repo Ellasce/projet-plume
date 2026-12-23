@@ -20,6 +20,13 @@ Cas particuliers et pièges
 Hors sujet : maïs (la plante).
 Niveau : collège.
 
+## Cartes
+
+- mes | possessif, comme « tes » | **Mes** clés.
+- mais | opposition | Petit, **mais** rapide.
+- met | mettre : il, elle, on | Il **met** son manteau.
+- mets | mettre : je, tu | Je **mets** la table.
+
 ## En bref
 
 - **mes** = les miens, les miennes : **mes** clés → **tes** clés.

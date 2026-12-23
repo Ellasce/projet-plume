@@ -18,6 +18,11 @@ Cas particuliers et pièges
 Hors sujet : « août », « houx ».
 Niveau : collège.
 
+## Cartes
+
+- ou | un choix, « ou bien » | Fromage **ou** dessert ?
+- où | un lieu, un moment | **Où** vas-tu ?
+
 ## En bref
 
 - **ou** (sans accent) propose un choix : fromage **ou** dessert. On peut dire **ou bien**.

@@ -2,7 +2,10 @@
 """
 Projet Plume — reporte les décisions de la page Relecture dans les fichiers des règles.
 
-    python -I outils/appliquer_relectures.py relectures-AAAA-M-J.json
+    python -I outils/appliquer_relectures.py [relectures-AAAA-M-J.json]
+
+Sans fichier indiqué, prend le plus récent « relectures-*.json » du dossier
+Téléchargements (c'est ce que fait « Appliquer mes relectures.bat »).
 
 Pour chaque exercice relu (identifiant « règle.numéro ») :
   - ✔ Valider    → un ✔ est placé juste après le numéro : « 12. ✔ La phrase… »
@@ -11,6 +14,7 @@ Pour chaque exercice relu (identifiant « règle.numéro ») :
 Un exercice validé perd son ancien commentaire. Le script relance ensuite
 outils/construire.py pour mettre l'application à jour.
 """
+import glob
 import json
 import os
 import re
@@ -44,19 +48,39 @@ def appliquer(lignes, num, statut, commentaire):
 
 
 def main():
-    if len(sys.argv) != 2:
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
+    if len(sys.argv) > 2:
         sys.exit(__doc__)
-    donnees = json.load(open(sys.argv[1], encoding="utf-8"))
+    if len(sys.argv) == 2:
+        fichier = sys.argv[1]
+    else:
+        trouves = glob.glob(os.path.join(os.path.expanduser("~"), "Downloads", "relectures-*.json"))
+        if not trouves:
+            sys.exit("Aucun fichier « relectures-….json » dans Téléchargements.\n"
+                     "Ouvrez la page Relecture du site et cliquez sur « Exporter mes relectures ».")
+        fichier = max(trouves, key=os.path.getmtime)
+        with open(fichier, encoding="utf-8") as f:
+            nombre = len(json.load(f).get("relectures", {}))
+        print("Fichier trouvé :", os.path.basename(fichier), "(%d décision(s))" % nombre)
+        try:
+            reponse = input("Reporter ces décisions dans le projet ? Tapez o puis Entrée : ")
+        except EOFError:
+            reponse = ""
+        if reponse.strip().lower() not in ("o", "oui"):
+            sys.exit("Rien n'a été changé.")
+    print("Fichier utilisé :", fichier, "\n")
+    with open(fichier, encoding="utf-8") as f:
+        donnees = json.load(f)
     relectures = donnees.get("relectures", donnees)
     par_fichier = {}
     for ident, d in relectures.items():
         regle, _, num = ident.rpartition(".")
-        if not regle or not num.isdigit():
+        if not re.fullmatch(r"[a-z0-9-]+", regle) or not re.fullmatch(r"[0-9]+", num):
             print("ignoré (identifiant invalide) :", ident)
             continue
         par_fichier.setdefault(regle, []).append((int(num), d.get("statut", ""), d.get("commentaire", "")))
 
-    sys.stdout.reconfigure(encoding="utf-8")
     total = 0
     for regle, decisions in sorted(par_fichier.items()):
         chemin = os.path.join(RACINE, "contenu", "regles", regle + ".md")

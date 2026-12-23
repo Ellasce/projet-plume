@@ -4,6 +4,12 @@ Identifiant : infinitif-participe
 Niveau : collège
 Résumé : Manger, mangé ou mangez ? Le test du verbe « prendre ».
 
+## Cartes
+
+- -er | on entendrait « prendre » | Il faut chant**er**.
+- -é | on entendrait « pris » | Il a chant**é**.
+- -ez | avec « vous » | Vous chant**ez**.
+
 ## Fiche
 
 Les verbes en **-er** se prononcent pareil à l'infinitif (**-er**), au participe passé (**-é**) et à la 2e personne du pluriel (**-ez**).

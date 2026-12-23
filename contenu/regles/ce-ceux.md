@@ -21,6 +21,11 @@ Cas particuliers et pièges
 Hors sujet : ce / se (règle « ce, se, ces, ses »).
 Niveau : collège.
 
+## Cartes
+
+- ce | devant un nom, ou « la chose » | **Ce** livre.
+- ceux | pluriel de « celui » | **Ceux** qui ont fini.
+
 ## En bref
 
 - **ceux** remplace des noms au **pluriel** : **ceux** qui sont venus → **celui** qui est venu.

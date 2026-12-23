@@ -19,6 +19,11 @@ Cas particuliers et pièges
      « par ce que » ne peut pas se construire sans complément.
 Niveau : lycée.
 
+## Cartes
+
+- parce que | la cause, « car » | **Parce qu'**il pleut.
+- par ce que | par la chose que | Étonné **par ce que** tu dis.
+
 ## En bref
 
 - **parce que** donne une **cause** : je reste **parce que** je suis malade → **car** je suis malade.

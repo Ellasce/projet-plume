@@ -19,6 +19,13 @@ Cas particuliers et pièges
      n'ont pas de participe à accorder.
 Niveau : collège.
 
+## Cartes
+
+- ma | devant un nom | **Ma** veste.
+- m'a | me + a (avoir) | Il **m'a** aidé.
+- mon | devant un nom | **Mon** bureau.
+- m'ont | me + ont (avoir) | Ils **m'ont** aidé.
+
 ## En bref
 
 - **ma, ta, mon, ton** sont devant un **nom** : **ma** veste, **ton** sac.

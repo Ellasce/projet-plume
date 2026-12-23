@@ -18,6 +18,15 @@ Cas particuliers et pièges
   6. Locutions : bien sûr, à coup sûr.
 Niveau : lycée.
 
+## Cartes
+
+- du | de + le | **Du** pain.
+- dû | participe de « devoir » | Il a **dû** partir.
+- sur | au-dessus de | **Sur** la table.
+- sûr | certain | J'en suis **sûr**.
+- mur | la paroi | Un **mur** blanc.
+- mûr | prêt à être cueilli | Un fruit **mûr**.
+
 ## En bref
 
 - **dû** (avec accent) vient du verbe **devoir** : j'ai **dû** partir. Sinon, **du** : **du** pain.

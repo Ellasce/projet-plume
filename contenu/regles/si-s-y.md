@@ -21,6 +21,12 @@ Cas particuliers et pièges
 Hors sujet : scie (l'outil), six.
 Niveau : collège.
 
+## Cartes
+
+- si | condition ou intensité | **Si** tu viens.
+- s'y | se + y, devant un verbe | Elle **s'y** rend.
+- ci | ici, avec un trait d'union | Celui-**ci**.
+
 ## En bref
 
 - **s'y** = **se + y**, devant un verbe : il **s'y** rend → je **m'y** rends.

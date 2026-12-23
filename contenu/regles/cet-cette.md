@@ -19,6 +19,12 @@ Cas particuliers et pièges
 Hors sujet : ces / ses (règle « ce, se, ces, ses »).
 Niveau : collège.
 
+## Cartes
+
+- ce | masculin + consonne | **Ce** garçon.
+- cet | masculin + voyelle ou h muet | **Cet** arbre.
+- cette | féminin | **Cette** idée.
+
 ## En bref
 
 - **cet** et **cette** se prononcent pareil : regardez le **genre** du nom.

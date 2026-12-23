@@ -24,7 +24,7 @@ window.PLUME_STRUCTURE = {
     {
       id: "homophones",
       titre: "Homophones",
-      icone: "🎧",
+      icone: '<path d="M7 9a5 5 0 0 1 10 0c0 3-2.2 4-3.2 5.7-.8 1.4-.6 4.3-3.3 4.3A2.6 2.6 0 0 1 8 17.5"/><path d="M10 9.5a2 2 0 0 1 4 0c0 1.5-1.6 1.8-1.8 3.2"/>',
       description: "Des mots qui se prononcent pareil mais ne s'écrivent pas pareil.",
       sous: [
         { id: "homophones-classiques", titre: "Les classiques",
@@ -36,7 +36,7 @@ window.PLUME_STRUCTURE = {
     {
       id: "accords",
       titre: "Accords",
-      icone: "🔗",
+      icone: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3A4 4 0 0 0 13 5.3l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
       description: "Accorder le participe passé, le verbe et les mots variables.",
       sous: [
         { id: "accords-base", titre: "Les bases",
@@ -50,7 +50,7 @@ window.PLUME_STRUCTURE = {
     {
       id: "conjugaison",
       titre: "Conjugaison",
-      icone: "⏱️",
+      icone: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.2 2"/>',
       description: "Les trois groupes, les formes des verbes et le choix du mode.",
       sous: [
         { id: "bases-conjugaison", titre: "Les bases : les trois groupes",
@@ -66,7 +66,7 @@ window.PLUME_STRUCTURE = {
     {
       id: "orthographe-usage",
       titre: "Orthographe d'usage",
-      icone: "🔤",
+      icone: '<path d="M5 20 11 7h2l6 13"/><path d="M7.4 15h9.2"/><path d="m11.5 4 2.5-1.5"/>',
       description: "L'orthographe des mots eux-mêmes : lettres doubles, accents, terminaisons.",
       sous: [
         { id: "lettres", titre: "Lettres et accents",
@@ -80,7 +80,7 @@ window.PLUME_STRUCTURE = {
     {
       id: "grammaire",
       titre: "Grammaire",
-      icone: "🧩",
+      icone: '<rect x="9" y="3.5" width="6" height="4.5" rx="1"/><rect x="3" y="16" width="6" height="4.5" rx="1"/><rect x="15" y="16" width="6" height="4.5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/>',
       description: "Comprendre la phrase pour bien écrire : sujet, compléments, pronoms.",
       sous: [
         { id: "fonctions", titre: "Les compléments",
@@ -94,7 +94,7 @@ window.PLUME_STRUCTURE = {
     {
       id: "bien-ecrire",
       titre: "Bien écrire",
-      icone: "✒️",
+      icone: '<path d="M20 4C13 4 8 8 6.5 15L5 20"/><path d="M6.5 15H12c4.5-.8 7.5-5 8-11"/><path d="M10 11h5"/>',
       description: "Les tournures fautives et les mots qu'on confond.",
       sous: [
         { id: "usage", titre: "Usage et vocabulaire",
@@ -248,5 +248,44 @@ window.PLUME_STRUCTURE = {
     "quel-quelle-qu-elle": ["quelque-quel-que"],
     "participe-present-adjectif": ["paronymes"],
     "constructions-fautives": ["paronymes"]
+  },
+
+  // Règles les plus courantes, proposées en premier sur la page Relecture.
+  relecturePriorite: ["a-a", "et-est", "on-ont", "son-sont", "ou-ou", "la-la", "leur-leurs", "peu-peut", "ca-sa", "ce-se-ces-ses",
+    "mes-mais-met", "sais-sait", "quand-quant", "quel-quelle-qu-elle", "e-er-ez-ait", "infinitif-participe", "accord-sujet-verbe",
+    "accord-gn", "pp-etre-avoir", "tu-s"],
+
+  // Mots tapés dans la recherche qui ne figurent pas dans le titre ni le résumé
+  // de la règle (fautes courantes comprises). Expressions séparées par « ; ».
+  motsCles: {
+    "a-a": "accent sur le a",
+    "e-er-ez-ait": "er ou é ; é ou er ; ez ou er ; terminaison en é",
+    "infinitif-participe": "er ou é ; é ou er",
+    "peu-peut": "peut-être ; peut être ; un petit peu",
+    "trait-union": "tiret ; peut être ; c'est à dire",
+    "ce-se-ces-ses": "c'est ou s'est ; ces ou ses ; ce ou se",
+    "ca-sa": "cédille",
+    "son-s": "cédille",
+    "accent-circonflexe": "chapeau ; tâche ou tache",
+    "elision": "apostrophe",
+    "barbarismes": "comme même ; croivent ; pécunier",
+    "constructions-fautives": "aller au coiffeur ; pallier à ; se rappeler de ; au jour d'aujourd'hui",
+    "mots-invariables": "aujourd'hui",
+    "mots-difficiles": "connexion ; dilemme ; langage ; parmi ; malgré ; accueil",
+    "conditionnel-passe": "si j'aurais ; j'aurais su",
+    "modes-conjonctions": "après que ; bien que ; avant que ; pour que",
+    "quoique": "bien que ; quelle que soit",
+    "quelque-quel-que": "quelle que soit ; quel que soit ; quelque soit",
+    "voir-voire": "voire même",
+    "interrogation-indirecte": "est-ce que",
+    "participes-invariables": "ci-joint ; ci-jointe ; pièce jointe",
+    "ecrits-pro": "courriel ; mail ; lettre ; cordialement ; veuillez agréer",
+    "vingt-cent-mille": "chiffres ; quatre-vingts ; nombres en lettres",
+    "pp-etre-avoir": "accord du participe passé ; auxiliaire",
+    "pp-pronominaux": "accord du participe passé ; s'est ; se sont",
+    "pp-cod-avant": "accord du participe passé ; complément d'objet direct",
+    "cod-coi": "complément d'objet direct ; complément d'objet indirect",
+    "pc-auxiliaire": "passé composé",
+    "prepositions": "en vélo ; à vélo"
   }
 };

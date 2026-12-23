@@ -24,6 +24,7 @@
   var REGLES = [];          // liste à plat, dans l'ordre du parcours
   var REGLE_PAR_ID = {};
   var TAILLE_TEST = 15; // nombre maximal de questions du test de positionnement
+  var TAILLE_APERCU = 6; // règles du parcours montrées sur l'accueil
   var TAILLE_DICTEE = 6; // phrases par dictée
   var TAILLE_BILAN = 20; // questions du bilan de fin de parcours
   var EXO_PAR_ID = {};
@@ -49,6 +50,7 @@
   STRUCTURE.niveaux.forEach(function (n) { NIVEAU_PAR_ID[n.id] = n; });
   CATEGORIES.forEach(function (cat) {
     CAT_PAR_ID[cat.id] = cat;
+    cat.icone = icone(cat.icone);
     cat.sous.forEach(function (sous) {
       SOUS_PAR_ID[sous.id] = sous;
       sous.categorie = cat;
@@ -168,6 +170,14 @@
     }
     s.du = Date.now() + INTERVALLES[s.boite] * JOUR;
     etat.exos[exo.id] = s;
+    // Règle réussie au test, à confirmer aujourd'hui : juste, elle est validée ; faux, elle revient dans le parcours.
+    if (aConfirmer(exo.regle)) {
+      if (juste) etat.regles[exo.regle.id].confirme = true;
+      else {
+        delete etat.regles[exo.regle.id];
+        if (etat.test && etat.test.rates && etat.test.rates.indexOf(exo.regle.id) === -1) etat.test.rates.push(exo.regle.id);
+      }
+    }
     etat.derniere = { regle: exo.regle.id, date: Date.now() };
     majSerie();
     sauver();
@@ -212,6 +222,19 @@
       total += Math.min(suiviExo(exo.id).boite, BOITE_MAITRISE) / BOITE_MAITRISE;
     });
     return total / exos.length;
+  }
+  // Une seule bonne réponse au test ne prouve pas grand-chose : quelques jours plus tard,
+  // une question de confirmation est glissée dans les révisions.
+  function aConfirmer(regle) {
+    var t = etat.regles[regle.id];
+    return !!(t && t.test && !t.confirme && (t.du || 0) <= Date.now());
+  }
+  function confirmationsDues(saufRegleId) {
+    return REGLES.filter(function (r) { return r.id !== saufRegleId && aConfirmer(r) && statut(r) === "test"; }).map(function (r) {
+      return essentiels(r).filter(function (e) {
+        return e.t !== "tri" && !sansFaute(e) && e.id !== etat.regles[r.id].exo && suiviExo(e.id).boite === 0;
+      })[0];
+    }).filter(Boolean);
   }
   function maitrise(regle) { return maitriseDe(essentiels(regle)); }
   function maitriseAvancee(regle) { return maitriseDe(avances(regle)); }
@@ -268,7 +291,8 @@
         var exo = EXO_PAR_ID[id];
         return exo && exo.regle.id !== saufRegleId && s.boite > 0 && s.du <= maintenant;
       })
-      .map(function (id) { return EXO_PAR_ID[id]; });
+      .map(function (id) { return EXO_PAR_ID[id]; })
+      .concat(confirmationsDues(saufRegleId));
   }
 
   /* ---------- Utilitaires ---------- */
@@ -281,7 +305,7 @@
   }
 
   // esc() et rendreFiche() sont dans js/fiche.js (partagés avec outils/generer_site.js).
-  var esc = window.PlumeFiche.esc, rendreFiche = window.PlumeFiche.rendreFiche;
+  var esc = window.PlumeFiche.esc, rendreFiche = window.PlumeFiche.rendreFiche, rendreFicheVisuelle = window.PlumeFiche.rendreFicheVisuelle;
 
   // Découpe une phrase « faute » en mots cliquables.
   // {fautif>correct} marque la faute ; sans accolades, la phrase est correcte.
@@ -335,8 +359,6 @@
       icone: icone('<path d="M3.5 10.5 12 3.5l8.5 7"/><path d="M5.5 9v11h4.5v-6h4v6h4.5V9"/>') },
     { id: "cours", href: "/cours", titre: "Cours",
       icone: icone('<path d="M2.5 5.5h6a3.5 3.5 0 0 1 3.5 3.5v11a2.5 2.5 0 0 0-2.5-2.5h-7z"/><path d="M21.5 5.5h-6A3.5 3.5 0 0 0 12 9v11a2.5 2.5 0 0 1 2.5-2.5h7z"/>') },
-    { id: "regles", href: "/regles", titre: "Règles",
-      icone: icone('<path d="M6 2.5h8.5l4 4v15H6z"/><path d="M14 2.5V7h4.5"/><path d="M9 12h6.5M9 15.5h6.5M9 8.5h2.5"/>') },
     { id: "reviser", href: "/reviser", titre: "Réviser",
       icone: icone('<path d="M20 11.5A8 8 0 0 0 6 6.3L4 8.5"/><path d="M4 3.5v5h5"/><path d="M4 12.5a8 8 0 0 0 14 5.2l2-2.2"/><path d="M20 20.5v-5h-5"/>') },
     { id: "progres", href: "/progres", titre: "Progrès",
@@ -344,6 +366,29 @@
     { id: "projet", href: "/projet", titre: "Le projet",
       icone: icone('<circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><path d="M12 7.5h.01"/>') }
   ];
+
+  var ICONE_SERIE = icone('<path d="M12 3c.5 3.5 5.5 5.5 5.5 11a5.5 5.5 0 0 1-11 0c0-2 1-3.5 2-4.5.3 1.3 1 2 1.8 2.3C10 9 10.3 5.500 12 3z"/>');
+
+  /* --- Thème clair ou sombre (sans choix : celui de l'appareil) --- */
+  function estSombre() {
+    var t = document.documentElement.getAttribute("data-theme");
+    return t ? t === "dark" : !!(window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  }
+  function majBoutonTheme() {
+    var b = document.getElementById("theme"), sombre = estSombre();
+    if (!b) return;
+    b.hidden = false;
+    b.innerHTML = icone(sombre ? '<circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.600l1.400 1.400M17 17l1.400 1.400M18.400 5.600 17 7M7 17l-1.400 1.400"/>'
+      : '<path d="M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/>');
+    b.setAttribute("aria-label", sombre ? "Passer en affichage clair" : "Passer en affichage sombre");
+    b.title = b.getAttribute("aria-label");
+  }
+  function changerTheme() {
+    var t = estSombre() ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", t);
+    try { localStorage.setItem("plume.theme", t); } catch (e) { /* le choix vaudra pour cette visite */ }
+    majBoutonTheme();
+  }
 
   function majOnglets(actif) {
     var nav = document.getElementById("onglets");
@@ -360,7 +405,7 @@
     document.body.classList.toggle("en-session", onglet === null);
     majOnglets(onglet);
     var s = serieActuelle();
-    document.getElementById("serie").textContent = s > 0 ? "🔥 " + s + " j" : "";
+    document.getElementById("serie").innerHTML = s > 0 ? ICONE_SERIE + " " + s + " j" : "";
     var h1 = app.querySelector("h1");
     var t = h1 ? h1.textContent.trim() : "";
     document.title = onglet === "accueil" || !t ? PAGES.accueil.titre : t + (/Plume/.test(t) ? "" : " — La Plume de Diderot");
@@ -386,6 +431,17 @@
     "en-cours": "En cours",
     "nouvelle": "Nouvelle"
   };
+
+  function libelleStatut(r) {
+    var st = statut(r);
+    return st === "test" && !etat.regles[r.id].confirme ? "Réussie au test, à confirmer" : LIBELLES[st];
+  }
+  // Mention « relue » : seulement d'après les ✔ posés par un relecteur humain dans les fichiers.
+  function etiquetteRelue(r) {
+    var valide = function (e) { return e.statut === "valide"; };
+    if (!essentiels(r).every(valide)) return "";
+    return '<span class="tag relue">✔ ' + (r.exercices.every(valide) ? "Exercices relus" : "Exercices essentiels relus") + "</span>";
+  }
 
   function lien(href, texte, classe) {
     return '<a href="' + href + '"' + (classe ? ' class="' + classe + '"' : "") + ">" + texte + "</a>";
@@ -427,30 +483,108 @@
   function sansAccents(s) {
     return String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   }
-  function chercher(requete, dansFiche) {
-    var mots = sansAccents(requete).split(/\s+/).filter(Boolean);
-    if (!mots.length) return null;
-    return ORDRE_THEMATIQUE.filter(function (r) {
-      var texte = sansAccents(r.titre + " " + r.resume + " " + (dansFiche ? r.fiche : ""));
-      return visible(r) && mots.every(function (m) { return texte.indexOf(m) !== -1; });
-    });
+
+  /* --- Recherche : résultats classés du plus proche au plus lointain --- */
+  // Petits mots ignorés quand la requête en contient d'autres (« er ou é », « accord du participe »).
+  var MOTS_VIDES = ["ou", "et", "de", "du", "des", "d", "le", "la", "les", "l", "un", "une", "en", "avec", "dans", "que", "qu", "sur", "pour"];
+  function enMots(s) {
+    return String(s).toLowerCase().replace(/œ/g, "oe").split(/[^a-zà-öø-ÿ0-9]+/).filter(Boolean);
   }
-  function champRecherche(cible) {
-    return '<div class="recherche"><input type="search" id="recherche" data-cible="' + cible + '" placeholder="Rechercher une règle (ex. : quelque, pallier, subjonctif)" aria-label="Rechercher une règle"></div>';
+  var indexRecherche = null;
+  function indexer() {
+    if (indexRecherche) return indexRecherche;
+    function champ(texte) {
+      var mots = enMots(texte), nus = mots.map(sansAccents);
+      return { mots: mots, nus: nus, phrase: " " + nus.join(" ") + " ", exacte: " " + mots.join(" ") + " " };
+    }
+    indexRecherche = ORDRE_THEMATIQUE.map(function (r) {
+      return { regle: r, titre: champ(r.titre), cles: champ((STRUCTURE.motsCles || {})[r.id] || ""), resume: champ(r.resume),
+        theme: champ(r.categorie.titre + " " + r.sous.titre), fiche: champ(r.fiche) };
+    });
+    return indexRecherche;
+  }
+  // Une seule lettre ajoutée, oubliée, changée, ou deux lettres inversées.
+  function presque(a, b) {
+    if (Math.abs(a.length - b.length) > 1) return false;
+    var i = 0;
+    while (i < a.length && a[i] === b[i]) i++;
+    if (a.length === b.length) {
+      return a.slice(i + 1) === b.slice(i + 1) || (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2));
+    }
+    return a.length > b.length ? a.slice(i + 1) === b.slice(i) : a.slice(i) === b.slice(i + 1);
+  }
+  function pointsDuMot(entree, mot, approx) {
+    var nu = sansAccents(mot), points = 0;
+    // Champ, points si mot exact, points si début de mot. Un mot d'une ou deux lettres doit
+    // correspondre en entier, et seulement dans le titre ou les mots-clés.
+    [["titre", 10, 6], ["cles", 8, 5], ["resume", 4, 3], ["theme", 3, 2], ["fiche", 1, 1]].forEach(function (c) {
+      var champ = entree[c[0]];
+      if (nu.length <= 2 && c[0] !== "titre" && c[0] !== "cles") return;
+      var k = 0;
+      champ.nus.forEach(function (m, i) {
+        if (m === nu) k = Math.max(k, c[1] + (champ.mots[i] === mot ? 2 : 0));
+        else if (nu.length > 2 && m.indexOf(nu) === 0) k = Math.max(k, c[2]);
+        else if (approx && nu.length > 3 && c[0] !== "fiche" && presque(m, nu)) k = Math.max(k, c[2] / 2);
+      });
+      points = Math.max(points, k);
+    });
+    return points;
+  }
+  function classer(mots, approx) {
+    var phrase = " " + mots.map(sansAccents).join(" ") + " ", exacte = " " + mots.join(" ") + " ";
+    var utiles = mots.filter(function (m) { return MOTS_VIDES.indexOf(m) === -1; });
+    if (!utiles.length) utiles = mots;
+    var trouves = [];
+    indexer().forEach(function (e, rang) {
+      if (!visible(e.regle)) return;
+      var total = 0;
+      for (var i = 0; i < utiles.length; i++) {
+        var p = pointsDuMot(e, utiles[i], approx);
+        if (!p) return;
+        total += p;
+      }
+      total /= utiles.length;
+      // Expression entière retrouvée telle quelle : c'est presque sûrement la bonne règle.
+      [["titre", 12], ["cles", 12], ["resume", 5], ["fiche", 3]].some(function (c) {
+        if (e[c[0]].phrase.indexOf(phrase) === -1) return false;
+        if (mots.length > 1 || c[1] > 5) total += c[1] + (e[c[0]].exacte.indexOf(exacte) !== -1 ? 2 : 0);
+        return true;
+      });
+      // Tous les mots tapés sont dans le titre, avec leurs accents (« du dû », « la là »).
+      if (mots.length > 1 && mots.every(function (m) { return m === "ou" || e.titre.mots.indexOf(m) !== -1; })) total += 10;
+      // À égalité, le titre le plus court est le plus précis.
+      total += 3 / e.titre.mots.length;
+      trouves.push({ regle: e.regle, points: total, rang: rang, theme: e.theme.phrase.indexOf(phrase) !== -1 });
+    });
+    trouves.sort(function (a, b) { return b.points - a.points || a.rang - b.rang; });
+    var seuil = trouves.length ? trouves[0].points * 0.35 : 0;
+    return trouves.filter(function (t) { return t.points >= seuil || t.theme; }).map(function (t) { return t.regle; });
+  }
+  function chercher(requete) {
+    var mots = enMots(requete);
+    if (!mots.length) return null;
+    var res = classer(mots, false);
+    return res.length ? res : classer(mots, true);
+  }
+  function champRecherche() {
+    return '<div class="recherche"><input type="search" id="recherche" placeholder="Rechercher (ex. : er ou é, peut-être)" aria-label="Rechercher une règle"></div>';
   }
 
   /* --- Cartes de règles --- */
   function carteRegle(r) {
     var st = statut(r);
-    return '<li class="regle st-' + st + '"><a href="/regle/' + encodeURIComponent(r.id) + '">'
+    return '<li class="regle st-' + st + '"><a href="/regles/' + encodeURIComponent(r.id) + '">'
       + '<span class="regle-titre">' + esc(r.titre) + "</span>"
       + '<span class="regle-resume">' + esc(r.resume) + "</span>"
       + barre(maitrise(r))
-      + '<span class="badge">' + LIBELLES[st] + (st === "acquise" && avances(r).length && maitriseAvancee(r) >= SEUIL_ACQUIS ? " ★" : "") + "</span></a></li>";
+      + '<span class="badge">' + (st === "test" && !etat.regles[r.id].confirme ? "À confirmer" : LIBELLES[st]) + (st === "acquise" && avances(r).length && maitriseAvancee(r) >= SEUIL_ACQUIS ? " ★" : "") + "</span></a></li>";
   }
-  function ligneLecture(r) {
+  // Ligne compacte : titre, résumé, et l'avancement seulement quand la règle est commencée.
+  function ligneRegle(r) {
+    var st = statut(r);
     return '<li><a href="/regles/' + encodeURIComponent(r.id) + '"><span class="lecture-titre">' + esc(r.titre) + "</span>"
-      + '<span class="regle-resume">' + esc(r.resume) + "</span></a>" + etiquetteNiveau(r) + "</li>";
+      + '<span class="regle-resume">' + esc(r.resume) + "</span></a>"
+      + (st === "nouvelle" ? "" : '<span class="tag st-' + st + '">' + (st === "test" && !etat.regles[r.id].confirme ? "À confirmer" : LIBELLES[st]) + "</span>") + "</li>";
   }
 
   /* --- Accueil --- */
@@ -465,32 +599,32 @@
     var suivante = regleAReprendre();
     var revs = revisionsDues(null).length;
     var acquises = REGLES.filter(function (r) { return statut(r) === "acquise"; }).length;
-    var debutant = Object.keys(etat.exos).length === 0;
+    var debutant = Object.keys(etat.exos).length === 0 && !etat.testFait;
     var html = '<section class="accueil">';
 
-    // Nouveau visiteur : la présentation d'abord. Sinon : reprendre d'abord.
-    if (debutant) html += PAGES.accueil.html;
-
-    if (suivante) {
+    // Nouveau visiteur : la présentation et ses deux boutons (commencer, tester son niveau).
+    // Sinon : reprendre d'abord.
+    if (debutant) {
+      html += PAGES.accueil.html + '<p class="depart-projet">' + lien("/projet", "Découvrir le projet", "lien-discret") + "</p>";
+    } else if (suivante) {
       var st = statut(suivante);
       html += '<div class="carte-continuer"><span class="etiquette">' + (st === "en-cours" ? "Reprendre · " : "") + esc(suivante.categorie.titre + " · " + suivante.sous.titre) + "</span>"
         + "<h2>" + esc(suivante.titre) + "</h2>"
         + '<p class="regle-resume">' + esc(suivante.resume) + "</p>" + barre(maitrise(suivante))
         + '<div class="ligne-boutons">' + lien("/session/" + encodeURIComponent(suivante.id), st === "nouvelle" ? "Commencer" : "Continuer", "bouton principal")
-        + lien("/regle/" + encodeURIComponent(suivante.id), "Lire la fiche", "bouton")
-        + (debutant ? lien("/projet", "Découvrir le projet", "bouton") : "") + "</div></div>";
+        + lien("/regles/" + encodeURIComponent(suivante.id), "Lire la fiche", "bouton") + "</div></div>";
     } else {
       html += '<div class="carte-continuer"><h2>Bravo !</h2><p class="bravo">' + (parcoursChoisi() === "perso"
         ? "Votre parcours personnalisé est terminé. Choisissez maintenant le parcours de votre niveau, plus bas."
         : "Tout ce parcours est acquis. Continuez les révisions, ou choisissez un autre parcours plus bas.") + "</p></div>";
     }
 
-    html += '<div class="stats">'
+    if (!debutant) html += '<div class="stats">'
       + '<a class="stat" href="/reviser"><strong>' + revs + "</strong><span>à réviser</span></a>"
       + '<a class="stat" href="/progres"><strong>' + acquises + " / " + REGLES.length + "</strong><span>règles acquises</span></a>"
       + '<a class="stat" href="/progres"><strong>' + serieActuelle() + " j</strong><span>série</span></a></div>";
 
-    if (!etat.testFait) {
+    if (!debutant && !etat.testFait) {
       html += '<div class="encart"><p><strong>Nouveau ici ?</strong> Le test de positionnement (' + Math.min(TAILLE_TEST, REGLES.length)
         + " questions, quelques minutes) repère ce que vous savez déjà, pour ne pas le refaire.</p>" + lien("/test", "Passer le test", "bouton") + "</div>";
     }
@@ -506,13 +640,17 @@
         ? "Les règles des thèmes où le test a révélé une erreur (" + listeParcours.length + " règles). Refaites le test pour mettre ce parcours à jour."
         : "Les " + listeParcours.length + " règles de ce niveau, dans un ordre progressif qui mélange les thèmes.")
       + " Vous pouvez aussi choisir librement dans l'onglet Cours.</p><ol class=\"parcours\">";
+    // Seulement les prochaines règles ; un bouton montre le reste.
+    var debut = Math.max(0, listeParcours.indexOf(suivante)), cachees = 0;
     listeParcours.forEach(function (r, i) {
-      var st = statut(r);
-      html += '<li class="st-' + st + (r === suivante ? " courante" : "") + '"><a href="/regle/' + encodeURIComponent(r.id) + '">'
+      var st = statut(r), cacher = i < debut || i >= debut + TAILLE_APERCU;
+      if (cacher) cachees++;
+      html += '<li class="st-' + st + (r === suivante ? " courante" : "") + '"' + (cacher ? " hidden" : "") + '><a href="/regles/' + encodeURIComponent(r.id) + '">'
         + '<span class="pastille" aria-hidden="true">' + (st === "acquise" || st === "test" ? "✔" : i + 1) + "</span>"
         + '<span class="parcours-titre">' + esc(r.titre) + '<small>' + esc(r.categorie.titre) + "</small></span></a></li>";
     });
     html += "</ol>";
+    if (cachees) html += '<button class="bouton voir-parcours" data-action="voir-parcours">Voir les ' + listeParcours.length + " règles du parcours</button>";
     var restantes = listeParcours.filter(function (r) { return statut(r) !== "acquise" && statut(r) !== "test"; }).length;
     var dernierBilan = etat.bilans && etat.bilans[pc];
     if (listeParcours.length) {
@@ -523,25 +661,30 @@
         + lien("/bilan", "Faire le bilan", restantes ? "bouton petit" : "bouton principal") + "</div>";
     }
     if (!debutant) {
-      html += '<div class="encart rappel-projet"><p><strong>Le savoir libre, pour tous.</strong> Libre, gratuit, sans collecte de données.</p>'
+      html += '<div class="encart rappel-projet"><p><strong>Le savoir libre, pour tous.</strong> Libre, gratuit, sans données personnelles.</p>'
         + lien("/projet", "Découvrir le Projet Plume", "bouton petit") + "</div>";
     }
     html += "</section>";
     afficher(html, "accueil");
   }
 
-  /* --- Cours : catégories --- */
-  function vueCours() {
-    var html = '<section class="cours"><h1>Cours</h1><p class="sous-titre">Choisissez un thème. Chaque règle a une fiche et des exercices.</p>'
-      + champRecherche("cours") + filtreNiveaux() + '<div id="resultats"></div><div id="contenu-cours" class="grille-categories">';
+  /* --- Cours : tous les thèmes, repliés ; on ouvre celui qu'on veut --- */
+  var themesOuverts = {}; // gardé en mémoire : le thème reste ouvert quand on revient d'une fiche
+  function vueCours(toutes) {
+    var html = '<section class="cours"><h1>' + (toutes ? "Toutes les règles" : "Cours") + '</h1><p class="sous-titre">Choisissez un thème. Chaque règle a une fiche et des exercices.</p>'
+      + champRecherche() + filtreNiveaux() + '<div id="resultats"></div><div id="contenu-cours">';
     CATEGORIES.forEach(function (cat) {
       var regles = reglesDeCategorie(cat).filter(visible);
       if (!regles.length) return;
-      html += '<a class="carte-categorie" href="/cours/' + cat.id + '">'
-        + '<span class="cat-icone" aria-hidden="true">' + cat.icone + "</span>"
-        + "<h2>" + esc(cat.titre) + "</h2><p>" + esc(cat.description) + "</p>"
-        + '<span class="cat-meta">' + regles.length + " règle" + (regles.length > 1 ? "s" : "") + " · " + Math.round(moyenne(regles) * 100) + " %</span>"
-        + barre(moyenne(regles)) + "</a>";
+      html += '<details class="theme" data-theme-cours="' + cat.id + '"' + (themesOuverts[cat.id] ? " open" : "") + '><summary><span class="cat-icone" aria-hidden="true">' + cat.icone + "</span>"
+        + '<span class="theme-texte"><h2>' + esc(cat.titre) + '</h2><span class="theme-desc">' + esc(cat.description) + "</span>"
+        + '<span class="cat-meta">' + regles.length + " règle" + (regles.length > 1 ? "s" : "") + " · " + Math.round(moyenne(regles) * 100) + " %</span></span></summary>"
+        + '<div class="theme-corps">' + lien("/session/categorie/" + cat.id, "S'entraîner sur tout le thème", "bouton petit");
+      cat.sous.forEach(function (sous) {
+        var rs = sous.regles.filter(visible);
+        if (rs.length) html += "<h3>" + esc(sous.titre) + '</h3><ul class="liste-lecture">' + rs.map(ligneRegle).join("") + "</ul>";
+      });
+      html += "</div></details>";
     });
     html += "</div></section>";
     afficher(html, "cours");
@@ -553,7 +696,7 @@
     if (!cat) return vueCours();
     var regles = reglesDeCategorie(cat).filter(visible);
     var html = '<section class="categorie">' + ariane([["Cours", "/cours"], [cat.titre]])
-      + '<h1><span aria-hidden="true">' + cat.icone + "</span> " + esc(cat.titre) + "</h1>"
+      + '<h1><span class="cat-icone" aria-hidden="true">' + cat.icone + "</span> " + esc(cat.titre) + "</h1>"
       + '<p class="sous-titre">' + esc(cat.description) + "</p>" + barre(moyenne(regles))
       + '<div class="ligne-boutons">' + lien("/session/categorie/" + cat.id, "S'entraîner sur tout le thème", "bouton principal") + "</div>"
       + filtreNiveaux();
@@ -676,13 +819,13 @@
     var aPlusLoin = avances(r).length > 0;
     var html = '<article class="fiche">'
       + ariane([["Cours", "/cours"], [r.categorie.titre, "/cours/" + r.categorie.id], [r.sous.titre]])
-      + '<div class="tags">' + etiquetteNiveau(r) + '<span class="tag st-' + st + '">' + LIBELLES[st] + "</span></div>"
-      + "<h1>" + esc(r.titre) + "</h1>" + barre(maitrise(r))
-      + '<div class="ligne-boutons">' + lien("/session/" + encodeURIComponent(r.id), "S'entraîner (" + essentiels(r).length + " exercices essentiels)", "bouton principal") + "</div>"
-      + '<div class="fiche-texte">' + rendreFiche(decouperFiche(r.fiche).base) + "</div>"
-      + '<div class="ligne-boutons">' + lien("/session/" + encodeURIComponent(r.id), "S'entraîner sur cette règle", "bouton principal") + "</div>"
+      + '<div class="tags">' + etiquetteNiveau(r) + '<span class="tag st-' + st + '">' + libelleStatut(r) + "</span>" + etiquetteRelue(r) + "</div>"
+      + "<h1>" + esc(r.titre) + '</h1><p class="chapeau">' + esc(r.resume) + "</p>" + (st === "nouvelle" ? "" : barre(maitrise(r)))
+      + '<div class="ligne-boutons fiche-action">' + lien("/session/" + encodeURIComponent(r.id), "S'entraîner (" + essentiels(r).length + " exercices)", "bouton principal") + "</div>"
+      + '<div class="fiche-texte">' + rendreFicheVisuelle(aPlusLoin ? decouperFiche(r.fiche).base : r.fiche, r.cartes) + "</div>"
+      + '<div class="ligne-boutons fiche-action">' + lien("/session/" + encodeURIComponent(r.id), "S'entraîner sur cette règle", "bouton principal") + "</div>"
       + (aPlusLoin ? encartAllerPlusLoin(r, true) : "")
-      + piedRegle(r, "/regle/", r.sous.regles.length > 1 ? r.sous.regles : ORDRE_THEMATIQUE)
+      + piedRegle(r, "/regles/", r.sous.regles.length > 1 ? r.sous.regles : ORDRE_THEMATIQUE)
       + "</article>";
     afficher(html, "cours");
     if (ouvrirPlusLoin && aPlusLoin) {
@@ -692,58 +835,17 @@
     }
   }
 
-  /* --- Règles : consultation seule, sans exercices --- */
-  function vueRegles() {
-    var html = '<section class="regles-index"><h1>Règles</h1><p class="sous-titre">Toutes les fiches, à consulter sans faire d\'exercices.</p>'
-      + champRecherche("regles") + filtreNiveaux() + '<div id="resultats"></div><div id="contenu-regles">';
-    var sommaire = '<nav class="sommaire" aria-label="Sommaire">';
-    CATEGORIES.forEach(function (cat) {
-      var rs = reglesDeCategorie(cat).filter(visible);
-      if (!rs.length) return;
-      sommaire += '<a href="/regles" data-ancre="cat-' + cat.id + '">' + cat.icone + " " + esc(cat.titre) + "</a>";
-      html += '<section class="bloc-regles" id="cat-' + cat.id + '"><h2><span aria-hidden="true">' + cat.icone + "</span> " + esc(cat.titre) + "</h2>";
-      cat.sous.forEach(function (sous) {
-        var rss = sous.regles.filter(visible);
-        if (!rss.length) return;
-        html += "<h3>" + esc(sous.titre) + '</h3><ul class="liste-lecture">' + rss.map(ligneLecture).join("") + "</ul>";
-      });
-      html += "</section>";
-    });
-    sommaire += "</nav>";
-    html = html.replace('<div id="contenu-regles">', sommaire + '<div id="contenu-regles">');
-    html += "</div></section>";
-    afficher(html, "regles");
-  }
-
-  function vueLecture(id) {
-    var r = REGLE_PAR_ID[id];
-    if (!r) return vueRegles();
-    var html = '<article class="fiche lecture">'
-      + ariane([["Règles", "/regles"], [r.categorie.titre + " · " + r.sous.titre]])
-      + '<div class="tags">' + etiquetteNiveau(r) + "</div>"
-      + "<h1>" + esc(r.titre) + "</h1>"
-      + '<p class="chapeau">' + esc(r.resume) + "</p>"
-      + '<div class="fiche-texte">' + rendreFiche(r.fiche) + "</div>"
-      + '<p class="note">' + lien("/session/" + encodeURIComponent(r.id), "S'entraîner sur cette règle →") + "</p>"
-      + piedRegle(r, "/regles/", ORDRE_THEMATIQUE.filter(visible).indexOf(r) !== -1 ? ORDRE_THEMATIQUE.filter(visible) : ORDRE_THEMATIQUE)
-      + "</article>";
-    afficher(html, "regles");
-  }
-
   // Résultats de recherche, mis à jour pendant la frappe sans redessiner la page.
   function majRecherche(champ) {
-    var cible = champ.getAttribute("data-cible");
-    var res = chercher(champ.value, cible === "regles");
+    var res = chercher(champ.value);
     var zone = document.getElementById("resultats");
-    var contenu = document.getElementById(cible === "regles" ? "contenu-regles" : "contenu-cours");
-    var sommaire = app.querySelector(".sommaire");
-    if (!res) { zone.innerHTML = ""; contenu.hidden = false; if (sommaire) sommaire.hidden = false; return; }
+    var contenu = document.getElementById("contenu-cours");
+    if (!res) { zone.innerHTML = ""; contenu.hidden = false; return; }
     contenu.hidden = true;
-    if (sommaire) sommaire.hidden = true;
     zone.innerHTML = res.length
       ? '<p class="note">' + res.length + " règle" + (res.length > 1 ? "s trouvées" : " trouvée") + "</p>"
-        + (cible === "regles" ? '<ul class="liste-lecture">' + res.map(ligneLecture).join("") + "</ul>" : '<ol class="regles">' + res.map(carteRegle).join("") + "</ol>")
-      : '<p class="note">Aucune règle ne correspond à « ' + esc(champ.value) + " ».</p>";
+        + '<ul class="liste-lecture">' + res.map(ligneRegle).join("") + "</ul>"
+      : '<p class="note">Aucune règle ne correspond à « ' + esc(champ.value) + ' ». Essayez un seul mot, ou <a href="/contact?sujet=idee">proposez-nous cette règle</a>.</p>';
   }
 
   /* --- Réviser --- */
@@ -765,6 +867,7 @@
         + lien("/revisions", "Commencer les révisions", "bouton principal");
     } else {
       var prochaines = Object.keys(etat.exos).map(function (k) { return etat.exos[k]; }).filter(function (s) { return s.boite > 0; })
+        .concat(Object.keys(etat.regles).map(function (k) { return etat.regles[k]; }).filter(function (t) { return t.test && !t.confirme && t.du; }))
         .map(function (s) { return s.du; }).sort(function (a, b) { return a - b; });
       html += "<p>Rien à réviser pour l'instant." + (prochaines.length ? " Prochaine révision le " + new Date(prochaines[0]).toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }) + "." : "") + "</p>";
     }
@@ -776,10 +879,10 @@
       erreurs.forEach(function (e) { parRegle[e.regle.id] = (parRegle[e.regle.id] || 0) + 1; });
       html += "<p>" + erreurs.length + " exercice" + (erreurs.length > 1 ? "s ratés" : " raté") + " lors de votre dernière tentative :</p><ul class=\"liste-erreurs\">"
         + Object.keys(parRegle).map(function (id) {
-          return "<li>" + lien("/regle/" + encodeURIComponent(id), esc(REGLE_PAR_ID[id].titre)) + ' <span class="compte">' + parRegle[id] + "</span></li>";
+          return "<li>" + lien("/regles/" + encodeURIComponent(id), esc(REGLE_PAR_ID[id].titre)) + ' <span class="compte">' + parRegle[id] + "</span></li>";
         }).join("") + "</ul>" + lien("/erreurs", "Refaire mes erreurs", "bouton principal");
     } else {
-      html += "<p>Aucune erreur en attente. 👍</p>";
+      html += "<p>Aucune erreur en attente.</p>";
     }
     html += "</div>";
 
@@ -826,7 +929,7 @@
     html += '<h2 class="titre-section">Par thème</h2>';
     CATEGORIES.forEach(function (cat) {
       var rs = reglesDeCategorie(cat);
-      html += '<div class="progres-cat"><div class="progres-tete">' + lien("/cours/" + cat.id, cat.icone + " " + esc(cat.titre))
+      html += '<div class="progres-cat"><div class="progres-tete">' + lien("/cours/" + cat.id, '<span class="cat-icone" aria-hidden="true">' + cat.icone + "</span>" + esc(cat.titre))
         + "<span>" + Math.round(moyenne(rs) * 100) + " %</span></div>" + barre(moyenne(rs)) + '<ul class="progres-sous">';
       cat.sous.forEach(function (sous) {
         html += "<li><span>" + esc(sous.titre) + "</span><span>" + sous.regles.filter(function (r) { return statut(r) === "acquise"; }).length
@@ -895,14 +998,28 @@
   function vueRelecture(regleId) {
     var decisions = relectures();
     var filtre = filtreRelecture();
-    var r = REGLE_PAR_ID[regleId] || ORDRE_THEMATIQUE[0];
+    // Les règles les plus courantes d'abord : sans choix, on ouvre la première qui n'est pas finie.
+    var priorite = (STRUCTURE.relecturePriorite || []).map(function (id) { return REGLE_PAR_ID[id]; }).filter(Boolean);
+    function reste(x) { return essentiels(x).filter(function (e) { return statutEffectif(e) === "a-relire"; }).length; }
+    var aFaire = priorite.filter(reste);
+    var r = REGLE_PAR_ID[regleId] || aFaire[0] || ORDRE_THEMATIQUE[0];
     var tous = Object.keys(EXO_PAR_ID).map(function (id) { return EXO_PAR_ID[id]; });
     var compte = { "a-relire": 0, "valide": 0, "a-corriger": 0 };
     tous.forEach(function (e) { compte[statutEffectif(e)]++; });
     var nbDecisions = Object.keys(decisions).length;
 
     var html = '<section class="relecture"><h1>Relecture</h1>'
-      + '<p class="note">Page réservée aux relecteurs (hors menu). Vos décisions sont gardées dans ce navigateur : exportez-les, puis reportez-les dans les fichiers avec <code>python -I outils/appliquer_relectures.py fichier.json</code>.</p>'
+      + '<p class="note">Page réservée aux relecteurs (hors menu). Vos décisions sont gardées dans ce navigateur.</p>'
+      + '<div class="encart"><h2>Les ' + priorite.length + " règles à relire d'abord</h2><p>" + (priorite.length - aFaire.length) + " sur " + priorite.length + ' terminées (exercices essentiels).</p>'
+      + barre(priorite.length ? (priorite.length - aFaire.length) / priorite.length : 0)
+      + '<ol class="relecture-priorite">' + priorite.map(function (x) {
+        var n = reste(x);
+        return '<li><a href="/relecture/' + encodeURIComponent(x.id) + '"' + (x === r ? ' aria-current="true"' : "") + ">" + esc(x.titre) + "</a> " + (n ? '<span class="note">' + n + " à relire</span>" : '<span class="fait">terminée</span>') + "</li>";
+      }).join("") + "</ol></div>"
+      + '<details class="encart"><summary>Comment faire ?</summary><ol><li>Lisez la fiche, puis chaque exercice : la phrase est-elle naturelle, la réponse est-elle juste, est-ce la seule possible, l\'explication est-elle claire ?</li>'
+      + "<li>Cliquez sur « Valider », ou sur « À corriger » en écrivant d'abord ce qui ne va pas.</li>"
+      + "<li>Quand vous voulez, même au milieu, cliquez sur « Exporter mes relectures » : un fichier arrive dans vos téléchargements.</li>"
+      + "<li>Dans le dossier du projet, double-cliquez sur « Appliquer mes relectures.bat ». Sans le dossier du projet, envoyez le fichier à projet-plume@proton.me.</li></ol></details>"
       + '<div class="stats"><div class="stat"><strong>' + compte["a-relire"] + '</strong><span>à relire</span></div>'
       + '<div class="stat"><strong>' + compte["valide"] + '</strong><span>validés</span></div>'
       + '<div class="stat"><strong>' + compte["a-corriger"] + '</strong><span>à corriger</span></div></div>'
@@ -919,10 +1036,14 @@
         return '<button class="puce' + (filtre === f[0] ? " active" : "") + '" data-filtre-relecture="' + f[0] + '">' + f[1] + "</button>";
       }).join("") + "</div></div>";
 
-    html += '<p class="note">Fichier : <code>contenu/regles/' + esc(r.id) + '.md</code> · ' + lien("/regles/" + encodeURIComponent(r.id), "voir la fiche") + "</p>";
+    html += '<p class="note">Fichier : <code>contenu/regles/' + esc(r.id) + '.md</code> · ' + lien("/regles/" + encodeURIComponent(r.id), "voir la fiche seule") + "</p>"
+      + '<details class="encart relecture-fiche"><summary>Fiche : ' + esc(r.titre) + '</summary><div class="fiche-texte">' + rendreFiche(r.fiche) + "</div></details>";
 
     var liste = r.toutesLesVersions.filter(function (e) { return filtre === "tous" || statutEffectif(e) === filtre; });
+    liste = liste.filter(function (e) { return !e.avance; }).concat(liste.filter(function (e) { return e.avance; }));
     if (!liste.length) html += '<p class="encart">Aucun exercice dans ce filtre pour cette règle.</p>';
+    var prochaine = aFaire.filter(function (x) { return x !== r; })[0];
+    if (!reste(r) && prochaine) html += '<p>Les exercices essentiels de cette règle sont relus. ' + lien("/relecture/" + encodeURIComponent(prochaine.id), "Règle suivante : " + esc(prochaine.titre), "bouton principal") + "</p>";
     liste.forEach(function (e) {
       var st = statutEffectif(e), d = decisions[e.id] || {};
       var commentaire = d.commentaire !== undefined ? d.commentaire : (e.commentaire || "");
@@ -1036,7 +1157,7 @@
             return '<span title="' + esc(j.jour) + " : " + nombre(j.reponses) + '" style="height:' + (j.reponses ? Math.max(3, Math.round(j.reponses / max * 100)) : 0) + '%"></span>';
           }).join("") + "</div>" : "")
         + (regles.length ? "<h2>Les règles les plus travaillées (30 derniers jours)</h2><ol class=\"chiffres-regles\">" + regles.map(function (r) {
-            return '<li><a href="/regle/' + esc(r.id) + '">' + esc(REGLE_PAR_ID[r.id].titre) + "</a> : " + nombre(r.reponses) + " réponses, "
+            return '<li><a href="/regles/' + esc(r.id) + '">' + esc(REGLE_PAR_ID[r.id].titre) + "</a> : " + nombre(r.reponses) + " réponses, "
               + Math.round(100 * r.justes / Math.max(1, r.reponses)) + " % de bonnes réponses</li>";
           }).join("") + "</ol>" : "")
         + (d.depuis ? '<p class="note">Comptage commencé le ' + esc(new Date(d.depuis + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" })) + ".</p>" : "");
@@ -1148,11 +1269,8 @@
     } else if (mode === "revisions") {
       exos = melanger(revisionsDues(null)).slice(0, TAILLE_SESSION);
     } else if (mode === "test") {
-      // Une phrase « trouve la faute » par règle testée : moins de chances de répondre au hasard.
-      exos = reglesDuTest().map(function (r) {
-        var candidats = essentiels(r).filter(function (e) { return e.t === "faute" && /\{/.test(e.s); });
-        return melanger(candidats.length ? candidats : essentiels(r).slice())[0];
-      });
+      var questionsTest = questionsDuTest(reglesDuTest());
+      exos = questionsTest.map(function (x) { return x.exo; });
     } else if (mode === "dictee") {
       exos = phrasesDictee();
     } else if (mode === "bilan") {
@@ -1165,17 +1283,19 @@
       }).filter(Boolean);
     }
     if (!exos.length) return mode === "erreurs" || mode === "revisions" || mode === "dictee" ? vueReviser() : vueAccueil();
-    var file = exos.map(function (exo) {
+    var file = exos.map(function (exo, i) {
       if (mode === "dictee") return { exo: exo, mode: "dictee", texte: texteDictee(exo), analyse: analyserPhrase(exo.s) };
-      return preparerQuestion(exo, mode === "test" ? "repere" : null);
+      if (mode === "test") return preparerQuestion(exo, questionsTest[i].mode);
+      // Question de confirmation : à écrire plutôt qu'à choisir, pour ne pas réussir par hasard.
+      return preparerQuestion(exo, mode !== "bilan" && statut(exo.regle) === "test" && aConfirmer(exo.regle) ? "corrige" : null);
     });
     // Où revenir à la fin de la session
     var retour = { href: "/", titre: "Retour à l'accueil" };
-    if (mode === "regle" || mode === "avance") retour = { href: "/regle/" + encodeURIComponent(regleId), titre: "Retour à la fiche" };
+    if (mode === "regle" || mode === "avance") retour = { href: "/regles/" + encodeURIComponent(regleId), titre: "Retour à la fiche" };
     else if (mode === "categorie") retour = { href: "/cours/" + regleId, titre: "Retour au thème" };
     else if (mode === "sous") retour = { href: "/cours/" + SOUS_PAR_ID[regleId].categorie.id, titre: "Retour au thème" };
     else if (mode === "erreurs" || mode === "revisions" || mode === "dictee") retour = { href: "/reviser", titre: "Retour à Réviser" };
-    session = { mode: mode, regleId: regleId, file: file, index: 0, justes: 0, total: 0, reposes: {}, resultatsTest: {}, retour: retour, parcours: parcoursChoisi() };
+    session = { mode: mode, regleId: regleId, file: file, index: 0, justes: 0, total: 0, reposes: {}, resultatsTest: {}, exosTest: {}, retour: retour, parcours: parcoursChoisi() };
     // Comme dans un cours : d'abord la règle expliquée simplement, puis l'application.
     if (mode === "regle" || mode === "avance") { session.intro = true; return vueIntro(); }
     vueQuestion();
@@ -1200,7 +1320,7 @@
       + '<div class="session-tete"><a href="' + session.retour.href + '" class="quitter" aria-label="Quitter la session">✕</a>' + barre(0) + "</div>"
       + '<p class="session-regle">' + (avance ? "Pour aller plus loin" : "La règle en bref") + "</p>"
       + "<h1>" + esc(r.titre) + "</h1>"
-      + '<div class="fiche-texte">' + rendreFiche(texte) + "</div>"
+      + '<div class="fiche-texte">' + (avance ? rendreFiche(texte) : rendreFicheVisuelle(texte, r.cartes)) + "</div>"
       + '<div class="ligne-boutons"><button class="bouton principal" data-action="commencer">Commencer les exercices (' + session.file.length + ")</button>"
       + lien("/regles/" + encodeURIComponent(r.id), "Lire la fiche complète", "bouton") + "</div></section>";
     afficher(html, null);
@@ -1369,6 +1489,7 @@
       });
       html += '</div><button class="bouton principal valider-tri" data-action="valider-tri" disabled>Valider</button>';
     }
+    if (session.mode === "test") html += '<div class="choix-bas"><button class="bouton petit passer" data-action="passer">Je ne sais pas</button></div>';
     html += '<div id="retour" class="retour-panneau" aria-live="polite"></div></section>';
     afficher(html, null);
     var champ = document.getElementById("saisie");
@@ -1399,6 +1520,7 @@
 
     if (session.mode === "test" || session.mode === "bilan") {
       session.resultatsTest[exo.regle.id] = juste;
+      session.exosTest[exo.regle.id] = exo.id;
     } else if (session.mode === "dictee") {
       enregistrerReponse(exo, juste);
     } else {
@@ -1445,14 +1567,13 @@
 
     var panneau = document.getElementById("retour");
     panneau.className = "retour-panneau visible " + (juste ? "ok" : "ko");
-    panneau.innerHTML = '<p class="verdict">' + (juste ? "✔ Bonne réponse !" : "✘ Pas tout à fait.") + "</p>"
-      + ((q.mode === "corrige" || q.mode === "conj-saisie") && !juste ? '<p class="note">Votre réponse : « ' + esc(detail.saisie || "") + " »</p>" : "")
+    panneau.innerHTML = '<p class="verdict">' + (juste ? "✔ Bonne réponse !" : detail.passe ? "Voici la réponse." : "✘ Pas tout à fait.") + "</p>"
+      + ((q.mode === "corrige" || q.mode === "conj-saisie") && !juste && !detail.passe ? '<p class="note">Votre réponse : « ' + esc(detail.saisie || "") + " »</p>" : "")
       + (q.mode === "dictee" && !juste ? '<p class="note">Votre phrase : ' + detail.marquee + "</p>" : "")
       + (corrige ? '<p class="corrige">' + corrige + "</p>" : "")
       + '<p class="explication">' + esc(exo.e) + "</p>"
       + creditSource(exo.src)
       + '<p class="num-exo">Règle « ' + esc(exo.regle.titre) + " » · exercice " + exo.num
-      + ' <span class="num-fichier">(contenu/regles/' + esc(exo.regle.id) + ".md)</span>"
       + ' · <a href="/contact?sujet=erreur&amp;exercice=' + encodeURIComponent(exo.regle.id + "." + exo.num) + '">Signaler une erreur</a></p>'
       + blocRappel(exo)
       + '<button class="bouton principal" data-action="suivant">Continuer</button>';
@@ -1576,6 +1697,36 @@
     vueQuestion();
   }
 
+  // Test : une question par règle, de formes variées. Peu de « trouve la faute », dont une
+  // phrase correcte pour que « Aucune faute » soit parfois la bonne réponse.
+  var FORMES_TEST = { corrige: 5, trou: 3, choix: 3, conj: 3, repere: 2, correcte: 1, tri: 2 };
+  function questionsDuTest(regles) {
+    var reste = {}, forme = {};
+    Object.keys(FORMES_TEST).forEach(function (f) { reste[f] = FORMES_TEST[f]; });
+    function exosDe(r, f) {
+      return essentiels(r).filter(function (e) {
+        if (f === "correcte") return sansFaute(e);
+        if (f === "corrige" || f === "trou" || f === "repere") return e.t === "faute" && !sansFaute(e);
+        return e.t === f;
+      });
+    }
+    function possibles(r) { return Object.keys(FORMES_TEST).filter(function (f) { return exosDe(r, f).length; }); }
+    var ordre = melanger(regles.slice());
+    // D'abord la phrase correcte, puis les règles qui offrent le moins de choix.
+    var avecCorrecte = ordre.filter(function (r) { return exosDe(r, "correcte").length; })[0];
+    if (avecCorrecte) { forme[avecCorrecte.id] = "correcte"; reste.correcte--; }
+    ordre.sort(function (a, b) { return possibles(a).length - possibles(b).length; }).forEach(function (r) {
+      if (forme[r.id]) return;
+      var p = melanger(possibles(r)).sort(function (a, b) { return reste[b] / FORMES_TEST[b] - reste[a] / FORMES_TEST[a]; });
+      forme[r.id] = p[0];
+      reste[p[0]]--;
+    });
+    return regles.map(function (r) {
+      var f = forme[r.id];
+      return { exo: melanger(exosDe(r, f))[0], mode: f };
+    });
+  }
+
   // Test de positionnement : TAILLE_TEST règles au plus, prises à tour de rôle dans
   // chaque sous-thème (au hasard à l'intérieur), puis remises dans l'ordre du parcours.
   // Sert aussi au bilan de fin de parcours : « permises » limite alors le tirage aux règles du parcours.
@@ -1634,13 +1785,18 @@
       var rates = Object.keys(s.resultatsTest).filter(function (id) { return !s.resultatsTest[id]; });
       etat.test = { date: Date.now(), rates: rates };
       etat.parcours = "perso";
-      html += '<p>Les règles réussies sont marquées « Validées au test ». ' + (rates.length
+      html += '<p>Les règles réussies ne vous seront pas redemandées dans le parcours. Dans quelques jours, une question par règle viendra <strong>confirmer</strong> qu\'elles sont bien sues. ' + (rates.length
         ? "<strong>Votre parcours personnalisé est prêt</strong> : il reprend les thèmes où vous avez fait une erreur. Retrouvez-le sur l'accueil, sous « Mon parcours »."
         : "Aucune erreur : choisissez le parcours de votre niveau sur l'accueil.") + '</p><ul class="liste-test">';
       // Seules les règles testées changent : les autres gardent leur résultat précédent.
+      var rangOk = 0;
       REGLES.filter(function (r) { return r.id in s.resultatsTest; }).forEach(function (r) {
         var ok = s.resultatsTest[r.id];
-        if (ok) etat.regles[r.id] = { test: true };
+        // Confirmation étalée entre 3 et 7 jours, pour ne pas tout redemander le même jour.
+        if (ok) {
+          var deja = etat.regles[r.id];
+          if (!deja || !deja.confirme) etat.regles[r.id] = { test: true, du: Date.now() + (3 + rangOk++ % 5) * JOUR, exo: s.exosTest[r.id] };
+        }
         else delete etat.regles[r.id];
         html += '<li class="' + (ok ? "ok" : "ko") + '">' + (ok ? "✔ " : "✘ ") + esc(r.titre) + "</li>";
       });
@@ -1666,7 +1822,7 @@
         if (!c) return;
         html += "<li><strong>" + esc(c.titre) + "</strong> · " + c.justes + " / " + c.total + barre(c.justes / c.total)
           + (c.rates.length ? '<ul class="liste-test">' + c.rates.map(function (r) {
-            return '<li class="ko">✘ ' + lien("/regle/" + encodeURIComponent(r.id), esc(r.titre)) + "</li>";
+            return '<li class="ko">✘ ' + lien("/regles/" + encodeURIComponent(r.id), esc(r.titre)) + "</li>";
           }).join("") + "</ul>" : "") + "</li>";
       });
       html += "</ul>";
@@ -1676,7 +1832,7 @@
       var r = REGLE_PAR_ID[s.regleId];
       html += "<p>" + esc(r.titre) + "</p>" + barre(maitrise(r));
       if (statut(r) === "acquise") {
-        html += '<p class="bravo">Règle acquise ! 🎉</p>';
+        html += '<p class="bravo">Règle acquise !</p>';
         if (avances(r).length) html += encartAllerPlusLoin(r);
       } else html += '<p class="note">La règle est acquise quand les exercices essentiels ont été réussis deux fois de suite.</p>';
     } else if (s.mode === "avance") {
@@ -1725,6 +1881,7 @@
         var i = Number(cible.getAttribute("data-jeton"));
         return repondre(!!q.analyse.jetons[i].faute, { jeton: i });
       }
+      if (action === "passer") return repondre(false, { passe: true });
       if (action === "aucune") return repondre(!q.analyse.aUneFaute, { aucune: true });
       if (cible.hasAttribute("data-option")) {
         var o = Number(cible.getAttribute("data-option"));
@@ -1760,6 +1917,11 @@
       if (bloc) bloc.scrollIntoView({ behavior: "smooth", block: "start" });
       return;
     }
+    if (action === "voir-parcours") {
+      app.querySelectorAll(".parcours li[hidden]").forEach(function (li) { li.hidden = false; });
+      cible.remove();
+      return;
+    }
     if (action === "deplier-plus-loin") return deplierPlusLoin(cible);
     if (cible.hasAttribute("data-relire")) return relireAction(cible);
     if (cible.hasAttribute("data-filtre-relecture")) {
@@ -1788,6 +1950,17 @@
 
   // Liens internes : on change d'adresse sans recharger la page (History API).
   // Un lien vers la page déjà affichée (« Refaire une session ») relance la vue.
+  document.getElementById("theme").addEventListener("click", changerTheme);
+  if (window.matchMedia) {
+    var mq = window.matchMedia("(prefers-color-scheme: dark)");
+    if (mq.addEventListener) mq.addEventListener("change", majBoutonTheme);
+  }
+  majBoutonTheme();
+  // Un thème ouvert dans Cours le reste (l'évènement « toggle » ne remonte pas : on l'écoute en capture).
+  app.addEventListener("toggle", function (ev) {
+    var t = ev.target.getAttribute && ev.target.getAttribute("data-theme-cours");
+    if (t) themesOuverts[t] = ev.target.open;
+  }, true);
   document.addEventListener("click", function (ev) {
     if (ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
     var a = ev.target.closest("a[href]");
@@ -1874,9 +2047,9 @@
     session = null;
     if (lectureVocale()) window.speechSynthesis.cancel();
     switch (parts[0]) {
-      case "cours": return parts[1] ? vueCategorie(parts[1]) : vueCours();
+      case "cours": return parts[1] ? vueCategorie(parts[1]) : vueCours(false);
       case "regle": return vueRegle(parts[1], parts[2] === "plus-loin");
-      case "regles": return parts[1] ? vueLecture(parts[1]) : vueRegles();
+      case "regles": return parts[1] ? vueRegle(parts[1]) : vueCours(true);
       case "reviser": return vueReviser();
       case "progres": return vueProgres();
       case "projet": case "apropos": return vueProjet();

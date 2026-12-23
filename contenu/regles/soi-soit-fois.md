@@ -18,6 +18,15 @@ Cas particuliers et pièges
   7. Expressions figées : cela va de soi, ainsi soit-il, soit un triangle ABC.
 Niveau : collège.
 
+## Cartes
+
+- soi | lui-même, elle-même | Rentrer chez **soi**.
+- soit | être, ou un choix | Il faut qu'il **soit** là.
+- soie | le tissu | Une écharpe en **soie**.
+- foi | la confiance, la croyance | De bonne **foi**.
+- foie | l'organe | Une crise de **foie**.
+- fois | le nombre, la répétition | Une **fois** par an.
+
 ## En bref
 
 - **soi** = lui-même (chez **soi**) ; **soit** = verbe être (qu'il **soit**) ou « ou bien » (**soit**… **soit**…) ; **soie** = le tissu.

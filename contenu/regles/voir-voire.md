@@ -16,6 +16,11 @@ Cas particuliers et pièges
   4. Expressions avec le verbe : fais voir, on verra, il faut voir.
 Niveau : supérieur.
 
+## Cartes
+
+- voir | le verbe | Aller **voir** un film.
+- voire | et même | Des jours, **voire** des mois.
+
 ## En bref
 
 - **voire** = **et même** : difficile, **voire** impossible → difficile, **et même** impossible.

@@ -16,6 +16,12 @@ Cas particuliers et pièges
   5. mâle s'accorde : des chiens mâles.
 Niveau : collège.
 
+## Cartes
+
+- mal | contraire de « bien » | Écrire **mal**.
+- mâle | contraire de « femelle » | Un lion **mâle**.
+- malle | un grand coffre | Une **malle** de voyage.
+
 ## En bref
 
 - **mal** : la douleur ou le contraire de « bien » : j'ai **mal**, c'est **mal** fait ;

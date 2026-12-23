@@ -10,10 +10,12 @@ window.PLUME_PAGES = {
     html: `<div class="presentation">
 <h1>Le savoir libre, pour tous</h1>
 <p class="accroche">Entraînez-vous à l'orthographe, à la grammaire et à la conjugaison gratuitement, sans compte ni publicité.</p>
+<div class="ligne-boutons depart"><a class="bouton principal" href="/session/a-a" rel="nofollow">Commencer</a> <a class="bouton" href="/test" rel="nofollow">Tester mon niveau</a></div>
+<p class="note depart-note">Commencer : la première règle, « a ou à ». Tester : 15 questions pour repérer ce que vous savez déjà.</p>
 <ul class="valeurs">
 <li><strong>Libre</strong><span>Le code et les cours sont sous licences libres : chacun peut les utiliser, les copier et les améliorer.</span></li>
 <li><strong>Gratuit</strong><span>Toutes les règles et tous les exercices sont ouverts, sans abonnement ni module payant.</span></li>
-<li><strong>Sans collecte de données</strong><span>Pas de compte, pas de traceur, pas de publicité. Votre progression reste sur votre appareil.</span></li>
+<li><strong>Sans données personnelles</strong><span>Pas de compte, pas de cookie, pas de publicité. Votre progression reste sur votre appareil.</span></li>
 </ul>
 </div>`,
     suite: `<p>Le Projet Plume propose des fiches de règles claires et des exercices corrigés : homophones, accords, participe passé, conjugaison, tournures fautives. Chaque règle s'apprend en quelques minutes, puis revient au bon moment pour être retenue.</p>`
@@ -21,7 +23,7 @@ window.PLUME_PAGES = {
 
   projet: {
     titre: "Le Projet Plume",
-    description: "Le Projet Plume est un site libre et gratuit pour apprendre l'orthographe française : pas de compte, pas de publicité, aucune donnée collectée.",
+    description: "Le Projet Plume est un site libre et gratuit pour apprendre l'orthographe française : pas de compte, pas de publicité, aucune donnée personnelle collectée.",
     html: `<h1>Le Projet Plume</h1>
 <div class="fiche-texte">
 <p><strong>La Plume de Diderot est le site du Projet Plume : un site libre et gratuit pour bien écrire le français.</strong> On y trouve des fiches de règles et des exercices d'orthographe, de grammaire et de conjugaison, du collège au niveau adulte.</p>
@@ -50,24 +52,22 @@ window.PLUME_PAGES = {
 <p>Votre progression est enregistrée <strong>uniquement dans votre navigateur</strong>, sur votre appareil. Elle n'est jamais envoyée sur Internet. À la fin d'une série d'exercices, le site envoie seulement un total anonyme (par exemple « règle a / à : 11 réponses, dont 9 justes »), sans rien qui permette de savoir qui l'a fait. La page <a href="/progres">Ma progression</a> explique comment la conserver et la transférer d'un appareil à l'autre.</p>
 
 <h2>Comment ce projet a été fait</h2>
-<p>Le Projet Plume a été réalisé, faute de mieux, <strong>en grande partie avec une intelligence artificielle</strong> (Claude, d'Anthropic) : sans équipe ni moyens pour tout écrire à la main, c'était la seule façon de le faire exister. Les règles et les exercices sont vérifiés et relus, mais des erreurs peuvent rester.</p>
+<p>Le Projet Plume a été réalisé, faute de mieux, <strong>en grande partie avec une intelligence artificielle</strong> (Claude, d'Anthropic) : sans équipe ni moyens pour tout écrire à la main, c'était la seule façon de le faire exister. Les règles et les exercices passent des contrôles automatiques, mais leur relecture par un humain n'est pas terminée : des erreurs peuvent rester.</p>
 <p><strong>Si quelqu'un souhaite reprendre le projet et tout refaire à la main, c'est bienvenu.</strong> Le code et les contenus sont libres : ils sont faits pour être copiés, corrigés et améliorés.</p>
 
 <h2>Nous écrire</h2>
-<p>Une erreur dans un exercice, une idée, un avis ? Tous les retours sont les bienvenus : passez par la page <a href="/contact">Contact</a> ou écrivez à <a href="mailto:projet-plume@proton.me">projet-plume@proton.me</a>.</p>
+<p>Une erreur, une idée, un avis, l'envie de participer ou de reprendre le projet ? Passez par la page <a href="/contact">Contact</a> ou écrivez à <a href="mailto:projet-plume@proton.me">projet-plume@proton.me</a>. Pour une erreur dans un exercice, le plus simple est le lien « Signaler une erreur », sous chaque correction.</p>
+<p>Un exercice n'est marqué comme validé qu'après avoir été relu par un humain : ce travail est à faire, et votre aide est la bienvenue.</p>
 
 <h2>Licences</h2>
 <ul>
 <li>Code du site : <a href="/COPYING">GNU GPL version 3</a> ou ultérieure.</li>
+<li>Police des titres : Literata, sous <a href="/polices/OFL-Literata.txt">licence SIL Open Font 1.1</a>.</li>
 <li>Fiches, explications et exercices rédigés pour le projet : Creative Commons BY-SA 4.0.</li>
 <li>Toutes les phrases d'exercice sont écrites pour le projet. Les conjugaisons sont vérifiées avec Verbiste (Pierre Sarrazin), sous licence GPL 2 ou ultérieure, mention affichée sous la correction.</li>
 </ul>
 <p>Seules des ressources sous licence libre sont utilisées. La terminologie suit le document officiel <em>Grammaire du français — Terminologie grammaticale</em> (Éduscol, 2020). Les rectifications orthographiques de 1990 sont acceptées.</p>
 
-<h2>Signaler une erreur</h2>
-<p>Sous chaque correction, une ligne indique la règle et le numéro de l'exercice. Ce numéro suffit pour retrouver la phrase et la corriger. Les exercices sont relus un par un avant d'être marqués comme validés.</p>
-<h2>Contact</h2>
-<p>Une erreur, une idée, l'envie de participer ou de reprendre le projet ? Écrivez à <a href="mailto:projet-plume@proton.me">projet-plume@proton.me</a>.</p>
 </div>`
   },
 

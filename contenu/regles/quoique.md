@@ -18,6 +18,11 @@ Cas particuliers et pièges
   5. Élision : quoiqu'il, quoi qu'il.
 Niveau : supérieur.
 
+## Cartes
+
+- quoique | bien que | **Quoique** fatigué, il court.
+- quoi que | quelle que soit la chose que | **Quoi que** tu dises.
+
 ## En bref
 
 - **quoique** (un mot) = **bien que** : **quoiqu'**il pleuve → **bien qu'**il pleuve.

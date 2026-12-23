@@ -4,6 +4,11 @@ Identifiant : futur-conditionnel
 Niveau : collège
 Résumé : Je viendrai ou je viendrais ? Passez à « nous ».
 
+## Cartes
+
+- -rai | futur, « nous -rons » | Demain, je viend**rai**.
+- -rais | conditionnel, « nous -rions » | Si je pouvais, je viend**rais**.
+
 ## Fiche
 
 À la 1re personne du singulier, on confond souvent :

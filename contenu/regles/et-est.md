@@ -19,6 +19,11 @@ Cas particuliers et pièges
 Hors sujet : « hait », « haie », « eh ».
 Niveau : collège.
 
+## Cartes
+
+- et | ajoute quelque chose | Du pain **et** du beurre.
+- est | verbe être | Il **est** tard.
+
 ## En bref
 
 - **est** est le verbe **être** : il est tard, elle est partie.

@@ -19,6 +19,8 @@ Format d'un fichier de règle
     Résumé : une phrase
 
     ## Analyse                    (facultatif, pour les relecteurs ; ignoré par l'application)
+    ## Cartes                     (facultatif : 2 à 6 mots à distinguer, montrés en grand côte à côte ;
+                                   une ligne par mot : « - à | préposition | Il va **à** Paris. »)
     ## En bref                    (facultatif : la règle en 3 ou 4 lignes, montrée avant les exercices ;
                                    sans cette section, l'application prend le début de la fiche)
     ## Fiche                      (le cours)
@@ -56,7 +58,7 @@ import xml.etree.ElementTree as ET
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NIVEAUX = {"collège": "college", "college": "college", "lycée": "lycee", "lycee": "lycee",
            "supérieur": "superieur", "superieur": "superieur"}
-SECTIONS = {"analyse": None, "en bref": "bref", "fiche": "fiche", "pour aller plus loin": "plusloin",
+SECTIONS = {"analyse": None, "cartes": "cartes", "en bref": "bref", "fiche": "fiche", "pour aller plus loin": "plusloin",
             "exercices essentiels": "ess", "exercices avancés": "av", "exercices avances": "av"}
 
 # --- Conjugaison (données Verbiste, GPL-2+) ---
@@ -133,7 +135,7 @@ class Erreur(Exception):
 def lire_regle(chemin, erreurs, attentions):
     nom = os.path.basename(chemin)
     lignes = open(chemin, encoding="utf-8").read().split("\n")
-    regle = {"titre": None, "id": None, "niveau": None, "resume": "", "fiche": [], "plusloin": [], "bref": [], "exercices": []}
+    regle = {"titre": None, "id": None, "niveau": None, "resume": "", "fiche": [], "plusloin": [], "bref": [], "cartes": [], "exercices": []}
     section = "entete"
     courant = None  # exercice en cours de lecture
     vus = set()
@@ -157,7 +159,7 @@ def lire_regle(chemin, erreurs, attentions):
             clore()
             titre = ligne[3:].strip().lower()
             if titre not in SECTIONS:
-                err(no, "section inconnue « %s » (attendu : Analyse, En bref, Fiche, Pour aller plus loin, Exercices essentiels, Exercices avancés)" % ligne[3:].strip())
+                err(no, "section inconnue « %s » (attendu : Analyse, Cartes, En bref, Fiche, Pour aller plus loin, Exercices essentiels, Exercices avancés)" % ligne[3:].strip())
                 section = None
             else:
                 section = SECTIONS[titre]
@@ -176,6 +178,14 @@ def lire_regle(chemin, erreurs, attentions):
                     regle["resume"] = val
             elif ligne.strip():
                 err(no, "ligne inattendue avant la première section : « %s »" % ligne.strip())
+            continue
+        if section == "cartes":
+            if ligne.strip():
+                morceaux = [x.strip() for x in ligne.strip()[2:].split("|")]
+                if not ligne.strip().startswith("- ") or len(morceaux) != 3 or not all(morceaux):
+                    err(no, "carte attendue sous la forme « - mot | sens | exemple »")
+                else:
+                    regle["cartes"].append(morceaux)
             continue
         if section in ("fiche", "plusloin", "bref"):
             regle[section].append(brut)
@@ -216,6 +226,10 @@ def lire_regle(chemin, erreurs, attentions):
         "fiche": fiche + ("\n\n**Pour aller plus loin**\n" + plus if plus else ""),
         "exercices": regle["exercices"],
     }
+    if regle["cartes"]:
+        if not 2 <= len(regle["cartes"]) <= 6:
+            erreurs.append(nom + " : 2 à 6 cartes attendues")
+        resultat["cartes"] = regle["cartes"]
     bref = "\n".join(regle["bref"]).strip()
     if bref:
         resultat["bref"] = bref

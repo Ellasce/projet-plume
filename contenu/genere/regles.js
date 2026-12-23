@@ -354,6 +354,18 @@ window.PLUME_REGLES = [
     "e": "« Avoir à cœur » : « elle avait à cœur » → verbe « a », suivi de la préposition « à ».",
     "id": "a-a.33"
    }
+  ],
+  "cartes": [
+   [
+    "a",
+    "verbe avoir",
+    "Il **a** faim."
+   ],
+   [
+    "à",
+    "préposition",
+    "Il va **à** Paris."
+   ]
   ]
  },
  {
@@ -4494,6 +4506,18 @@ window.PLUME_REGLES = [
     "id": "ca-sa.18"
    }
   ],
+  "cartes": [
+   [
+    "ça",
+    "cela",
+    "**Ça** marche."
+   ],
+   [
+    "sa",
+    "possessif, comme « ma »",
+    "**Sa** voiture."
+   ]
+  ],
   "bref": "- **ça** veut dire **cela** : **ça** marche (cela marche).\n- **sa** indique à qui est la chose, devant un nom féminin : **sa** voiture (la sienne). On peut dire **ma**.\n\n> Ça me plaît. → Cela me plaît ✔ → **ça**\n> Il cherche sa clé. → Il cherche ma clé ✔ → **sa**"
  },
  {
@@ -4706,6 +4730,18 @@ window.PLUME_REGLES = [
     "id": "ce-ceux.18"
    }
   ],
+  "cartes": [
+   [
+    "ce",
+    "devant un nom, ou « la chose »",
+    "**Ce** livre."
+   ],
+   [
+    "ceux",
+    "pluriel de « celui »",
+    "**Ceux** qui ont fini."
+   ]
+  ],
   "bref": "- **ceux** remplace des noms au **pluriel** : **ceux** qui sont venus → **celui** qui est venu.\n- **ce** est devant un nom (**ce** livre) ou veut dire « la chose » (**ce** que tu dis)."
  },
  {
@@ -4895,6 +4931,38 @@ window.PLUME_REGLES = [
     "e": "« Je me suis blessé » : verbe pronominal, « s'est ».",
     "id": "ce-se-ces-ses.18"
    }
+  ],
+  "cartes": [
+   [
+    "ce",
+    "pour montrer",
+    "**Ce** livre."
+   ],
+   [
+    "se",
+    "devant un verbe",
+    "Il **se** lave."
+   ],
+   [
+    "ces",
+    "pluriel de « ce »",
+    "**Ces** livres-là."
+   ],
+   [
+    "ses",
+    "possessif, les siens",
+    "**Ses** livres."
+   ],
+   [
+    "c'est",
+    "cela est",
+    "**C'est** vrai."
+   ],
+   [
+    "s'est",
+    "se + est",
+    "Il **s'est** trompé."
+   ]
   ]
  },
  {
@@ -5097,6 +5165,18 @@ window.PLUME_REGLES = [
     "e": "« Censé » s'accorde avec « ils » : « censés ».",
     "id": "cense-sense.17"
    }
+  ],
+  "cartes": [
+   [
+    "censé",
+    "supposé",
+    "Il est **censé** venir."
+   ],
+   [
+    "sensé",
+    "plein de bon sens",
+    "Un choix **sensé**."
+   ]
   ],
   "bref": "- **censé** = **supposé**, suivi d'un verbe : il est **censé** venir → il est **supposé** venir.\n- **sensé** = **raisonnable**, qui a du bon **sens** : une idée **sensée**."
  },
@@ -5318,6 +5398,18 @@ window.PLUME_REGLES = [
     "e": "Devant un pluriel, au conditionnel : « ce seraient ».",
     "id": "cest-ce-sont.19"
    }
+  ],
+  "cartes": [
+   [
+    "c'est",
+    "devant un singulier",
+    "**C'est** mon frère."
+   ],
+   [
+    "ce sont",
+    "devant un pluriel",
+    "**Ce sont** mes frères."
+   ]
   ],
   "bref": "- Devant un **singulier** : **c'est** mon ami.\n- Devant un **pluriel**, à l'écrit soigné : **ce sont** mes amis.\n\n« C'est des… » s'entend souvent à l'oral, mais il faut écrire **ce sont**."
  },
@@ -5541,6 +5633,23 @@ window.PLUME_REGLES = [
     "id": "cet-cette.19"
    }
   ],
+  "cartes": [
+   [
+    "ce",
+    "masculin + consonne",
+    "**Ce** garçon."
+   ],
+   [
+    "cet",
+    "masculin + voyelle ou h muet",
+    "**Cet** arbre."
+   ],
+   [
+    "cette",
+    "féminin",
+    "**Cette** idée."
+   ]
+  ],
   "bref": "- **cet** et **cette** se prononcent pareil : regardez le **genre** du nom.\n- **une** → **cette** : **cette** idée. **un** → **cet** devant une voyelle (**cet** arbre), sinon **ce** (**ce** garçon)."
  },
  {
@@ -5743,6 +5852,18 @@ window.PLUME_REGLES = [
     "e": "« Chaque » ne prend jamais de s : « chaque fois ».",
     "id": "chaque-chacun.17"
    }
+  ],
+  "cartes": [
+   [
+    "chaque",
+    "devant un nom",
+    "**Chaque** élève."
+   ],
+   [
+    "chacun",
+    "sans nom derrière",
+    "**Chacun** son tour."
+   ]
   ],
   "bref": "- **chaque** est suivi d'un **nom** : **chaque** élève, **chaque** jour.\n- **chacun** s'emploie **seul** : **chacun** doit venir ; ces livres coûtent dix euros **chacun**.\n- Toujours au **singulier** : chaque enfant **a**, chacun **a**."
  },
@@ -11047,6 +11168,18 @@ window.PLUME_REGLES = [
     "id": "davantage.17"
    }
   ],
+  "cartes": [
+   [
+    "davantage",
+    "plus",
+    "Dormir **davantage**."
+   ],
+   [
+    "d'avantages",
+    "de bénéfices",
+    "Beaucoup **d'avantages**."
+   ]
+  ],
   "bref": "- **davantage** (un mot) = **plus** : dors **davantage** → dors **plus**.\n- **d'avantages** = **de bénéfices** : beaucoup **d'avantages** → beaucoup **de bénéfices**."
  },
  {
@@ -11476,6 +11609,23 @@ window.PLUME_REGLES = [
     "e": "Expression figée avec le cube du jeu : « les dés sont jetés ».",
     "id": "des-des-des.17"
    }
+  ],
+  "cartes": [
+   [
+    "des",
+    "article",
+    "**Des** pommes."
+   ],
+   [
+    "dès",
+    "à partir de",
+    "**Dès** demain."
+   ],
+   [
+    "dés",
+    "pluriel de « dé »",
+    "Lancer les **dés**."
+   ]
   ],
   "bref": "- **des** : article, devant un nom au pluriel : **des** pommes, le bruit **des** voitures ;\n- **dès** = « à partir de » : **dès** demain, **dès** que tu arrives ;\n- **dés** : le petit cube du jeu : lancer les **dés**."
  },
@@ -12368,6 +12518,38 @@ window.PLUME_REGLES = [
     "e": "« Certains de notre choix » : « sûr » garde l'accent au pluriel, « sûrs ».",
     "id": "du-du.19"
    }
+  ],
+  "cartes": [
+   [
+    "du",
+    "de + le",
+    "**Du** pain."
+   ],
+   [
+    "dû",
+    "participe de « devoir »",
+    "Il a **dû** partir."
+   ],
+   [
+    "sur",
+    "au-dessus de",
+    "**Sur** la table."
+   ],
+   [
+    "sûr",
+    "certain",
+    "J'en suis **sûr**."
+   ],
+   [
+    "mur",
+    "la paroi",
+    "Un **mur** blanc."
+   ],
+   [
+    "mûr",
+    "prêt à être cueilli",
+    "Un fruit **mûr**."
+   ]
   ],
   "bref": "- **dû** (avec accent) vient du verbe **devoir** : j'ai **dû** partir. Sinon, **du** : **du** pain.\n- **sûr** = **certain** : je suis **sûr**. Sinon, **sur** : **sur** la table.\n- **mûr** = **à point** : un fruit **mûr**. Sinon, **mur** : le **mur**."
  },
@@ -13712,6 +13894,18 @@ window.PLUME_REGLES = [
     "id": "et-est.19"
    }
   ],
+  "cartes": [
+   [
+    "et",
+    "ajoute quelque chose",
+    "Du pain **et** du beurre."
+   ],
+   [
+    "est",
+    "verbe être",
+    "Il **est** tard."
+   ]
+  ],
   "bref": "- **est** est le verbe **être** : il est tard, elle est partie.\n- **et** ajoute quelque chose : du pain **et** du beurre.\n\n**Le test** : remplacez par **était**. Si la phrase reste correcte, écrivez **est**. Sinon, écrivez **et**.\n> La porte est ouverte. → La porte était ouverte ✔ → **est**\n> Un chien et un chat. → Un chien était un chat ✘ → **et**"
  },
  {
@@ -14325,6 +14519,18 @@ window.PLUME_REGLES = [
     "e": "Regret poli : conditionnel passé, « nous aurions voulu » → « j'aurais voulu ».",
     "id": "futur-conditionnel.17"
    }
+  ],
+  "cartes": [
+   [
+    "-rai",
+    "futur, « nous -rons »",
+    "Demain, je viend**rai**."
+   ],
+   [
+    "-rais",
+    "conditionnel, « nous -rions »",
+    "Si je pouvais, je viend**rais**."
+   ]
   ]
  },
  {
@@ -16199,6 +16405,23 @@ window.PLUME_REGLES = [
     "e": "« A l'air pris » : participe passé employé comme adjectif, « réussi ».",
     "id": "infinitif-participe.21"
    }
+  ],
+  "cartes": [
+   [
+    "-er",
+    "on entendrait « prendre »",
+    "Il faut chant**er**."
+   ],
+   [
+    "-é",
+    "on entendrait « pris »",
+    "Il a chant**é**."
+   ],
+   [
+    "-ez",
+    "avec « vous »",
+    "Vous chant**ez**."
+   ]
   ]
  },
  {
@@ -16668,6 +16891,23 @@ window.PLUME_REGLES = [
     "id": "la-la.21"
    }
   ],
+  "cartes": [
+   [
+    "la",
+    "comme « le » ou « les »",
+    "Je **la** vois."
+   ],
+   [
+    "l'a",
+    "comme « l'avait »",
+    "Il **l'a** vu."
+   ],
+   [
+    "là",
+    "un lieu, « ici »",
+    "Reste **là**."
+   ]
+  ],
   "bref": "- **la** va devant un nom ou devant un verbe : **la** porte, je **la** vois. On peut dire **le** ou **les**.\n- **l'a** contient le verbe **avoir** : il **l'a** vu. On peut dire **l'avait**.\n- **là** indique un lieu : reste **là**. On peut dire **ici**."
  },
  {
@@ -17108,6 +17348,23 @@ window.PLUME_REGLES = [
     "id": "leur-leurs.20"
    }
   ],
+  "cartes": [
+   [
+    "leur",
+    "devant un verbe, « lui »",
+    "Je **leur** parle."
+   ],
+   [
+    "leur",
+    "devant un nom singulier",
+    "**Leur** maison."
+   ],
+   [
+    "leurs",
+    "devant un nom pluriel",
+    "**Leurs** enfants."
+   ]
+  ],
   "bref": "- Devant un **verbe**, **leur** ne prend **jamais de s** : je **leur** parle. On peut dire **lui**.\n- Devant un **nom**, on regarde le nom : **leur** maison (une seule), **leurs** enfants (plusieurs).\n\n> Je leur écris. → Je lui écris ✔ → **leur**\n> Ils rangent leurs affaires. → « affaires » est au pluriel → **leurs**"
  },
  {
@@ -17522,6 +17779,28 @@ window.PLUME_REGLES = [
     "e": "« T'avait-il rendu ton livre ? » : te + avoir, « t'a ».",
     "id": "ma-m-a.18"
    }
+  ],
+  "cartes": [
+   [
+    "ma",
+    "devant un nom",
+    "**Ma** veste."
+   ],
+   [
+    "m'a",
+    "me + a (avoir)",
+    "Il **m'a** aidé."
+   ],
+   [
+    "mon",
+    "devant un nom",
+    "**Mon** bureau."
+   ],
+   [
+    "m'ont",
+    "me + ont (avoir)",
+    "Ils **m'ont** aidé."
+   ]
   ],
   "bref": "- **ma, ta, mon, ton** sont devant un **nom** : **ma** veste, **ton** sac.\n- **m'a, t'a, m'ont, t'ont** = **me / te + avoir** : il **m'a** prêté → il **m'avait** prêté."
  },
@@ -18170,6 +18449,23 @@ window.PLUME_REGLES = [
     "id": "mal-male-malle.17"
    }
   ],
+  "cartes": [
+   [
+    "mal",
+    "contraire de « bien »",
+    "Écrire **mal**."
+   ],
+   [
+    "mâle",
+    "contraire de « femelle »",
+    "Un lion **mâle**."
+   ],
+   [
+    "malle",
+    "un grand coffre",
+    "Une **malle** de voyage."
+   ]
+  ],
   "bref": "- **mal** : la douleur ou le contraire de « bien » : j'ai **mal**, c'est **mal** fait ;\n- **mâle** : le contraire de « femelle » : le lion **mâle** ;\n- **malle** : le grand coffre : une **malle** au grenier."
  },
  {
@@ -18595,6 +18891,28 @@ window.PLUME_REGLES = [
     "e": "Avec « on », le verbe mettre s'écrit comme avec « il » : « on met ».",
     "id": "mes-mais-met.19"
    }
+  ],
+  "cartes": [
+   [
+    "mes",
+    "possessif, comme « tes »",
+    "**Mes** clés."
+   ],
+   [
+    "mais",
+    "opposition",
+    "Petit, **mais** rapide."
+   ],
+   [
+    "met",
+    "mettre : il, elle, on",
+    "Il **met** son manteau."
+   ],
+   [
+    "mets",
+    "mettre : je, tu",
+    "Je **mets** la table."
+   ]
   ],
   "bref": "- **mes** = les miens, les miennes : **mes** clés → **tes** clés.\n- **mais** marque une opposition : il fait beau, **mais** froid → il fait beau, **pourtant** froid.\n- **met / mets** = verbe **mettre** : il **met** → il **mettait**."
  },
@@ -20149,6 +20467,18 @@ window.PLUME_REGLES = [
     "id": "ni-n-y.18"
    }
   ],
+  "cartes": [
+   [
+    "ni",
+    "relie des mots niés",
+    "**Ni** thé **ni** café."
+   ],
+   [
+    "n'y",
+    "ne + y, devant un verbe",
+    "Il **n'y** a personne."
+   ]
+  ],
   "bref": "- **n'y** = **ne + y**, devant un verbe : il **n'y** a rien → il **y** a quelque chose.\n- **ni** relie deux éléments niés : **ni** pain **ni** lait → du pain **et** du lait."
  },
  {
@@ -21378,6 +21708,28 @@ window.PLUME_REGLES = [
     "id": "notre-notre.18"
    }
   ],
+  "cartes": [
+   [
+    "notre",
+    "devant un nom",
+    "**Notre** maison."
+   ],
+   [
+    "le nôtre",
+    "remplace un nom",
+    "C'est **le nôtre**."
+   ],
+   [
+    "votre",
+    "devant un nom",
+    "**Votre** avis."
+   ],
+   [
+    "le vôtre",
+    "remplace un nom",
+    "C'est **le vôtre**."
+   ]
+  ],
   "bref": "- Devant un **nom** : **notre**, **votre**, sans accent → **notre** maison.\n- Avec **le, la, les** devant : **nôtre**, **vôtre**, avec un accent → c'est **la nôtre**."
  },
  {
@@ -21806,6 +22158,18 @@ window.PLUME_REGLES = [
     "e": "« Les élèves qu'il a interrogés » : pronom « on ». Le dernier « ont » est le verbe (avaient répondu).",
     "id": "on-ont.19"
    }
+  ],
+  "cartes": [
+   [
+    "on",
+    "pronom, comme « il »",
+    "**On** arrive."
+   ],
+   [
+    "ont",
+    "verbe avoir",
+    "Ils **ont** faim."
+   ]
   ],
   "bref": "- **on** est un pronom, comme **il** : on mange, on arrive.\n- **ont** est le verbe **avoir** au pluriel : ils ont faim, elles ont fini.\n\n**Le test** : remplacez par **il** ou par **avaient**.\n> On a gagné. → Il a gagné ✔ → **on**\n> Ils ont gagné. → Ils avaient gagné ✔ → **ont**"
  },
@@ -22247,6 +22611,18 @@ window.PLUME_REGLES = [
     "id": "ou-ou.20"
    }
   ],
+  "cartes": [
+   [
+    "ou",
+    "un choix, « ou bien »",
+    "Fromage **ou** dessert ?"
+   ],
+   [
+    "où",
+    "un lieu, un moment",
+    "**Où** vas-tu ?"
+   ]
+  ],
   "bref": "- **ou** (sans accent) propose un choix : fromage **ou** dessert. On peut dire **ou bien**.\n- **où** (avec accent) indique un lieu ou un moment : **où** vas-tu ? le jour **où** il est parti.\n\n> Tu viens ou tu restes ? → ou bien tu restes ✔ → **ou**\n> La ville où j'habite. → la ville ou bien j'habite ✘ → **où**"
  },
  {
@@ -22449,6 +22825,18 @@ window.PLUME_REGLES = [
     "e": "« Car son chat s'était perdu » : « parce que ».",
     "id": "parce-que.17"
    }
+  ],
+  "cartes": [
+   [
+    "parce que",
+    "la cause, « car »",
+    "**Parce qu'**il pleut."
+   ],
+   [
+    "par ce que",
+    "par la chose que",
+    "Étonné **par ce que** tu dis."
+   ]
   ],
   "bref": "- **parce que** donne une **cause** : je reste **parce que** je suis malade → **car** je suis malade.\n- **par ce que** = **par la chose que** : commence **par ce que** tu préfères."
  },
@@ -24061,6 +24449,28 @@ window.PLUME_REGLES = [
     "id": "pere-paire-pair.17"
    }
   ],
+  "cartes": [
+   [
+    "père",
+    "le papa",
+    "Mon **père**."
+   ],
+   [
+    "paire",
+    "deux choses ensemble",
+    "Une **paire** de gants."
+   ],
+   [
+    "pair",
+    "divisible par deux",
+    "Un nombre **pair**."
+   ],
+   [
+    "perd",
+    "verbe perdre",
+    "Il **perd** ses clés."
+   ]
+  ],
   "bref": "- **père** : le papa ; **paire** : deux choses qui vont ensemble (une **paire** de gants) ;\n- **pair** : un nombre **pair** (2, 4, 6) ;\n- **perd** : verbe perdre (il **perd**, je **perds**)."
  },
  {
@@ -24295,6 +24705,23 @@ window.PLUME_REGLES = [
     "e": "Expression « quelque peu » (un peu) : « peu ».",
     "id": "peu-peut.20"
    }
+  ],
+  "cartes": [
+   [
+    "peu",
+    "pas beaucoup",
+    "Un **peu** de sel."
+   ],
+   [
+    "peut",
+    "pouvoir : il, elle, on",
+    "Il **peut** venir."
+   ],
+   [
+    "peux",
+    "pouvoir : je, tu",
+    "Tu **peux** venir."
+   ]
   ],
   "bref": "- **peut** est le verbe **pouvoir** : il **peut** venir. On peut dire **pouvait**.\n- **peu** veut dire « pas beaucoup » : un **peu** de sel.\n\n> Elle peut partir. → Elle pouvait partir ✔ → **peut**\n> Il mange peu. → Il mange pouvait ✘ → **peu**"
  },
@@ -25149,6 +25576,18 @@ window.PLUME_REGLES = [
     "e": "On corrige le mot employé (une leçon, de préférence à un échec) : « plutôt ».",
     "id": "plutot-plus-tot.19"
    }
+  ],
+  "cartes": [
+   [
+    "plutôt",
+    "de préférence",
+    "**Plutôt** un thé."
+   ],
+   [
+    "plus tôt",
+    "contraire de « plus tard »",
+    "Viens **plus tôt**."
+   ]
   ],
   "bref": "- **plus tôt** (deux mots) est le contraire de **plus tard** : il est arrivé **plus tôt**.\n- **plutôt** (un mot) signifie « de préférence » ou « assez » : je prendrai **plutôt** un thé ; c'est **plutôt** bon.\n\n> Viens plus tôt. → Viens plus tard ✔ (le sens s'inverse, mais la phrase reste correcte) → **plus tôt**\n> C'est plutôt cher. → C'est plus tard cher ✘ → **plutôt**"
  },
@@ -27736,6 +28175,18 @@ window.PLUME_REGLES = [
     "id": "pres-pret.19"
    }
   ],
+  "cartes": [
+   [
+    "près",
+    "contraire de « loin »",
+    "**Près** de la gare."
+   ],
+   [
+    "prêt",
+    "préparé",
+    "Je suis **prêt** à partir."
+   ]
+  ],
   "bref": "- **près** = à côté, le contraire de « loin » : **près** de la gare → **loin** de la gare.\n- **prêt** = préparé, et il s'accorde : elle est **prête** à partir."
  },
  {
@@ -28401,6 +28852,23 @@ window.PLUME_REGLES = [
     "id": "quand-quant.20"
    }
   ],
+  "cartes": [
+   [
+    "quand",
+    "le temps, « lorsque »",
+    "**Quand** il pleut."
+   ],
+   [
+    "quant",
+    "suivi de « à », « au », « aux »",
+    "**Quant** à moi."
+   ],
+   [
+    "qu'en",
+    "que + en",
+    "Ce **qu'en** dit Léa."
+   ]
+  ],
   "bref": "- **quand** indique le temps. On peut dire **lorsque** : **quand** il pleut.\n- **quant** est toujours suivi de **à, au, aux**. Il signifie « en ce qui concerne » : **quant à** moi.\n\n> Appelle-moi quand tu arrives. → lorsque tu arrives ✔ → **quand**\n> Quant à lui, il reste. → En ce qui le concerne ✔ → **quant**"
  },
  {
@@ -28578,6 +29046,23 @@ window.PLUME_REGLES = [
     "e": "Exclamation sur « surprise », féminin singulier : « Quelle ».",
     "id": "quel-quelle-qu-elle.16"
    }
+  ],
+  "cartes": [
+   [
+    "quel",
+    "avec un nom masculin",
+    "**Quel** temps !"
+   ],
+   [
+    "quelle",
+    "avec un nom féminin",
+    "**Quelle** heure est-il ?"
+   ],
+   [
+    "qu'elle",
+    "que + elle, « qu'il »",
+    "Je crois **qu'elle** viendra."
+   ]
   ]
  },
  {
@@ -29182,6 +29667,18 @@ window.PLUME_REGLES = [
     "e": "« Bien que riche » : « quoique » devant un adjectif.",
     "id": "quoique.17"
    }
+  ],
+  "cartes": [
+   [
+    "quoique",
+    "bien que",
+    "**Quoique** fatigué, il court."
+   ],
+   [
+    "quoi que",
+    "quelle que soit la chose que",
+    "**Quoi que** tu dises."
+   ]
   ],
   "bref": "- **quoique** (un mot) = **bien que** : **quoiqu'**il pleuve → **bien qu'**il pleuve.\n- **quoi que** (deux mots) = **quelle que soit la chose que** : **quoi que** tu fasses."
  },
@@ -29938,6 +30435,28 @@ window.PLUME_REGLES = [
     "id": "sais-sait.19"
    }
   ],
+  "cartes": [
+   [
+    "sais",
+    "savoir : je, tu",
+    "Tu **sais** nager."
+   ],
+   [
+    "sait",
+    "savoir : il, elle, on",
+    "Elle **sait** nager."
+   ],
+   [
+    "c'est",
+    "cela est",
+    "**C'est** facile."
+   ],
+   [
+    "s'est",
+    "se + est",
+    "Il **s'est** levé."
+   ]
+  ],
   "bref": "- **sais** et **sait** sont le verbe **savoir** : je **sais**, tu **sais**, il **sait**. On peut dire **savait**.\n- **c'est** veut dire « cela est » ; **s'est** se trouve devant un participe passé (il s'est levé).\n\n> Je sais nager. → Je savais nager ✔ → **sais**\n> C'est facile. → Cela est facile ✔ → **c'est**"
  },
  {
@@ -30158,6 +30677,18 @@ window.PLUME_REGLES = [
     "e": "Elle n'a pas dit au revoir : « sans ».",
     "id": "sans-s-en.19"
    }
+  ],
+  "cartes": [
+   [
+    "sans",
+    "contraire de « avec »",
+    "**Sans** sucre."
+   ],
+   [
+    "s'en",
+    "se + en, devant un verbe",
+    "Il **s'en** va."
+   ]
   ],
   "bref": "- **sans** est le contraire de **avec** : un thé **sans** sucre → un thé **avec** sucre.\n- **s'en** = **se + en**, devant un verbe : il **s'en** va → je **m'en** vais."
  },
@@ -30382,6 +30913,23 @@ window.PLUME_REGLES = [
     "id": "si-s-y.19"
    }
   ],
+  "cartes": [
+   [
+    "si",
+    "condition ou intensité",
+    "**Si** tu viens."
+   ],
+   [
+    "s'y",
+    "se + y, devant un verbe",
+    "Elle **s'y** rend."
+   ],
+   [
+    "ci",
+    "ici, avec un trait d'union",
+    "Celui-**ci**."
+   ]
+  ],
   "bref": "- **s'y** = **se + y**, devant un verbe : il **s'y** rend → je **m'y** rends.\n- **si** marque une condition ou l'intensité : **si** tu veux ; il fait **si** froid.\n- **ci** = ici, avec un trait d'union : celui-**ci**, **ci**-dessous."
  },
  {
@@ -30584,6 +31132,28 @@ window.PLUME_REGLES = [
     "e": "Tellement tôt (« si tard » fonctionne) : en deux mots.",
     "id": "sitot-bientot.17"
    }
+  ],
+  "cartes": [
+   [
+    "bientôt",
+    "dans peu de temps",
+    "À **bientôt** !"
+   ],
+   [
+    "bien tôt",
+    "très tôt",
+    "Levé **bien tôt**."
+   ],
+   [
+    "sitôt",
+    "dès que, aussitôt",
+    "**Sitôt** dit, sitôt fait."
+   ],
+   [
+    "si tôt",
+    "tellement tôt",
+    "Pourquoi partir **si tôt** ?"
+   ]
   ],
   "bref": "- **sitôt** = dès que ; **si tôt** = tellement tôt (≠ si tard).\n- **bientôt** = dans peu de temps ; **bien tôt** = très tôt (≠ bien tard).\n- **Le test** : « si tard », « bien tard » marchent ? → en **deux mots**."
  },
@@ -30789,6 +31359,38 @@ window.PLUME_REGLES = [
     "e": "Pronom, comme « en lui-même » : « soi ».",
     "id": "soi-soit-fois.17"
    }
+  ],
+  "cartes": [
+   [
+    "soi",
+    "lui-même, elle-même",
+    "Rentrer chez **soi**."
+   ],
+   [
+    "soit",
+    "être, ou un choix",
+    "Il faut qu'il **soit** là."
+   ],
+   [
+    "soie",
+    "le tissu",
+    "Une écharpe en **soie**."
+   ],
+   [
+    "foi",
+    "la confiance, la croyance",
+    "De bonne **foi**."
+   ],
+   [
+    "foie",
+    "l'organe",
+    "Une crise de **foie**."
+   ],
+   [
+    "fois",
+    "le nombre, la répétition",
+    "Une **fois** par an."
+   ]
   ],
   "bref": "- **soi** = lui-même (chez **soi**) ; **soit** = verbe être (qu'il **soit**) ou « ou bien » (**soit**… **soit**…) ; **soie** = le tissu.\n- **fois** = le nombre (trois **fois**) ; **foi** = la confiance (de bonne **foi**) ; **foie** = l'organe (le **foie**)."
  },
@@ -32652,6 +33254,18 @@ window.PLUME_REGLES = [
     "e": "« Mon arrivée » : possessif. Devant un nom féminin commençant par une voyelle, on dit « son » et non « sa ».",
     "id": "son-sont.19"
    }
+  ],
+  "cartes": [
+   [
+    "son",
+    "possessif, comme « mon »",
+    "Il range **son** sac."
+   ],
+   [
+    "sont",
+    "verbe être",
+    "Les sacs **sont** lourds."
+   ]
   ],
   "bref": "- **son** indique à qui est la chose : son vélo (le sien). On peut dire **mon**.\n- **sont** est le verbe **être** au pluriel : ils sont là. On peut dire **étaient**.\n\n> Il range son sac. → Il range mon sac ✔ → **son**\n> Les sacs sont lourds. → Les sacs étaient lourds ✔ → **sont**"
  },
@@ -35819,6 +36433,23 @@ window.PLUME_REGLES = [
     "id": "vin-vain-vingt.17"
    }
   ],
+  "cartes": [
+   [
+    "vin",
+    "la boisson",
+    "Un verre de **vin**."
+   ],
+   [
+    "vain",
+    "inutile",
+    "Un effort **vain**."
+   ],
+   [
+    "vingt",
+    "le nombre 20",
+    "**Vingt** euros."
+   ]
+  ],
   "bref": "- **vin** : la boisson : un verre de **vin** ;\n- **vain** = inutile : un effort **vain**, chercher en **vain** ;\n- **vingt** : le nombre 20 : **vingt** ans."
  },
  {
@@ -36435,6 +37066,18 @@ window.PLUME_REGLES = [
     "e": "« Voire » veut déjà dire « et même » : « voire même » est un pléonasme.",
     "id": "voir-voire.17"
    }
+  ],
+  "cartes": [
+   [
+    "voir",
+    "le verbe",
+    "Aller **voir** un film."
+   ],
+   [
+    "voire",
+    "et même",
+    "Des jours, **voire** des mois."
+   ]
   ],
   "bref": "- **voire** = **et même** : difficile, **voire** impossible → difficile, **et même** impossible.\n- **voir** est le **verbe** : aller **voir** un film."
  }

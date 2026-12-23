@@ -19,6 +19,11 @@ Cas particuliers et pièges
 Hors sujet : la négation sans « y » (règle « La négation »).
 Niveau : collège.
 
+## Cartes
+
+- ni | relie des mots niés | **Ni** thé **ni** café.
+- n'y | ne + y, devant un verbe | Il **n'y** a personne.
+
 ## En bref
 
 - **n'y** = **ne + y**, devant un verbe : il **n'y** a rien → il **y** a quelque chose.

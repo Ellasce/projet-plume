@@ -22,7 +22,7 @@ const vm = require("vm");
 const racine = path.join(__dirname, "..");
 const sortie = path.join(racine, "publication");
 const lire = (f) => fs.readFileSync(path.join(racine, f), "utf8");
-const { esc, rendreFiche } = require("../js/fiche.js");
+const { esc, rendreFicheVisuelle } = require("../js/fiche.js");
 
 const site = JSON.parse(lire("outils/site.json"));
 const contexte = { window: {} };
@@ -83,7 +83,7 @@ page({
   description: PAGES.accueil.description,
   contenu: '<section class="accueil">' + PAGES.accueil.html + PAGES.accueil.suite
     + "<p><strong>" + REGLES.length + " règles et " + nbExos + " exercices</strong>, du collège au niveau adulte.</p>"
-    + '<p><a class="bouton principal" href="/cours">Voir les cours</a> <a class="bouton" href="/regles">Lire les règles</a> <a class="bouton" href="/projet">Découvrir le projet</a></p>'
+    + '<p><a class="bouton principal" href="/cours">Voir les cours</a> <a class="bouton" href="/regles">Toutes les règles</a> <a class="bouton" href="/projet">Découvrir le projet</a></p>'
     + "<h2>Les thèmes</h2>" + listeThemes() + "</section>",
 });
 
@@ -109,18 +109,26 @@ page({
   chemin: "/regles",
   titre: "Toutes les règles d'orthographe et de grammaire — La Plume de Diderot",
   description: "Les " + REGLES.length + " fiches de règles du Projet Plume, classées par thème, à consulter librement.",
-  contenu: '<section class="regles-index"><h1>Règles</h1><p>Toutes les fiches, à consulter sans faire d\'exercices.</p>'
+  contenu: '<section class="regles-index"><h1>Règles</h1><p>Toutes les fiches, à consulter librement.</p>'
     + STRUCTURE.categories.map((cat) => "<h2>" + esc(cat.titre) + "</h2>" + cat.sous.map((s) =>
       "<h3>" + esc(s.titre) + "</h3><ul>" + s.regles.map((id) => parId[id]).filter(Boolean).map(lienRegle).join("") + "</ul>").join("")).join("") + "</section>",
 });
+// Mention affichée seulement si un relecteur humain a posé un ✔ sur les exercices.
+function mentionRelue(r) {
+  const valide = (e) => e.statut === "valide";
+  const socle = r.exercices.filter((e) => !e.avance);
+  if (!(socle.length ? socle : r.exercices).every(valide)) return "";
+  return '<div class="tags"><span class="tag relue">✔ ' + (r.exercices.every(valide) ? "Exercices relus" : "Exercices essentiels relus") + "</span></div>";
+}
 REGLES.forEach((r) => {
   const p = place[r.id];
   if (!p) return;
   const voisines = [...(liees[r.id] || [])].map((id) => parId[id]).filter(Boolean);
-  const contenu = '<article class="fiche"><nav class="ariane"><a href="/regles">Règles</a> › <a href="/cours/' + p.cat.id + '">' + esc(p.cat.titre) + "</a> › " + esc(p.sous.titre) + "</nav>"
-    + "<h1>" + esc(r.titre) + "</h1>"
+  const contenu = '<article class="fiche"><nav class="ariane"><a href="/cours">Cours</a> › <a href="/cours/' + p.cat.id + '">' + esc(p.cat.titre) + "</a> › " + esc(p.sous.titre) + "</nav>"
+    + mentionRelue(r) + "<h1>" + esc(r.titre) + "</h1>"
     + '<p class="chapeau">' + esc(r.resume) + (NIVEAUX[r.niveau] ? " Niveau : " + esc(NIVEAUX[r.niveau].toLowerCase()) + "." : "") + "</p>"
-    + '<div class="fiche-texte">' + rendreFiche(r.fiche.replace(/\*\*Pour aller plus loin\*\*/, "**Pour aller plus loin**\n")) + "</div>"
+    + '<div class="ligne-boutons fiche-action"><a class="bouton principal" href="/session/' + r.id + '" rel="nofollow">S\'entraîner sur cette règle</a></div>'
+    + '<div class="fiche-texte">' + rendreFicheVisuelle(r.fiche, r.cartes) + "</div>"
     + '<p><a class="bouton principal" href="/session/' + r.id + '" rel="nofollow">S\'entraîner : ' + pluriel(r.exercices.length, "exercice") + "</a></p>"
     + (voisines.length ? "<h2>Règles liées</h2><ul>" + voisines.map(lienRegle).join("") + "</ul>" : "")
     + "</article>";
@@ -154,7 +162,7 @@ function copier(src, dest = src) {
   fs.mkdirSync(path.dirname(vers), { recursive: true });
   fs.cpSync(de, vers, { recursive: true });
 }
-["css", "js", "img", "contenu/genere", "contenu/structure.js", "contenu/pages.js", "sw.js", "manifest.webmanifest", "COPYING"].forEach((f) => copier(f));
+["css", "js", "img", "polices", "contenu/genere", "contenu/structure.js", "contenu/pages.js", "sw.js", "manifest.webmanifest", "COPYING"].forEach((f) => copier(f));
 copier("img/favicon.ico", "favicon.ico"); // Google et les navigateurs le cherchent à la racine
 
 const aujourdhui = new Date().toISOString().slice(0, 10);

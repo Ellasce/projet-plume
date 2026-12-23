@@ -18,6 +18,11 @@ Cas particuliers et pièges
 Hors sujet : « l'on » (variante soutenue de « on »).
 Niveau : collège (cas 3 : lycée).
 
+## Cartes
+
+- on | pronom, comme « il » | **On** arrive.
+- ont | verbe avoir | Ils **ont** faim.
+
 ## En bref
 
 - **on** est un pronom, comme **il** : on mange, on arrive.

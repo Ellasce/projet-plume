@@ -1,9 +1,11 @@
 /* Projet Plume — mode hors ligne (GPL-3.0-or-later).
  * Changez VERSION à chaque mise à jour pour rafraîchir le cache. */
-var VERSION = "plume-v21";
+var VERSION = "plume-v23";
 var FICHIERS = [
   "/",
   "/css/style.css",
+  "/polices/literata-600.woff2",
+  "/js/theme.js",
   "/js/fiche.js",
   "/js/app.js",
   "/contenu/genere/regles.js",

@@ -18,6 +18,12 @@ Cas particuliers et pièges
 Hors sujet : l'accord de « vingt » dans « quatre-vingts » (règle vingt-cent-mille).
 Niveau : collège.
 
+## Cartes
+
+- vin | la boisson | Un verre de **vin**.
+- vain | inutile | Un effort **vain**.
+- vingt | le nombre 20 | **Vingt** euros.
+
 ## En bref
 
 - **vin** : la boisson : un verre de **vin** ;

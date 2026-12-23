@@ -19,6 +19,11 @@ Cas particuliers et pièges
   6. « être près de + infinitif » = être sur le point de ; « être prêt à » = être disposé à.
 Niveau : collège.
 
+## Cartes
+
+- près | contraire de « loin » | **Près** de la gare.
+- prêt | préparé | Je suis **prêt** à partir.
+
 ## En bref
 
 - **près** = à côté, le contraire de « loin » : **près** de la gare → **loin** de la gare.

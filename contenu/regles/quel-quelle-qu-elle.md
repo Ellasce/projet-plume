@@ -4,6 +4,12 @@ Identifiant : quel-quelle-qu-elle
 Niveau : lycée
 Résumé : Le test : remplacer par « qu'il ».
 
+## Cartes
+
+- quel | avec un nom masculin | **Quel** temps !
+- quelle | avec un nom féminin | **Quelle** heure est-il ?
+- qu'elle | que + elle, « qu'il » | Je crois **qu'elle** viendra.
+
 ## Fiche
 
 - **quel, quels, quelle, quelles** : s'accorde avec le nom auquel il se rapporte. On l'emploie pour poser une question ou s'exclamer.

@@ -18,6 +18,11 @@ Cas particuliers et pièges
   5. pas davantage : je n'en dirai pas davantage.
 Niveau : supérieur.
 
+## Cartes
+
+- davantage | plus | Dormir **davantage**.
+- d'avantages | de bénéfices | Beaucoup **d'avantages**.
+
 ## En bref
 
 - **davantage** (un mot) = **plus** : dors **davantage** → dors **plus**.

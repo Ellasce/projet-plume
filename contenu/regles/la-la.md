@@ -18,6 +18,12 @@ Cas particuliers et pièges
   7. « là » de renforcement (qu'est-ce que vous dites là ?).
 Niveau : collège.
 
+## Cartes
+
+- la | comme « le » ou « les » | Je **la** vois.
+- l'a | comme « l'avait » | Il **l'a** vu.
+- là | un lieu, « ici » | Reste **là**.
+
 ## En bref
 
 - **la** va devant un nom ou devant un verbe : **la** porte, je **la** vois. On peut dire **le** ou **les**.

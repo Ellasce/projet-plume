@@ -19,6 +19,13 @@ Cas particuliers et pièges
 Hors sujet : plutôt / plus tôt (règle dédiée).
 Niveau : lycée.
 
+## Cartes
+
+- bientôt | dans peu de temps | À **bientôt** !
+- bien tôt | très tôt | Levé **bien tôt**.
+- sitôt | dès que, aussitôt | **Sitôt** dit, sitôt fait.
+- si tôt | tellement tôt | Pourquoi partir **si tôt** ?
+
 ## En bref
 
 - **sitôt** = dès que ; **si tôt** = tellement tôt (≠ si tard).

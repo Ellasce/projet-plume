@@ -38,6 +38,8 @@ En cas de doute sur un point de norme : le signaler dans l'analyse avec `DOUTE :
 
 Sections **`## Fiche`** (le cours) et **`## Pour aller plus loin`** (les cas des exercices avancés, présentés dans le volet « Approfondir »).
 
+Quand la règle oppose de 2 à 6 mots ou terminaisons, ajouter une section **`## Cartes`** avant la fiche, une ligne par mot : `- à | préposition | Il va **à** Paris.` (mot, sens en quelques mots, exemple très court). Les mots s'affichent en grand, côte à côte ; la fiche garde le détail. Le bloc « **Le test** : » (ou « **L'astuce** : ») est encadré, et « **Les pièges** : » est replié automatiquement.
+
 Ajouter aussi une section **`## En bref`** : la règle en 3 ou 4 lignes (les deux formes et le test, avec un exemple qui marche et un qui ne marche pas). Elle est affichée **avant les exercices**, à chaque session, comme dans un cours : d'abord la règle expliquée simplement, puis l'application. Sans cette section, l'application prend le début de la fiche.
 
 Mise en forme : `**gras**`, lignes commençant par `- ` pour les listes, lignes commençant par `> ` pour les exemples. Pour une **forme fautive suivie de sa correction**, ne pas se contenter d'une flèche : écrire `~~pallier à~~ → ==pallier== un problème`. La forme fautive s'affiche en rouge précédée de ✘, la forme correcte surlignée en vert. La flèche seule reste pour les transformations correctes (une petite maison → des petites maisons) et les tests. Plan de la fiche :
@@ -153,12 +155,13 @@ Les nouveaux exercices sont « à relire » (pas de ✔) : seul un relecteur hum
 
 ## Annexe — Relire et valider
 
-1. Ouvrir la page **Relecture** : adresse `…/relecture` (elle n'est pas dans les menus).
+1. Ouvrir la page **Relecture** : adresse `…/relecture` (elle n'est pas dans les menus). Elle propose d'abord les règles les plus courantes (`relecturePriorite` dans `contenu/structure.js`). Une règle dont tous les exercices essentiels sont validés affiche la mention « Exercices essentiels relus » sur sa fiche.
 2. Pour chaque exercice : **✔ Valider** ou **✎ À corriger**, avec un commentaire. Les décisions restent dans le navigateur.
 3. **Exporter mes relectures** produit un fichier `relectures-….json`. Pour reporter les décisions dans les fichiers des règles :
    ```bash
    python -I outils/appliquer_relectures.py relectures-….json
    ```
+   Ou double-cliquer sur **`Appliquer mes relectures.bat`**, qui prend le dernier fichier téléchargé.
    Le script ajoute ✔ ou ✎ après le numéro, écrit le commentaire sous l'exercice, puis reconstruit l'application.
 4. Les exercices marqués ✎ sont corrigés dans le fichier `.md` : on enlève le ✎ et la ligne `Commentaire :`, puis on relance `python -I outils/construire.py`.
 

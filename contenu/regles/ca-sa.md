@@ -16,6 +16,11 @@ Cas particuliers et pièges
   5. « çà » (adverbe, avec accent grave) : « çà et là » = ici et là.
 Niveau : collège.
 
+## Cartes
+
+- ça | cela | **Ça** marche.
+- sa | possessif, comme « ma » | **Sa** voiture.
+
 ## En bref
 
 - **ça** veut dire **cela** : **ça** marche (cela marche).

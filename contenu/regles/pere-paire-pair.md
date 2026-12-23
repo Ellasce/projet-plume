@@ -17,6 +17,13 @@ Cas particuliers et pièges
   6. La personne du verbe : je perds, tu perds, il perd.
 Niveau : collège.
 
+## Cartes
+
+- père | le papa | Mon **père**.
+- paire | deux choses ensemble | Une **paire** de gants.
+- pair | divisible par deux | Un nombre **pair**.
+- perd | verbe perdre | Il **perd** ses clés.
+
 ## En bref
 
 - **père** : le papa ; **paire** : deux choses qui vont ensemble (une **paire** de gants) ;

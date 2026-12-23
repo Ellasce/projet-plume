@@ -11,6 +11,10 @@ Ce programme est distribué dans l'espoir qu'il sera utile, mais **sans aucune g
 Texte complet : https://www.gnu.org/licenses/gpl-3.0.html
 Le texte officiel est fourni dans le fichier [`COPYING`](COPYING).
 
+## Police des titres (`polices/`)
+
+**Literata** (graisse 600), Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata), sous **SIL Open Font License 1.1** : texte complet dans [`polices/OFL-Literata.txt`](polices/OFL-Literata.txt).
+
 ## Contenu pédagogique (`contenu/regles/*.md`, `contenu/structure.js`, `contenu/genere/regles.js`)
 
 Les fiches de règles, les explications et les exercices, tous rédigés pour le projet, sont placés sous licence **Creative Commons Attribution – Partage dans les mêmes conditions 4.0 International (CC BY-SA 4.0)**.

@@ -17,6 +17,13 @@ Cas particuliers et pièges
   5. Prononciation : le o de « nôtre » est fermé, celui de « notre » est ouvert.
 Niveau : lycée.
 
+## Cartes
+
+- notre | devant un nom | **Notre** maison.
+- le nôtre | remplace un nom | C'est **le nôtre**.
+- votre | devant un nom | **Votre** avis.
+- le vôtre | remplace un nom | C'est **le vôtre**.
+
 ## En bref
 
 - Devant un **nom** : **notre**, **votre**, sans accent → **notre** maison.

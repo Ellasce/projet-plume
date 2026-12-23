@@ -19,6 +19,11 @@ Cas particuliers et pièges
   6. Homophones voisins : sang (le liquide), cent (le nombre).
 Niveau : collège.
 
+## Cartes
+
+- sans | contraire de « avec » | **Sans** sucre.
+- s'en | se + en, devant un verbe | Il **s'en** va.
+
 ## En bref
 
 - **sans** est le contraire de **avec** : un thé **sans** sucre → un thé **avec** sucre.
