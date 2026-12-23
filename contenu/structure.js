@@ -12,6 +12,9 @@
  * - parcours   : ordre conseillé (bouton « Continuer » de l'accueil)
  * - liens      : règles liées entre elles (affichées en bas de la fiche ;
  *                le lien est automatiquement réciproque)
+ * - fle        : section « Apprendre le français » (contenu/fle/*.md), à part des
+ *                catégories, des parcours et du test : niveaux, leçons dans l'ordre,
+ *                et « suites » (règles du site à lire après la leçon)
  */
 window.PLUME_STRUCTURE = {
   niveaux: [
@@ -19,6 +22,29 @@ window.PLUME_STRUCTURE = {
     { id: "lycee", titre: "Lycée" },
     { id: "superieur", titre: "Supérieur" }
   ],
+
+  fle: {
+    titre: "Apprendre le français",
+    icone: '<path d="M4 5h16v11H11l-4 3.5V16H4z"/><path d="M8 9h8M8 12h5"/>',
+    niveaux: [
+      { id: "a1", titre: "A1", sousTitre: "Débutant",
+        lecons: ["fle-etre", "fle-avoir", "fle-un-une-des", "fle-le-la-les", "fle-nationalites", "fle-verbes-er",
+          "fle-negation", "fle-du-de-la", "fle-pays-villes", "fle-questions"] },
+      { id: "a2", titre: "A2", lecons: [] },
+      { id: "b1", titre: "B1", lecons: [] }
+    ],
+    suites: {
+      "fle-etre": ["etre-avoir-temps"],
+      "fle-avoir": ["etre-avoir-temps"],
+      "fle-un-une-des": ["genre-noms"],
+      "fle-le-la-les": ["elision"],
+      "fle-verbes-er": ["conj-base-present"],
+      "fle-negation": ["negation-ne"],
+      "fle-du-de-la": ["de-du-des"],
+      "fle-pays-villes": ["prepositions"],
+      "fle-questions": ["quel-quelle-qu-elle"]
+    }
+  },
 
   categories: [
     {

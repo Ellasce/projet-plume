@@ -7,6 +7,7 @@ Projet Plume est une application **gratuite et libre** d'entraînement à l'orth
 | Tâche | Document à suivre |
 |---|---|
 | Créer une règle, ajouter un thème, enrichir des exercices | **`docs/PROCEDURE-CREATION-REGLE.md`**, à suivre étape par étape. Modèle : `contenu/regles/a-a.md` |
+| Écrire une leçon pour débutants (section FLE, `contenu/fle/`) | `docs/SECTION-FLE.md`. Modèle : `contenu/fle/fle-avoir.md` |
 | Choisir la prochaine règle à créer ; cocher une règle terminée | `docs/FEUILLE-DE-ROUTE.md` |
 | Comprendre l'organisation, les licences et la mise en ligne | `README.md`, `LICENCES.md`, `SOURCES.md` |
 

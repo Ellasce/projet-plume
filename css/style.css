@@ -478,6 +478,22 @@ mark { background: var(--marque); color: inherit; padding: 0 3px; border-radius:
 .depart-note { margin: 8px 0 22px; }
 .depart-projet { margin: 0 0 8px; }
 .fiche-action { margin: 16px 0; }
+/* Apprendre le français (FLE) */
+.carte-fle { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; align-items: center; padding: 16px; margin: 0 0 20px; border-radius: var(--rayon); background: var(--surface); border: 1.5px solid var(--accent); box-shadow: var(--ombre); }
+.carte-fle .cat-icone { grid-row: 1 / span 2; }
+.carte-fle h2 { font-size: 1.2rem; }
+.carte-fle p { margin: 0; color: var(--texte-doux); font-size: .95rem; }
+.carte-fle .bouton { grid-column: 1 / -1; margin-top: 8px; }
+@media (min-width: 600px) {
+  .carte-fle { grid-template-columns: auto 1fr auto; }
+  .carte-fle .bouton { grid-column: 3; grid-row: 1 / span 2; margin-top: 0; }
+}
+.cours .carte-fle, .accueil > .carte-fle { margin: 24px 0; }
+span.puce { cursor: default; }
+span.puce.bientot { opacity: .75; }
+span.puce small { font-weight: 500; }
+.ecouter { margin: -6px 0 16px; }
+.retour-panneau .ecouter { margin: 0 0 12px; }
 .valeurs { list-style: none; padding: 0; margin: 0 0 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
 .valeurs li { display: grid; align-content: start; gap: 4px; padding: 14px; border-radius: var(--rayon); background: var(--surface); border: 1px solid var(--bord); }
 .valeurs strong { color: var(--accent); font-size: 1.05rem; }

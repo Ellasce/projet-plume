@@ -18,7 +18,7 @@ Application **gratuite et libre** d'entraînement à l'orthographe, à la gramma
 
 > **Réalisé en grande partie avec une intelligence artificielle** (Claude, d'Anthropic), faute de moyens pour tout écrire à la main. Toute reprise, relecture ou réécriture humaine est bienvenue : c'est le but d'un projet libre.
 
-> État : **en construction**. 367 règles et 6 356 exercices, du collège au niveau adulte. La liste de ce qui reste à écrire est dans [docs/FEUILLE-DE-ROUTE.md](docs/FEUILLE-DE-ROUTE.md).
+> État : **en construction**. 367 règles et 6 356 exercices, du collège au niveau adulte, et 10 leçons (140 exercices) de français pour débutants. La liste de ce qui reste à écrire est dans [docs/FEUILLE-DE-ROUTE.md](docs/FEUILLE-DE-ROUTE.md).
 
 ## Démarrage rapide
 
@@ -57,10 +57,12 @@ Cinq onglets. Ils sont en haut de la page sur ordinateur, en bas de l'écran sur
 | Onglet | Contenu |
 |---|---|
 | 🏠 **Accueil** | Bouton « Continuer » (prochaine règle du parcours choisi), révisions du jour, série de jours, test de positionnement, et quatre parcours au choix : **Collège**, **Lycée**, **Supérieur**, ou **Mon parcours**, construit d'après le test (les règles des sous-thèmes où il a révélé une erreur) ; bilan de fin de parcours |
-| 📚 **Cours** | Six thèmes repliables (Homophones, Accords, Conjugaison, Orthographe d'usage, Grammaire, Bien écrire), avec toutes les règles et la progression. Chaque fiche a son bouton d'entraînement ; on peut aussi s'entraîner sur un sous-thème ou un thème entier. |
+| 📚 **Cours** | Six thèmes repliables (Homophones, Accords, Conjugaison, Orthographe d'usage, Grammaire, Bien écrire), avec toutes les règles et la progression ; en bas, la section **Apprendre le français**. Chaque fiche a son bouton d'entraînement ; on peut aussi s'entraîner sur un sous-thème ou un thème entier. |
 | ℹ️ **Le projet** | Présentation du projet, données, licences, contact |
 | 🔁 **Réviser** | Révisions dues, « Mes erreurs » (exercices ratés à refaire), dictée, entraînement mélangé par thème |
 | 📊 **Progrès** | Progression par thème et sous-thème, test de positionnement, sauvegarde (export, import, remise à zéro) |
+
+**Apprendre le français** (`/fle`) : des leçons de français langue étrangère, niveau A1, avec un bouton « Écouter ». Elles sont dans `contenu/fle/*.md` (même format que les règles) et restent à part : ni parcours scolaires, ni test, ni dictée. Voir [docs/SECTION-FLE.md](docs/SECTION-FLE.md).
 
 Partout :
 - un **filtre de niveau** (Tous, Collège, Lycée, Supérieur) ;

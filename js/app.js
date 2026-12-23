@@ -29,7 +29,7 @@
   var TAILLE_BILAN = 20; // questions du bilan de fin de parcours
   var EXO_PAR_ID = {};
 
-  (window.PLUME_REGLES || []).forEach(function (regle) {
+  function chargerRegle(regle) {
     if (REGLE_PAR_ID[regle.id]) { console.warn("Plume : règle en double :", regle.id); return; }
     regle.toutesLesVersions = regle.exercices; // pour la page Relecture
     if (SEULEMENT_VALIDES) regle.exercices = regle.exercices.filter(function (e) { return e.statut === "valide"; });
@@ -37,9 +37,10 @@
       exo.regle = regle;
       EXO_PAR_ID[exo.id] = exo;
     });
-    REGLES.push(regle);
+    regle.adresse = "/regles/" + encodeURIComponent(regle.id);
     REGLE_PAR_ID[regle.id] = regle;
-  });
+  }
+  (window.PLUME_REGLES || []).forEach(function (regle) { chargerRegle(regle); REGLES.push(regle); });
 
   /* ---------- Organisation : catégories, niveaux, parcours ---------- */
   var STRUCTURE = window.PLUME_STRUCTURE;
@@ -83,6 +84,29 @@
   // Parcours conseillé : ordre de la structure, puis les règles oubliées.
   REGLES = STRUCTURE.parcours.map(function (id) { return REGLE_PAR_ID[id]; }).filter(Boolean)
     .concat(REGLES.filter(function (r) { return STRUCTURE.parcours.indexOf(r.id) === -1; }));
+
+  /* ---------- Section « Apprendre le français » (FLE) ---------- */
+  // Les leçons (contenu/fle/*.md) partagent les exercices et la progression, mais restent hors de
+  // REGLES et de CATEGORIES : ni parcours scolaires, ni test, ni bilan, ni dictée, ni recherche.
+  var LECONS_FLE = [];
+  (window.PLUME_FLE || []).forEach(chargerRegle);
+  STRUCTURE.fle.niveaux.forEach(function (n) {
+    var niveau = { id: n.id, titre: "Niveau " + n.titre, regles: [] };
+    n.lecons.forEach(function (id) {
+      var r = REGLE_PAR_ID[id];
+      if (!r) { console.warn("Plume : leçon inconnue dans la structure :", id); return; }
+      r.fle = true;
+      r.adresse = "/fle/" + id.replace(/^fle-/, "");
+      r.categorie = { id: "fle", titre: STRUCTURE.fle.titre };
+      r.sous = niveau;
+      r.liees = (STRUCTURE.fle.suites[id] || []).map(function (x) { return REGLE_PAR_ID[x]; }).filter(Boolean);
+      niveau.regles.push(r);
+      LECONS_FLE.push(r);
+    });
+  });
+  // Le mot juste dans les textes : « règle » pour l'orthographe, « leçon » pour le FLE.
+  function motRegle(r) { return r.fle ? "leçon" : "règle"; }
+  function MotRegle(r) { return r.fle ? "Leçon" : "Règle"; }
 
   /* ---------- Progression (stockage local) ---------- */
   // Format des données enregistrées. À augmenter quand il change, en ajoutant
@@ -274,8 +298,8 @@
     return REGLES.filter(function (r) { return r.niveau === p; });
   }
 
-  function regleSuivante() {
-    var liste = reglesDuParcours();
+  function regleSuivante(liste) {
+    liste = liste || reglesDuParcours();
     for (var i = 0; i < liste.length; i++) {
       var st = statut(liste[i]);
       if (st !== "acquise" && st !== "test") return liste[i];
@@ -479,6 +503,49 @@
       }).join("") + "</div>";
   }
 
+  /* --- Apprendre le français (FLE) --- */
+  // Leçon à proposer : celle qu'on a commencée la dernière fois, sinon la première à apprendre.
+  function leconAReprendre() {
+    var d = etat.derniere && REGLE_PAR_ID[etat.derniere.regle];
+    return d && d.fle && statut(d) === "en-cours" ? d : regleSuivante(LECONS_FLE);
+  }
+  function apprendLeFrancais() {
+    var d = etat.derniere && REGLE_PAR_ID[etat.derniere.regle];
+    return !!(d && d.fle);
+  }
+  function carteFle() {
+    return '<div class="carte-fle"><span class="cat-icone" aria-hidden="true">' + icone(STRUCTURE.fle.icone) + "</span><h2>" + esc(STRUCTURE.fle.titre)
+      + "</h2><p>Vous débutez ? Des leçons simples, pas à pas.</p>" + lien("/fle", "Voir les leçons", "bouton") + "</div>";
+  }
+  function carteLecon(r) {
+    var commencee = statut(r) === "en-cours";
+    return '<div class="carte-continuer"><span class="etiquette">' + (commencee ? "Reprendre · " : "") + "Leçon " + (LECONS_FLE.indexOf(r) + 1) + "</span>"
+      + "<h2>" + esc(r.titre) + '</h2><p class="regle-resume">' + esc(r.resume) + "</p>" + barre(maitrise(r))
+      + '<div class="ligne-boutons">' + lien("/session/" + encodeURIComponent(r.id), commencee ? "Continuer" : "Commencer", "bouton principal")
+      + lien(r.adresse, "Lire la leçon", "bouton") + "</div></div>";
+  }
+  function vueFle(nom, ouvrirPlusLoin) {
+    if (nom && REGLE_PAR_ID["fle-" + nom]) return vueRegle("fle-" + nom, ouvrirPlusLoin);
+    var suivante = leconAReprendre(), rang = 0;
+    var html = '<section class="fle">' + ariane([["Cours", "/cours"], [STRUCTURE.fle.titre]]) + PAGES.fle.html
+      + '<div class="filtres">' + STRUCTURE.fle.niveaux.map(function (n) {
+        return n.lecons.length ? '<span class="puce active">' + esc(n.titre + (n.sousTitre ? " · " + n.sousTitre : "")) + "</span>"
+          : '<span class="puce bientot">' + esc(n.titre) + " <small>bientôt</small></span>";
+      }).join("") + "</div>"
+      + (suivante ? carteLecon(suivante) : '<div class="carte-continuer"><h2>Bravo !</h2><p class="bravo">Toutes les leçons sont acquises.</p></div>');
+    STRUCTURE.fle.niveaux.forEach(function (n) {
+      if (!n.lecons.length) return;
+      html += '<h2 class="titre-section">Les leçons ' + esc(n.titre) + '</h2><ol class="parcours">' + n.lecons.map(function (id) {
+        var r = REGLE_PAR_ID[id], st = statut(r);
+        rang++;
+        return '<li class="st-' + st + (r === suivante ? " courante" : "") + '"><a href="' + r.adresse + '">'
+          + '<span class="pastille"' + (st === "acquise" ? ' role="img" aria-label="Acquise">✔' : ' aria-hidden="true">' + rang) + "</span>"
+          + '<span class="parcours-titre">' + esc(r.titre) + "<small>" + esc(r.resume) + "</small></span></a></li>";
+      }).join("") + "</ol>";
+    });
+    afficher(html + PAGES.fle.suite + "</section>", "cours");
+  }
+
   /* --- Recherche (sans tenir compte des accents ni des majuscules) --- */
   function sansAccents(s) {
     return String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -606,6 +673,8 @@
     // Sinon : reprendre d'abord.
     if (debutant) {
       html += PAGES.accueil.html + '<p class="depart-projet">' + lien("/projet", "Découvrir le projet", "lien-discret") + "</p>";
+    } else if (apprendLeFrancais() && leconAReprendre()) {
+      html += carteLecon(leconAReprendre()) + '<p>' + lien("/fle", "Toutes les leçons de français", "lien-discret") + "</p>";
     } else if (suivante) {
       var st = statut(suivante);
       html += '<div class="carte-continuer"><span class="etiquette">' + (st === "en-cours" ? "Reprendre · " : "") + esc(suivante.categorie.titre + " · " + suivante.sous.titre) + "</span>"
@@ -621,10 +690,11 @@
 
     if (!debutant) html += '<div class="stats">'
       + '<a class="stat" href="/reviser"><strong>' + revs + "</strong><span>à réviser</span></a>"
-      + '<a class="stat" href="/progres"><strong>' + acquises + " / " + REGLES.length + "</strong><span>règles acquises</span></a>"
+      + '<a class="stat" href="/progres"><strong>' + (apprendLeFrancais() ? LECONS_FLE.filter(function (r) { return statut(r) === "acquise"; }).length + " / " + LECONS_FLE.length + "</strong><span>leçons acquises"
+        : acquises + " / " + REGLES.length + "</strong><span>règles acquises") + "</span></a>"
       + '<a class="stat" href="/progres"><strong>' + serieActuelle() + " j</strong><span>série</span></a></div>";
 
-    if (!debutant && !etat.testFait) {
+    if (!debutant && !etat.testFait && !apprendLeFrancais()) {
       html += '<div class="encart"><p><strong>Nouveau ici ?</strong> Le test de positionnement (' + Math.min(TAILLE_TEST, REGLES.length)
         + " questions, quelques minutes) repère ce que vous savez déjà, pour ne pas le refaire.</p>" + lien("/test", "Passer le test", "bouton") + "</div>";
     }
@@ -661,6 +731,7 @@
         + lien("/bilan", "Faire le bilan", restantes ? "bouton petit" : "bouton principal") + "</div>";
     }
     if (!debutant) {
+      if (!apprendLeFrancais() || !leconAReprendre()) html += carteFle();
       html += '<div class="encart rappel-projet"><p><strong>Le savoir libre, pour tous.</strong> Libre, gratuit, sans données personnelles.</p>'
         + lien("/projet", "Découvrir le Projet Plume", "bouton petit") + "</div>";
     }
@@ -686,7 +757,7 @@
       });
       html += "</div></details>";
     });
-    html += "</div></section>";
+    html += carteFle() + "</div></section>";
     afficher(html, "cours");
   }
 
@@ -717,15 +788,15 @@
     var i = liste.indexOf(r);
     return { avant: i > 0 ? liste[i - 1] : null, apres: i < liste.length - 1 ? liste[i + 1] : null };
   }
-  function piedRegle(r, prefixe, liste) {
+  function piedRegle(r, liste) {
     var v = voisines(r, liste);
-    var html = '<nav class="voisines" aria-label="Règles voisines">'
-      + (v.avant ? '<a class="voisine" href="' + prefixe + encodeURIComponent(v.avant.id) + '"><small>← Précédente</small>' + esc(v.avant.titre) + "</a>" : "<span></span>")
-      + (v.apres ? '<a class="voisine suivante" href="' + prefixe + encodeURIComponent(v.apres.id) + '"><small>Suivante →</small>' + esc(v.apres.titre) + "</a>" : "<span></span>")
+    var html = '<nav class="voisines" aria-label="' + MotRegle(r) + 's voisines">'
+      + (v.avant ? '<a class="voisine" href="' + v.avant.adresse + '"><small>← Précédente</small>' + esc(v.avant.titre) + "</a>" : "<span></span>")
+      + (v.apres ? '<a class="voisine suivante" href="' + v.apres.adresse + '"><small>Suivante →</small>' + esc(v.apres.titre) + "</a>" : "<span></span>")
       + "</nav>";
     if (r.liees && r.liees.length) {
-      html += '<section class="liees"><h2>Règles liées</h2><ul>' + r.liees.map(function (l) {
-        return "<li>" + lien(prefixe + encodeURIComponent(l.id), esc(l.titre)) + "</li>";
+      html += '<section class="liees"><h2>' + (r.fle ? "Pour continuer" : "Règles liées") + "</h2><ul>" + r.liees.map(function (l) {
+        return "<li>" + lien(l.adresse, esc(l.titre)) + "</li>";
       }).join("") + "</ul></section>";
     }
     return html;
@@ -790,14 +861,14 @@
     var n = avances(r).length, acquise = statut(r) === "acquise";
     var html = '<div class="encart plus-loin"><h2>Aller plus loin</h2><p>'
       + n + " exercice" + (n > 1 ? "s avancés" : " avancé") + " : cas particuliers, pièges et phrases plus difficiles."
-      + (surLaFiche && !acquise ? " Conseillé une fois la règle acquise." : "") + "</p>";
+      + (surLaFiche && !acquise ? " Conseillé une fois la " + motRegle(r) + " acquise." : "") + "</p>";
     if (maitriseAvancee(r) > 0) html += barre(maitriseAvancee(r));
     if (surLaFiche) {
       html += '<button class="bouton' + (acquise ? " principal" : "") + '" data-action="deplier-plus-loin" aria-expanded="false" aria-controls="volet-plus-loin">'
         + (maitriseAvancee(r) > 0 ? "Continuer l'approfondissement" : "Approfondir") + ' <span class="chevron" aria-hidden="true">▾</span></button>'
         + voletApprofondissement(r);
     } else {
-      html += lien("/regle/" + encodeURIComponent(r.id) + "/plus-loin", "Voir la règle complète", "bouton principal");
+      html += lien((r.fle ? r.adresse : "/regle/" + encodeURIComponent(r.id)) + "/plus-loin", "Voir la " + motRegle(r) + " complète", "bouton principal");
     }
     return html + "</div>";
   }
@@ -818,14 +889,14 @@
     var st = statut(r);
     var aPlusLoin = avances(r).length > 0;
     var html = '<article class="fiche">'
-      + ariane([["Cours", "/cours"], [r.categorie.titre, "/cours/" + r.categorie.id], [r.sous.titre]])
+      + ariane([["Cours", "/cours"], [r.categorie.titre, r.fle ? "/fle" : "/cours/" + r.categorie.id], [r.sous.titre]])
       + '<div class="tags">' + etiquetteNiveau(r) + '<span class="tag st-' + st + '">' + libelleStatut(r) + "</span>" + etiquetteRelue(r) + "</div>"
       + "<h1>" + esc(r.titre) + '</h1><p class="chapeau">' + esc(r.resume) + "</p>" + (st === "nouvelle" ? "" : barre(maitrise(r)))
       + '<div class="ligne-boutons fiche-action">' + lien("/session/" + encodeURIComponent(r.id), "S'entraîner (" + essentiels(r).length + " exercices)", "bouton principal") + "</div>"
       + '<div class="fiche-texte">' + rendreFicheVisuelle(aPlusLoin ? decouperFiche(r.fiche).base : r.fiche, r.cartes) + "</div>"
-      + '<div class="ligne-boutons fiche-action">' + lien("/session/" + encodeURIComponent(r.id), "S'entraîner sur cette règle", "bouton principal") + "</div>"
+      + '<div class="ligne-boutons fiche-action">' + lien("/session/" + encodeURIComponent(r.id), r.fle ? "Faire les exercices" : "S'entraîner sur cette règle", "bouton principal") + "</div>"
       + (aPlusLoin ? encartAllerPlusLoin(r, true) : "")
-      + piedRegle(r, "/regles/", r.sous.regles.length > 1 ? r.sous.regles : ORDRE_THEMATIQUE)
+      + piedRegle(r, r.sous.regles.length > 1 ? r.sous.regles : ORDRE_THEMATIQUE)
       + "</article>";
     afficher(html, "cours");
     if (ouvrirPlusLoin && aPlusLoin) {
@@ -879,7 +950,7 @@
       erreurs.forEach(function (e) { parRegle[e.regle.id] = (parRegle[e.regle.id] || 0) + 1; });
       html += "<p>" + erreurs.length + " exercice" + (erreurs.length > 1 ? "s ratés" : " raté") + " lors de votre dernière tentative :</p><ul class=\"liste-erreurs\">"
         + Object.keys(parRegle).map(function (id) {
-          return "<li>" + lien("/regles/" + encodeURIComponent(id), esc(REGLE_PAR_ID[id].titre)) + ' <span class="compte">' + parRegle[id] + "</span></li>";
+          return "<li>" + lien(REGLE_PAR_ID[id].adresse, esc(REGLE_PAR_ID[id].titre)) + ' <span class="compte">' + parRegle[id] + "</span></li>";
         }).join("") + "</ul>" + lien("/erreurs", "Refaire mes erreurs", "bouton principal");
     } else {
       html += "<p>Aucune erreur en attente.</p>";
@@ -902,8 +973,9 @@
   /* --- Ma progression --- */
   function vueProgres() {
     var acquises = REGLES.filter(function (r) { return statut(r) === "acquise"; }).length;
-    var reussis = Object.keys(etat.exos).filter(function (id) { return etat.exos[id].justes > 0; }).length;
-    var total = Object.keys(EXO_PAR_ID).length;
+    // Les exercices des leçons FLE sont comptés à part, plus bas.
+    var reussis = Object.keys(etat.exos).filter(function (id) { return etat.exos[id].justes > 0 && !(EXO_PAR_ID[id] && EXO_PAR_ID[id].regle.fle); }).length;
+    var total = REGLES.reduce(function (n, r) { return n + r.toutesLesVersions.length; }, 0);
     var html = '<section class="progres"><h1>Ma progression</h1>'
       + '<div class="stats">'
       + '<div class="stat"><strong>' + acquises + " / " + REGLES.length + "</strong><span>règles acquises</span></div>"
@@ -926,6 +998,11 @@
       + '<label class="bouton petit">Importer<input type="file" accept="application/json,.json" data-action="importer" hidden></label>'
       + '<button class="bouton petit danger" data-action="reinitialiser">Réinitialiser</button></div></div>';
 
+    if (LECONS_FLE.some(function (r) { return statut(r) !== "nouvelle"; })) {
+      html += '<h2 class="titre-section">Apprendre le français</h2><div class="progres-cat"><div class="progres-tete">'
+        + lien("/fle", '<span class="cat-icone" aria-hidden="true">' + icone(STRUCTURE.fle.icone) + "</span>Leçons") + "<span>"
+        + LECONS_FLE.filter(function (r) { return statut(r) === "acquise"; }).length + " / " + LECONS_FLE.length + "</span></div>" + barre(moyenne(LECONS_FLE)) + "</div>";
+    }
     html += '<h2 class="titre-section">Par thème</h2>';
     CATEGORIES.forEach(function (cat) {
       var rs = reglesDeCategorie(cat);
@@ -1028,15 +1105,15 @@
 
     // Choix de la règle et du filtre
     html += '<div class="relecture-choix"><label>Règle <select id="relecture-regle">'
-      + ORDRE_THEMATIQUE.map(function (x) {
+      + ORDRE_THEMATIQUE.concat(LECONS_FLE).map(function (x) {
         var n = x.toutesLesVersions.filter(function (e) { return statutEffectif(e) === "a-relire"; }).length;
-        return '<option value="' + esc(x.id) + '"' + (x === r ? " selected" : "") + ">" + esc(x.titre) + (n ? " — " + n + " à relire" : " ✔") + "</option>";
+        return '<option value="' + esc(x.id) + '"' + (x === r ? " selected" : "") + ">" + (x.fle ? "FLE : " : "") + esc(x.titre) + (n ? " — " + n + " à relire" : " ✔") + "</option>";
       }).join("") + "</select></label>"
       + '<div class="filtres">' + [["a-relire", "À relire"], ["a-corriger", "À corriger"], ["valide", "Validés"], ["tous", "Tous"]].map(function (f) {
         return '<button class="puce' + (filtre === f[0] ? " active" : "") + '" data-filtre-relecture="' + f[0] + '">' + f[1] + "</button>";
       }).join("") + "</div></div>";
 
-    html += '<p class="note">Fichier : <code>contenu/regles/' + esc(r.id) + '.md</code> · ' + lien("/regles/" + encodeURIComponent(r.id), "voir la fiche seule") + "</p>"
+    html += '<p class="note">Fichier : <code>contenu/' + (r.fle ? "fle/" : "regles/") + esc(r.id) + '.md</code> · ' + lien(r.adresse, "voir la fiche seule") + "</p>"
       + '<details class="encart relecture-fiche"><summary>Fiche : ' + esc(r.titre) + '</summary><div class="fiche-texte">' + rendreFiche(r.fiche) + "</div></details>";
 
     var liste = r.toutesLesVersions.filter(function (e) { return filtre === "tous" || statutEffectif(e) === filtre; });
@@ -1157,7 +1234,7 @@
             return '<span title="' + esc(j.jour) + " : " + nombre(j.reponses) + '" style="height:' + (j.reponses ? Math.max(3, Math.round(j.reponses / max * 100)) : 0) + '%"></span>';
           }).join("") + "</div>" : "")
         + (regles.length ? "<h2>Les règles les plus travaillées (30 derniers jours)</h2><ol class=\"chiffres-regles\">" + regles.map(function (r) {
-            return '<li><a href="/regles/' + esc(r.id) + '">' + esc(REGLE_PAR_ID[r.id].titre) + "</a> : " + nombre(r.reponses) + " réponses, "
+            return '<li><a href="' + REGLE_PAR_ID[r.id].adresse + '">' + esc(REGLE_PAR_ID[r.id].titre) + "</a> : " + nombre(r.reponses) + " réponses, "
               + Math.round(100 * r.justes / Math.max(1, r.reponses)) + " % de bonnes réponses</li>";
           }).join("") + "</ol>" : "")
         + (d.depuis ? '<p class="note">Comptage commencé le ' + esc(new Date(d.depuis + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" })) + ".</p>" : "");
@@ -1176,6 +1253,12 @@
 
   function sansFaute(exo) {
     return exo.t === "faute" && !/\{/.test(exo.s);
+  }
+
+  // Débutants (FLE) : surtout des choix, parfois une réponse à écrire, jamais « trouve la faute ».
+  function tirerModeFle(eviter) {
+    if (eviter === "trou" || eviter === "corrige") return eviter === "trou" ? "corrige" : "trou";
+    return Math.random() < 0.7 ? "trou" : "corrige";
   }
 
   function tirerMode(eviter) {
@@ -1200,7 +1283,7 @@
     } else if (exo.t === "conj") {
       // Conjugaison : à taper (60 %) ou à choisir (40 %). Le test impose la saisie.
       q.correct = exo.r;
-      q.mode = (modeImpose || Math.random() < 0.6) && eviter !== "conj-saisie" ? "conj-saisie" : "conj-choix";
+      q.mode = (modeImpose || Math.random() < (exo.regle.fle ? 0.3 : 0.6)) && eviter !== "conj-saisie" ? "conj-saisie" : "conj-choix";
       if (q.mode === "conj-choix") {
         q.options = melanger([exo.r].concat(exo.o));
         q.bonne = q.options.indexOf(exo.r);
@@ -1209,7 +1292,7 @@
       q.analyse = analyserPhrase(exo.s);
       var m = /\{([^>}]*)>([^}]*)\}/.exec(exo.s);
       if (m) { q.fautif = m[1]; q.correct = m[2]; }
-      q.mode = !m ? "repere" : (modeImpose || tirerMode(eviter));
+      q.mode = !m ? "repere" : (modeImpose || (exo.regle.fle ? tirerModeFle(eviter) : tirerMode(eviter)));
       // Guillemets « », “ ” et points de suspension : difficiles à taper au clavier.
       if (q.mode === "corrige" && /[«»“”…]/.test(q.correct)) q.mode = "trou";
       if (q.mode === "trou") {
@@ -1227,7 +1310,9 @@
       if (!r) return vueAccueil();
       // « regle » : le socle essentiel (parcours) ; « avance » : les exercices pour aller plus loin.
       var reserve = mode === "avance" ? avances(r) : essentiels(r);
-      var revisions = mode === "avance" ? [] : melanger(revisionsDues(r.id)).slice(0, MAX_REVISIONS);
+      var revisions = mode === "avance" ? [] : melanger(revisionsDues(r.id).filter(function (e) {
+        return !e.regle.fle === !r.fle; // une leçon pour débutants ne ramène pas de règle d'orthographe, ni l'inverse
+      })).slice(0, MAX_REVISIONS);
       var maintenant = Date.now();
       // D'abord les exercices pas encore maîtrisés ou dus, puis les autres pour compléter.
       var tries = melanger(reserve.slice()).sort(function (a, b) {
@@ -1292,7 +1377,7 @@
     });
     // Où revenir à la fin de la session
     var retour = { href: "/", titre: "Retour à l'accueil" };
-    if (mode === "regle" || mode === "avance") retour = { href: "/regles/" + encodeURIComponent(regleId), titre: "Retour à la fiche" };
+    if (mode === "regle" || mode === "avance") retour = { href: REGLE_PAR_ID[regleId].adresse, titre: REGLE_PAR_ID[regleId].fle ? "Retour à la leçon" : "Retour à la fiche" };
     else if (mode === "categorie") retour = { href: "/cours/" + regleId, titre: "Retour au thème" };
     else if (mode === "sous") retour = { href: "/cours/" + SOUS_PAR_ID[regleId].categorie.id, titre: "Retour au thème" };
     else if (mode === "erreurs" || mode === "revisions" || mode === "dictee") retour = { href: "/reviser", titre: "Retour à Réviser" };
@@ -1319,11 +1404,11 @@
     var texte = avance ? (decouperFiche(r.fiche).plusLoin || texteEnBref(r)) : texteEnBref(r);
     var html = '<section class="session intro-regle">'
       + '<div class="session-tete"><a href="' + session.retour.href + '" class="quitter" aria-label="Quitter la session">✕</a>' + barre(0) + "</div>"
-      + '<p class="session-regle">' + (avance ? "Pour aller plus loin" : "La règle en bref") + "</p>"
+      + '<p class="session-regle">' + (avance ? "Pour aller plus loin" : "La " + motRegle(r) + " en bref") + "</p>"
       + "<h1>" + esc(r.titre) + "</h1>"
       + '<div class="fiche-texte">' + (avance ? rendreFiche(texte) : rendreFicheVisuelle(texte, r.cartes)) + "</div>"
       + '<div class="ligne-boutons"><button class="bouton principal" data-action="commencer">Commencer les exercices (' + session.file.length + ")</button>"
-      + lien("/regles/" + encodeURIComponent(r.id), "Lire la fiche complète", "bouton") + "</div></section>";
+      + lien(r.adresse, r.fle ? "Lire la leçon complète" : "Lire la fiche complète", "bouton") + "</div></section>";
     afficher(html, null);
     app.querySelector('[data-action="commencer"]').focus();
   }
@@ -1409,9 +1494,9 @@
     var complet = '<div class="fiche-texte">' + rendreFiche(exo.regle.fiche) + "</div>";
     // Aucun passage précis : on montre l'essentiel de la règle (et son test).
     if (!cible) cible = texteEnBref(exo.regle);
-    return '<details class="rappel"><summary>Revoir la règle</summary>'
+    return '<details class="rappel"><summary>Revoir la ' + motRegle(exo.regle) + "</summary>"
       + '<div class="fiche-texte rappel-cible">' + rendreFiche(cible) + "</div>"
-      + '<details class="rappel-complet"><summary>Voir toute la fiche</summary>' + complet + "</details></details>";
+      + '<details class="rappel-complet"><summary>' + (exo.regle.fle ? "Voir toute la leçon" : "Voir toute la fiche") + "</summary>" + complet + "</details></details>";
   }
 
   // Phrase avec la faute remplacée par un trou « ___ ».
@@ -1452,7 +1537,7 @@
     } else if (q.mode === "choix" || q.mode === "trou") {
       html += '<p class="consigne">Choisissez la bonne réponse.</p>'
         + '<p class="phrase">' + (q.mode === "trou" ? phraseATrou(exo.s) : esc(exo.s).replace("___", '<span class="trou">_____</span>')) + "</p>"
-        + '<div class="options">';
+        + boutonEcouter(q, false) + '<div class="options">';
       q.options.forEach(function (opt, i) {
         html += '<button class="bouton option" data-option="' + i + '"><kbd>' + (i + 1) + "</kbd> " + esc(opt) + "</button>";
       });
@@ -1575,9 +1660,10 @@
       + ((q.mode === "corrige" || q.mode === "conj-saisie") && !juste && !detail.passe ? '<p class="note">Votre réponse : « ' + esc(detail.saisie || "") + " »</p>" : "")
       + (q.mode === "dictee" && !juste ? '<p class="note">Votre phrase : ' + detail.marquee + "</p>" : "")
       + (corrige ? '<p class="corrige">' + corrige + "</p>" : "")
+      + boutonEcouter(q, true)
       + '<p class="explication">' + esc(exo.e) + "</p>"
       + creditSource(exo.src)
-      + '<p class="num-exo">Règle « ' + esc(exo.regle.titre) + " » · exercice " + exo.num
+      + '<p class="num-exo">' + MotRegle(exo.regle) + ' « ' + esc(exo.regle.titre) + " » · exercice " + exo.num
       + ' · <a href="/contact?sujet=erreur&amp;exercice=' + encodeURIComponent(exo.regle.id + "." + exo.num) + '">Signaler une erreur</a></p>'
       + blocRappel(exo)
       + '<button class="bouton principal" data-action="suivant">Continuer</button>';
@@ -1622,16 +1708,50 @@
     return "speechSynthesis" in window && typeof window.SpeechSynthesisUtterance === "function";
   }
 
+  // Lit un ou plusieurs morceaux de texte à la suite (une courte pause les sépare).
+  function lire(morceaux, vitesse) {
+    var voix = window.speechSynthesis.getVoices().filter(function (v) { return /^fr/i.test(v.lang); });
+    window.speechSynthesis.cancel();
+    morceaux.forEach(function (texte) {
+      var u = new SpeechSynthesisUtterance(texte);
+      u.lang = "fr-FR";
+      u.rate = vitesse;
+      if (voix.length) u.voice = voix.filter(function (v) { return /fr[-_]FR/i.test(v.lang); })[0] || voix[0];
+      window.speechSynthesis.speak(u);
+    });
+  }
+
   function lireDictee(lent) {
     var q = session && session.file[session.index];
     if (!q || q.mode !== "dictee" || !lectureVocale()) return;
-    var u = new SpeechSynthesisUtterance(q.texte);
-    u.lang = "fr-FR";
-    u.rate = lent ? 0.6 : 0.9;
-    var voix = window.speechSynthesis.getVoices().filter(function (v) { return /^fr/i.test(v.lang); });
-    if (voix.length) u.voice = voix.filter(function (v) { return /fr[-_]FR/i.test(v.lang); })[0] || voix[0];
-    window.speechSynthesis.cancel();
-    window.speechSynthesis.speak(u);
+    lire([q.texte], lent ? 0.6 : 0.9);
+  }
+
+  /* --- Bouton « Écouter » des leçons FLE --- */
+  // Ce que le bouton lit. Avant la réponse : la phrase à trou, sans le mot manquant (sinon la voix
+  // donnerait la solution), et rien pour une phrase fautive. Après : la phrase juste, en entier.
+  function texteAEcouter(q, repondu) {
+    var exo = q.exo, phrase;
+    if (!exo.regle.fle || !lectureVocale() || exo.t === "tri") return null;
+    if (exo.t === "conj") return repondu ? [exo.pr + (/'$/.test(exo.pr) || !exo.pr ? "" : " ") + exo.r] : null;
+    if (repondu) phrase = exo.t === "choix" ? exo.s.replace("___", exo.o[exo.a]) : texteDictee(exo);
+    else if (q.mode === "choix" || q.mode === "trou") phrase = exo.s.replace(/\{[^>}]*>[^}]*\}/, "___");
+    else return null;
+    return phrase.split("___").map(function (m) { return m.replace(/—/g, " ").trim(); }).filter(function (m) { return /[\p{L}\p{N}]/u.test(m); });
+  }
+  function boutonEcouter(q, repondu) {
+    return texteAEcouter(q, repondu) ? '<button class="bouton petit ecouter" data-action="ecouter-phrase">'
+      + icone('<path d="M5 10v4h3l4 3.5v-11L8 10z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/>') + "Écouter</button>" : "";
+  }
+  function ecouterPhrase(bouton) {
+    var voix = window.speechSynthesis.getVoices();
+    // Une voix étrangère lirait le français de travers : mieux vaut le dire.
+    if (voix.length && !voix.some(function (v) { return /^fr/i.test(v.lang); })) {
+      bouton.disabled = true;
+      bouton.textContent = "Pas de voix française sur cet appareil";
+      return;
+    }
+    lire(texteAEcouter(session.file[session.index], session.repondu), 0.85);
   }
 
   // Les mots d'une phrase (apostrophes et traits d'union compris), sans la ponctuation.
@@ -1698,6 +1818,7 @@
   }
 
   function suivant() {
+    if (lectureVocale()) window.speechSynthesis.cancel();
     session.index++;
     if (session.index >= session.file.length) return vueBilan();
     vueQuestion();
@@ -1838,20 +1959,22 @@
       var r = REGLE_PAR_ID[s.regleId];
       html += "<p>" + esc(r.titre) + "</p>" + barre(maitrise(r));
       if (statut(r) === "acquise") {
-        html += '<p class="bravo">Règle acquise !</p>';
+        html += '<p class="bravo">' + MotRegle(r) + " acquise !</p>";
         if (avances(r).length) html += encartAllerPlusLoin(r);
-      } else html += '<p class="note">La règle est acquise quand les exercices essentiels ont été réussis deux fois de suite.</p>';
+      } else html += '<p class="note">La ' + motRegle(r) + ' est acquise quand les exercices essentiels ont été réussis deux fois de suite.</p>';
     } else if (s.mode === "avance") {
       var ra = REGLE_PAR_ID[s.regleId];
       html += "<p>" + esc(ra.titre) + " · exercices avancés</p>" + barre(maitriseAvancee(ra));
-      if (maitriseAvancee(ra) >= SEUIL_ACQUIS) html += '<p class="bravo">Règle approfondie ! ★</p>';
+      if (maitriseAvancee(ra) >= SEUIL_ACQUIS) html += '<p class="bravo">' + MotRegle(ra) + " approfondie ! ★</p>";
     } else if (s.mode === "categorie" || s.mode === "sous") {
       var groupe = s.mode === "categorie" ? CAT_PAR_ID[s.regleId] : SOUS_PAR_ID[s.regleId];
       var rs = s.mode === "categorie" ? reglesDeCategorie(groupe) : groupe.regles;
       html += "<p>" + esc(groupe.titre) + "</p>" + barre(moyenne(rs));
     }
 
-    var suivante = regleSuivante();
+    var fle = s.mode === "regle" || s.mode === "avance" ? REGLE_PAR_ID[s.regleId].fle
+      : (s.mode === "erreurs" || s.mode === "revisions") && apprendLeFrancais();
+    var suivante = regleSuivante(fle ? LECONS_FLE : null);
     var relance = location.pathname;
     html += '<div class="actions-principales">';
     if (s.mode === "regle" && statut(REGLE_PAR_ID[s.regleId]) !== "acquise") {
@@ -1861,7 +1984,7 @@
     } else if (s.mode === "categorie" || s.mode === "sous" || s.mode === "dictee") {
       html += lien(relance, s.mode === "dictee" ? "Une autre dictée" : "Encore une session", "bouton principal");
     } else if (suivante) {
-      html += lien("/session/" + encodeURIComponent(suivante.id), "Règle suivante : " + esc(suivante.titre), "bouton principal");
+      html += lien("/session/" + encodeURIComponent(suivante.id), MotRegle(suivante) + " suivante : " + esc(suivante.titre), "bouton principal");
     }
     html += lien(s.retour.href, esc(s.retour.titre), "bouton") + "</div></section>";
     session = null;
@@ -1898,6 +2021,7 @@
       }
       if (action === "valider-tri") return validerTri();
     }
+    if (session && action === "ecouter-phrase") return ecouterPhrase(cible);
     if (session && action === "ecouter") return lireDictee(false);
     if (session && action === "ecouter-lent") return lireDictee(true);
     if (session && action === "commencer") return commencerExercices();
@@ -1997,6 +2121,7 @@
       if (ev.key === "Enter") { ev.preventDefault(); commencerExercices(); }
       return;
     }
+    if (ev.key === "Enter" && ev.target.getAttribute("data-action") === "ecouter-phrase") return; // Entrée active le bouton
     if (session.repondu) {
       if (ev.key === "Enter") { ev.preventDefault(); suivant(); }
       return;
@@ -2054,6 +2179,7 @@
     if (lectureVocale()) window.speechSynthesis.cancel();
     switch (parts[0]) {
       case "cours": return parts[1] ? vueCategorie(parts[1]) : vueCours(false);
+      case "fle": return vueFle(parts[1], parts[2] === "plus-loin");
       case "regle": return vueRegle(parts[1], parts[2] === "plus-loin");
       case "regles": return parts[1] ? vueRegle(parts[1]) : vueCours(true);
       case "reviser": return vueReviser();

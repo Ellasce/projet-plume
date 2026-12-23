@@ -28,10 +28,11 @@ const { esc, rendreFicheVisuelle } = require("../js/fiche.js");
 const site = JSON.parse(lire("outils/site.json"));
 const contexte = { window: {} };
 vm.createContext(contexte);
-["contenu/genere/regles.js", "contenu/structure.js", "contenu/pages.js"].forEach((f) => vm.runInContext(lire(f), contexte, { filename: f }));
+["contenu/genere/regles.js", "contenu/genere/fle.js", "contenu/structure.js", "contenu/pages.js"].forEach((f) => vm.runInContext(lire(f), contexte, { filename: f }));
 const REGLES = contexte.window.PLUME_REGLES;
 const STRUCTURE = contexte.window.PLUME_STRUCTURE;
 const PAGES = contexte.window.PLUME_PAGES;
+const FLE = contexte.window.PLUME_FLE; // leçons « Apprendre le français », à part des règles
 const parId = Object.fromEntries(REGLES.map((r) => [r.id, r]));
 const NIVEAUX = Object.fromEntries(STRUCTURE.niveaux.map((n) => [n.id, n.titre]));
 
@@ -155,6 +156,28 @@ REGLES.forEach((r) => {
   page({ chemin: "/regle/" + r.id, canonique: "/regles/" + r.id, ...meta });
 });
 
+// --- Apprendre le français (FLE) : /fle, puis une page par leçon (« fle-etre » → /fle/etre) ---
+const leconParId = Object.fromEntries(FLE.map((r) => [r.id, r]));
+const adresseLecon = (r) => "/fle/" + r.id.replace(/^fle-/, "");
+const niveauxFle = STRUCTURE.fle.niveaux.filter((n) => n.lecons.length);
+page({ chemin: "/fle", titre: PAGES.fle.titre + " : leçons pour débutants — La Plume de Diderot", description: PAGES.fle.description,
+  contenu: '<section class="fle">' + PAGES.fle.html + niveauxFle.map((n) => "<h2>Les leçons " + esc(n.titre) + "</h2><ol>"
+    + n.lecons.map((id) => leconParId[id]).map((r) => '<li><a href="' + adresseLecon(r) + '">' + esc(r.titre) + "</a> — " + esc(r.resume) + "</li>").join("") + "</ol>").join("")
+    + PAGES.fle.suite + "</section>" });
+niveauxFle.forEach((n) => n.lecons.map((id) => leconParId[id]).forEach((r) => {
+  const suites = (STRUCTURE.fle.suites[r.id] || []).map((id) => parId[id]).filter(Boolean);
+  page({
+    chemin: adresseLecon(r),
+    titre: r.titre + " : leçon de français " + n.titre + " — La Plume de Diderot",
+    description: r.resume + " Leçon simple et " + pluriel(r.exercices.length, "exercice") + " corrigés, gratuits et sans inscription.",
+    contenu: '<article class="fiche"><nav class="ariane"><a href="/fle">' + esc(PAGES.fle.titre) + "</a> › Niveau " + esc(n.titre) + "</nav>"
+      + mentionRelue(r) + "<h1>" + esc(r.titre) + '</h1><p class="chapeau">' + esc(r.resume) + "</p>"
+      + '<div class="fiche-texte">' + rendreFicheVisuelle(r.fiche, r.cartes) + "</div>"
+      + '<p><a class="bouton principal" href="/session/' + r.id + '" rel="nofollow">Faire les exercices</a></p>'
+      + (suites.length ? "<h2>Pour continuer</h2><ul>" + suites.map(lienRegle).join("") + "</ul>" : "") + "</article>",
+  });
+}));
+
 // --- Pages de présentation ---
 page({ chemin: "/projet", titre: PAGES.projet.titre + " — le savoir libre, pour tous", description: PAGES.projet.description,
   contenu: '<article class="fiche page-projet">' + PAGES.projet.html + "</article>" });
@@ -185,7 +208,7 @@ ecrire("robots.txt", ["User-agent: *", "Disallow: /session/", "Disallow: /relect
   "Sitemap: " + site.url + "/sitemap.xml", ""].join("\n"));
 // Les vues de l'application sans fichier HTML (sessions d'exercices…) reçoivent l'accueil ;
 // l'application affiche ensuite la bonne vue. Toute autre adresse inconnue reçoit 404.html.
-const VUES_APPLI = ["/session/*", "/regle/:id/plus-loin", "/reviser", "/relecture", "/relecture/*", "/revisions",
+const VUES_APPLI = ["/session/*", "/regle/:id/plus-loin", "/fle/:id/plus-loin", "/reviser", "/relecture", "/relecture/*", "/revisions",
   "/erreurs", "/test", "/dictee", "/bilan", "/apropos"];
 ecrire("_redirects", VUES_APPLI.map((v) => v + " / 200").join("\n") + "\n");
 

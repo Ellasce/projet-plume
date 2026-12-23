@@ -58,6 +58,7 @@ import xml.etree.ElementTree as ET
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NIVEAUX = {"collège": "college", "college": "college", "lycée": "lycee", "lycee": "lycee",
            "supérieur": "superieur", "superieur": "superieur"}
+NIVEAUX_FLE = {"a1": "a1", "a2": "a2", "b1": "b1"}  # leçons de contenu/fle (français langue étrangère)
 SECTIONS = {"analyse": None, "cartes": "cartes", "en bref": "bref", "fiche": "fiche", "pour aller plus loin": "plusloin",
             "exercices essentiels": "ess", "exercices avancés": "av", "exercices avances": "av"}
 
@@ -171,9 +172,10 @@ def lire_regle(chemin, erreurs, attentions):
                 if cle == "Identifiant":
                     regle["id"] = val
                 elif cle == "Niveau":
-                    if val.lower() not in NIVEAUX:
-                        err(no, "niveau inconnu « %s » (collège, lycée ou supérieur)" % val)
-                    regle["niveau"] = NIVEAUX.get(val.lower())
+                    niveaux = NIVEAUX_FLE if os.path.basename(os.path.dirname(chemin)) == "fle" else NIVEAUX
+                    if val.lower() not in niveaux:
+                        err(no, "niveau inconnu « %s » (attendu : %s)" % (val, "A1, A2 ou B1" if niveaux is NIVEAUX_FLE else "collège, lycée ou supérieur"))
+                    regle["niveau"] = niveaux.get(val.lower())
                 else:
                     regle["resume"] = val
             elif ligne.strip():
@@ -338,15 +340,25 @@ def finir_exercice(ex, regle, err, attentions, nom):
         ex["src"] = "verbiste" if src == "Verbiste" else src
 
 
-def main():
-    dossier = os.path.join(RACINE, "contenu", "regles")
-    erreurs, attentions, regles = [], [], []
+def lire_dossier(nom, erreurs, attentions):
+    dossier = os.path.join(RACINE, "contenu", nom)
+    regles = []
     for f in sorted(os.listdir(dossier)):
         if f.endswith(".md"):
             r = lire_regle(os.path.join(dossier, f), erreurs, attentions)
             for e in r["exercices"]:
                 e["id"] = "%s.%d" % (r["id"], e["num"])
+            # Le préfixe évite qu'une leçon et une règle portent le même identifiant.
+            if f.startswith("fle-") != (nom == "fle"):
+                erreurs.append(f + " : le préfixe « fle- » est réservé (et obligatoire) aux leçons de contenu/fle")
             regles.append(r)
+    return regles
+
+
+def main():
+    erreurs, attentions = [], []
+    regles = lire_dossier("regles", erreurs, attentions)
+    fle = lire_dossier("fle", erreurs, attentions)
     sys.stdout.reconfigure(encoding="utf-8")
     for a in attentions:
         print("ATTENTION  " + a)
@@ -372,9 +384,15 @@ def main():
         f.write(";\nwindow.PLUME_ANCIENS_IDS = ")
         json.dump(anciens, f, ensure_ascii=False)
         f.write(";\n")
+    with open(os.path.join(os.path.dirname(sortie), "fle.js"), "w", encoding="utf-8", newline="\n") as f:
+        f.write("/* FICHIER GÉNÉRÉ par outils/construire.py à partir de contenu/fle/*.md — NE PAS MODIFIER À LA MAIN. */\n")
+        f.write("window.PLUME_FLE = ")
+        json.dump(fle, f, ensure_ascii=False, indent=1)
+        f.write(";\n")
     n = sum(len(r["exercices"]) for r in regles)
     v = sum(1 for r in regles for e in r["exercices"] if e["statut"] == "valide")
     print("%d règles, %d exercices (%d validés) → %s" % (len(regles), n, v, os.path.relpath(sortie, RACINE)))
+    print("%d leçons FLE, %d exercices → contenu/genere/fle.js" % (len(fle), sum(len(r["exercices"]) for r in fle)))
     # Pages statiques (une page HTML par adresse, sitemap…) dans publication/
     import shutil
     import subprocess

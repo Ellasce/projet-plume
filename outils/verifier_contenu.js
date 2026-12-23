@@ -30,9 +30,9 @@ const scripts = scriptsAbsolus.map((s) => s.replace(/^\//, ""));
 // Le fichier généré doit être plus récent que les règles rédigées
 const genere = path.join(racine, "contenu/genere/regles.js");
 const dateGenere = fs.existsSync(genere) ? fs.statSync(genere).mtimeMs : 0;
-fs.readdirSync(path.join(racine, "contenu/regles")).filter((f) => f.endsWith(".md")).forEach((f) => {
-  if (fs.statSync(path.join(racine, "contenu/regles", f)).mtimeMs > dateGenere) err("contenu/regles/" + f + " a été modifié : relancer « python -I outils/construire.py »");
-});
+["contenu/regles/", "contenu/fle/"].forEach((dossier) => fs.readdirSync(path.join(racine, dossier)).filter((f) => f.endsWith(".md")).forEach((f) => {
+  if (fs.statSync(path.join(racine, dossier, f)).mtimeMs > dateGenere) err(dossier + f + " a été modifié : relancer « python -I outils/construire.py »");
+}));
 
 // 2. Chargement du contenu
 const contexte = { window: {}, console };
@@ -41,7 +41,8 @@ scripts.filter((s) => s.startsWith("contenu/")).forEach((s) => vm.runInContext(l
 const W = contexte.window;
 const regles = W.PLUME_REGLES || [];
 const parId = {};
-regles.forEach((r) => { if (parId[r.id]) err("règle en double : " + r.id); parId[r.id] = r; });
+const fle = W.PLUME_FLE || [], leconsFle = new Set(fle.map((r) => r.id));
+regles.concat(fle).forEach((r) => { if (parId[r.id]) err("règle en double : " + r.id); parId[r.id] = r; });
 
 // 3. Structure
 const S = W.PLUME_STRUCTURE;
@@ -57,11 +58,25 @@ regles.forEach((r) => {
   if (S.parcours.indexOf(r.id) === -1) att("structure : « " + r.id + " » n'est pas dans le parcours conseillé");
 });
 
+// Section FLE : chaque leçon est rangée une fois, au bon niveau, et jamais avec les règles du site.
+const rangeesFle = {};
+S.fle.niveaux.forEach((n) => n.lecons.forEach((id) => {
+  if (!leconsFle.has(id)) return err("structure (fle) : leçon inconnue « " + id + " »");
+  if (rangeesFle[id]) err("structure (fle) : « " + id + " » est rangée deux fois");
+  if (parId[id].niveau !== n.id) err("structure (fle) : « " + id + " » est rangée en " + n.titre + " mais son fichier dit " + parId[id].niveau);
+  rangeesFle[id] = true;
+}));
+fle.forEach((r) => {
+  if (!rangeesFle[r.id]) err("structure (fle) : « " + r.id + " » n'est dans aucun niveau");
+  if (rangees[r.id] || S.parcours.indexOf(r.id) !== -1) err("structure : la leçon « " + r.id + " » ne doit pas être dans les catégories ni le parcours");
+});
+Object.entries(S.fle.suites).forEach(([id, suites]) => [id, ...suites].forEach((x) => { if (!parId[x]) err("structure (fle) : suite inconnue « " + x + " »"); }));
+
 // 4. Exercices
 const RE_FAUTE = /\{([^>}]*)>([^}]*)\}/g;
 const cible = process.argv[2];
 const bilan = [];
-regles.filter((r) => !cible || r.id === cible).forEach((r) => {
+regles.concat(fle).filter((r) => !cible || r.id === cible).forEach((r) => {
   const ou = (i) => r.id + "." + r.exercices[i].num;
   ["titre", "resume", "fiche"].forEach((k) => { if (!r[k]) err(r.id + " : champ « " + k + " » manquant"); });
   const vues = new Set();
@@ -117,7 +132,8 @@ regles.filter((r) => !cible || r.id === cible).forEach((r) => {
   // Socle essentiel : ce qui suffit pour « règle acquise ». Avancés : « Aller plus loin ».
   if (nEss < 8) att(r.id + " : socle essentiel de " + nEss + " exercices (viser 8 à 12)");
   if (nEss > 14) att(r.id + " : socle essentiel de " + nEss + " exercices, trop long à valider (viser 8 à 12 ; passer les autres en avance: true)");
-  if (nAv < 5) att(r.id + " : seulement " + nAv + " exercices avancés (viser 5 à 20)");
+  const minAv = leconsFle.has(r.id) ? 4 : 5; // leçons FLE : plus courtes
+  if (nAv < minAv) att(r.id + " : seulement " + nAv + " exercices avancés (viser " + minAv + " à 20)");
   if (n && correctes / n > 0.25) att(r.id + " : " + Math.round(correctes / n * 100) + " % de phrases correctes (viser 10 à 20 %)");
   bilan.push(r.id.padEnd(28) + String(nEss).padStart(4) + String(nAv).padStart(5) + "  " + Object.entries(types).map(([k, v]) => k + ":" + v).join(" "));
 });

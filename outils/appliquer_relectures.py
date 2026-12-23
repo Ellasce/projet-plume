@@ -83,7 +83,7 @@ def main():
 
     total = 0
     for regle, decisions in sorted(par_fichier.items()):
-        chemin = os.path.join(RACINE, "contenu", "regles", regle + ".md")
+        chemin = os.path.join(RACINE, "contenu", "fle" if regle.startswith("fle-") else "regles", regle + ".md")
         if not os.path.exists(chemin):
             print("fichier introuvable :", chemin)
             continue
